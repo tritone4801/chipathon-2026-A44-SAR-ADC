@@ -50,3 +50,19 @@ pins:
   - name: "VREFP"
     io_type: analog
     secondary_esd: true
+
+  # DFT additions. North slots are requests only; the official DEF controls placement.
+  - name: "DFT_EN"  # Requested N05
+    io_type: input_cmos
+  - name: "DFT_CS_N"  # Requested N06
+    io_type: input_cmos
+  - name: "DFT_SCLK"  # Requested N07
+    io_type: input_cmos
+  - name: "DFT_SDI"  # Requested N08
+    io_type: input_cmos
+  - name: "DFT_SDO"  # Requested N09; output only
+    io_type: bidirectional
+  - name: "DFT_STEP"  # Requested N10
+    io_type: input_cmos
+  - name: "DFT_MON"  # Requested N11; output only
+    io_type: bidirectional
