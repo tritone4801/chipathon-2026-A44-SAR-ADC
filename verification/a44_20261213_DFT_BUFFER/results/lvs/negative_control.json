@@ -1,0 +1,64 @@
+{
+  "change": "Only restore the former dimensions of XC8 in the source. The extracted layout is unchanged.",
+  "outcome": "REJECT_PROPERTY_MISMATCH",
+  "raw_layout_sha256": "69436ed9061cde0c6d2d9142fa6ac4808bbfc8a5f7e67abb807fcef398d4b203",
+  "altered_source_sha256": "617da36242d4904167e3d8be6f9614de0fa76f66bd97a13967b391249e5e6186",
+  "properties": [
+    [
+      [
+        "cap_mim_2f0_m4m5_noshield:23168",
+        [
+          [
+            "c_length",
+            "5.055e-6"
+          ],
+          [
+            "c_width",
+            "5.33e-6"
+          ]
+        ]
+      ],
+      [
+        "A44_Q2_BASE_REF:BASE/A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR:CORE/A44_CDAC_UNIT_TRANS_DRIVER:CDAC_P/cap_mim_2f0_m4m5_noshield:C8",
+        [
+          [
+            "c_length",
+            "2.05e-6"
+          ],
+          [
+            "c_width",
+            "1.264e-5"
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        "cap_mim_2f0_m4m5_noshield:8007",
+        [
+          [
+            "c_length",
+            "5.055e-6"
+          ],
+          [
+            "c_width",
+            "5.33e-6"
+          ]
+        ]
+      ],
+      [
+        "A44_Q2_BASE_REF:BASE/A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR:CORE/A44_CDAC_UNIT_TRANS_DRIVER:CDAC_N/cap_mim_2f0_m4m5_noshield:C8",
+        [
+          [
+            "c_length",
+            "2.05e-6"
+          ],
+          [
+            "c_width",
+            "1.264e-5"
+          ]
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "A44_A_DFT_BUFFER",
+  "status": "SLOT_DRC_LVS_AND_INTERFACE_VERIFIED",
+  "layout_file": "gds/A44_A.gds",
+  "versioned_gds": "gds/A44_A_DFT_BUFFER.gds",
+  "source": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
+  "slot_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "release_files": "verification/a44_20261213_DFT_BUFFER/SHA256SUMS",
+  "public_views": 14,
+  "unique_lvs": true,
+  "slot_drc_items": 0,
+  "ring_flat_cup3_each": 7656,
+  "ring_flat_cup3_delta": 0,
+  "performance_after_eco": "NOT_RETESTED",
+  "signoff": false
+}

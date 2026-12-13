@@ -1,0 +1,11 @@
+{
+  "context_sha256": "971f2708ae6e086701e562e04f7c1ceca0f3e7ad8eece421edc3a39dad934f7f",
+  "organizer_verilog_sha256": "8c81b5c039201495f87b3df46ad5f500720455eb1e93716c30b314a64e13704f",
+  "ring_hard_macros": 552,
+  "native_pad_macro_terminal_probes": 2380,
+  "slot_connections": 124,
+  "outer_metal5_pads": 88,
+  "expected_net_count": 209,
+  "splits": {},
+  "shorts": {}
+}

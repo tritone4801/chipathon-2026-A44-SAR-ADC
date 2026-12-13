@@ -11,3 +11,18 @@ layout/lef/*.lef -text whitespace=-blank-at-eol,-blank-at-eof
 layout/mag/*.mag -text whitespace=-blank-at-eol,-blank-at-eof
 verification/a44_layout_history/** -text whitespace=-blank-at-eol,-blank-at-eof
 verification/a44_q2_analog_esd/spice/*.spice -text whitespace=-blank-at-eof
+
+# Preserve organizer inputs and the verified A6/W9 views byte for byte.
+info.yaml text eol=lf
+lvs_config.json text eol=lf
+verification/a44_20261213_DFT_BUFFER/** -text whitespace=-blank-at-eol,-blank-at-eof
+layout/a44_20261213_DFT_BUFFER/** -text whitespace=-blank-at-eol,-blank-at-eof
+layout/CURRENT_LAYOUT.json text eol=lf
+gds/A44_A.gds binary
+layout/MODULE_NAMING_MAP.csv text eol=lf
+layout/NAMING_POLICY.json text eol=lf
+gds/*.gds binary
+gds/components/*.gds binary
+layout/images/*.png binary
+layout/images/a44_20261213_DFT_BUFFER/*.png binary
+layout/images/a44_20261213_DFT_BUFFER/*.json text eol=lf

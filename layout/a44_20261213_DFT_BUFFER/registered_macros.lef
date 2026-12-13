@@ -1,0 +1,1401 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+UNITS
+  DATABASE MICRONS 2000 ;
+END UNITS
+
+VIA R3_CUT1
+  LAYER Metal1 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Via1 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Metal2 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+END R3_CUT1
+
+VIA R3_CUT2
+  LAYER Metal2 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Via2 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Metal3 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+END R3_CUT2
+
+VIA R3_CUT3
+  LAYER Metal3 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Via3 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Metal4 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+END R3_CUT3
+
+VIA R3_CUT4
+  LAYER Metal4 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Via4 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+  LAYER Metal5 ;
+    RECT -0.130 -0.130 0.130 0.130 ;
+END R3_CUT4
+
+MACRO R3_FIXED_CHIP_SHAPES
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1110 BY 1110 ;
+  SYMMETRY X Y R90 ;
+END R3_FIXED_CHIP_SHAPES
+
+MACRO A44_PG_DRIVER_R2_00
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1054.6 BY 1083.64 ;
+  SYMMETRY X Y R90 ;
+END A44_PG_DRIVER_R2_00
+
+MACRO A44_R3_REF_METAL
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 989.6 BY 568.6 ;
+  SYMMETRY X Y R90 ;
+END A44_R3_REF_METAL
+
+MACRO A44_INPUT_TERMINATOR_90X2
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 4.24 BY 93.26 ;
+  SYMMETRY X Y R90 ;
+END A44_INPUT_TERMINATOR_90X2
+
+MACRO A44_INPUT_TERMINATION_ROUTE
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 91.86 BY 24.445 ;
+  SYMMETRY X Y R90 ;
+END A44_INPUT_TERMINATION_ROUTE
+
+MACRO A44_PROTECTED_VIN_M3_FEEDS
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 195.95 BY 609.02 ;
+  SYMMETRY X Y R90 ;
+END A44_PROTECTED_VIN_M3_FEEDS
+
+MACRO A44_L74_REFERENCE_PARALLEL
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1018 BY 547.3 ;
+  SYMMETRY X Y R90 ;
+END A44_L74_REFERENCE_PARALLEL
+
+MACRO A44_PROGRAM_REF_CLAMPS
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 26.5 BY 27.52 ;
+  SYMMETRY X Y R90 ;
+END A44_PROGRAM_REF_CLAMPS
+
+MACRO A44_SCREEN_AND_DUMMIES
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 984.4 BY 966.84 ;
+  SYMMETRY X Y R90 ;
+END A44_SCREEN_AND_DUMMIES
+
+MACRO A44_REF_BBM_GN_E1
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 143.855 BY 227.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E1
+
+MACRO A44_REF_BBM_GN_E2
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 164.7 BY 227.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E2
+
+MACRO A44_REF_BBM_GN_E3
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 327.045 BY 257.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E3
+
+MACRO A44_REF_BBM_GN_E4
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 303.96 BY 255.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E4
+
+MACRO A44_REF_BBM_GN_E5
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 378.82 BY 256.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E5
+
+MACRO A44_REF_BBM_GN_E6
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 381.6 BY 256.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E6
+
+MACRO A44_REF_BBM_GN_E7
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 375.82 BY 253.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_E7
+
+MACRO A44_REF_BBM_GN_W1
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 202.755 BY 227.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W1
+
+MACRO A44_REF_BBM_GN_W2
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 196.165 BY 232.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W2
+
+MACRO A44_REF_BBM_GN_W3
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 362.83 BY 257.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W3
+
+MACRO A44_REF_BBM_GN_W4
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 341.845 BY 255.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W4
+
+MACRO A44_REF_BBM_GN_W5
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 378.1 BY 256.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W5
+
+MACRO A44_REF_BBM_GN_W6
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 380.835 BY 256.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W6
+
+MACRO A44_REF_BBM_GN_W7
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 375.335 BY 253.9 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_BBM_GN_W7
+
+MACRO A44_REF_SOURCE_UPPER_WIDE
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1022.7 BY 363.7 ;
+  SYMMETRY X Y R90 ;
+END A44_REF_SOURCE_UPPER_WIDE
+
+MACRO A44_PROGRAM
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 57.12 BY 47.04 ;
+  SYMMETRY X Y R90 ;
+  PIN GLN1
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 30.66 0 30.94 0.52 ;
+    END
+  END GLN1
+  PIN GLP1
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 31.78 0 32.06 0.52 ;
+    END
+  END GLP1
+  PIN GLP2
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 27.3 0 27.58 0.52 ;
+    END
+  END GLP2
+  PIN POR_RELEASE
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 26.18 0 26.46 0.52 ;
+    END
+  END POR_RELEASE
+  PIN REF_ENABLE
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 29.54 0 29.82 0.52 ;
+    END
+  END REF_ENABLE
+  PIN TRACK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 25.06 0 25.34 0.52 ;
+    END
+  END TRACK
+  PIN VIN_CLOCK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 28.42 0 28.7 0.52 ;
+    END
+  END VIN_CLOCK
+END A44_PROGRAM
+
+MACRO A44_PROGRAM_WIRES
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 168.655 BY 649.285 ;
+  SYMMETRY X Y R90 ;
+END A44_PROGRAM_WIRES
+
+MACRO A44_R3_DFT_PAD_CONTROLS
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 616.605 BY 30.5 ;
+  SYMMETRY X Y R90 ;
+  PIN DFT_CS_N_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 103.88 29.5 104.26 30.5 ;
+    END
+  END DFT_CS_N_PD
+  PIN DFT_CS_N_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 108.245 29.5 108.625 30.5 ;
+    END
+  END DFT_CS_N_PU
+  PIN DFT_EN_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 3.88 29.5 4.26 30.5 ;
+    END
+  END DFT_EN_PD
+  PIN DFT_EN_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 8.245 29.5 8.625 30.5 ;
+    END
+  END DFT_EN_PU
+  PIN DFT_MON_CS
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 610.85 29.5 611.23 30.5 ;
+    END
+  END DFT_MON_CS
+  PIN DFT_MON_IE
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 602.825 29.5 603.205 30.5 ;
+    END
+  END DFT_MON_IE
+  PIN DFT_MON_OE
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 544.08 29.5 544.46 30.5 ;
+    END
+  END DFT_MON_OE
+  PIN DFT_MON_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 603.88 29.5 604.26 30.5 ;
+    END
+  END DFT_MON_PD
+  PIN DFT_MON_PDRV0
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 607.1 29.5 607.48 30.5 ;
+    END
+  END DFT_MON_PDRV0
+  PIN DFT_MON_PDRV1
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 606.39 29.5 606.77 30.5 ;
+    END
+  END DFT_MON_PDRV1
+  PIN DFT_MON_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 608.245 29.5 608.625 30.5 ;
+    END
+  END DFT_MON_PU
+  PIN DFT_MON_SL
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 545.54 29.5 545.92 30.5 ;
+    END
+  END DFT_MON_SL
+  PIN DFT_SCLK_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 203.88 29.5 204.26 30.5 ;
+    END
+  END DFT_SCLK_PD
+  PIN DFT_SCLK_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 208.245 29.5 208.625 30.5 ;
+    END
+  END DFT_SCLK_PU
+  PIN DFT_SDI_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 303.88 29.5 304.26 30.5 ;
+    END
+  END DFT_SDI_PD
+  PIN DFT_SDI_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 308.245 29.5 308.625 30.5 ;
+    END
+  END DFT_SDI_PU
+  PIN DFT_SDO_CS
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 410.85 29.5 411.23 30.5 ;
+    END
+  END DFT_SDO_CS
+  PIN DFT_SDO_IE
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 402.825 29.5 403.205 30.5 ;
+    END
+  END DFT_SDO_IE
+  PIN DFT_SDO_OE
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 344.08 29.5 344.46 30.5 ;
+    END
+  END DFT_SDO_OE
+  PIN DFT_SDO_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 403.88 29.5 404.26 30.5 ;
+    END
+  END DFT_SDO_PD
+  PIN DFT_SDO_PDRV0
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 407.1 29.5 407.48 30.5 ;
+    END
+  END DFT_SDO_PDRV0
+  PIN DFT_SDO_PDRV1
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 406.39 29.5 406.77 30.5 ;
+    END
+  END DFT_SDO_PDRV1
+  PIN DFT_SDO_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 408.245 29.5 408.625 30.5 ;
+    END
+  END DFT_SDO_PU
+  PIN DFT_SDO_SL
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 345.54 29.5 345.92 30.5 ;
+    END
+  END DFT_SDO_SL
+  PIN DFT_STEP_PD
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 503.88 29.5 504.26 30.5 ;
+    END
+  END DFT_STEP_PD
+  PIN DFT_STEP_PU
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+      RECT 508.245 29.5 508.625 30.5 ;
+    END
+  END DFT_STEP_PU
+  PIN GND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal3 ;
+      RECT 116.34 7.25 116.84 7.75 ;
+    END
+  END GND
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal3 ;
+      RECT 188.84 0.25 189.34 0.75 ;
+    END
+  END VDD
+END A44_R3_DFT_PAD_CONTROLS
+
+MACRO io_secondary_5p0
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 79.495 BY 75.65 ;
+  SYMMETRY X Y R90 ;
+END io_secondary_5p0
+
+MACRO A44_VREF_CDM_SINGLE
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 79.495 BY 75.65 ;
+  SYMMETRY X Y R90 ;
+END A44_VREF_CDM_SINGLE
+
+MACRO gf180mcu_fd_sc_mcu7t5v0__endcap
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1.98 BY 4.78 ;
+  SYMMETRY X Y R90 ;
+END gf180mcu_fd_sc_mcu7t5v0__endcap
+
+MACRO gf180mcu_fd_sc_mcu7t5v0__filltie
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1.98 BY 4.78 ;
+  SYMMETRY X Y R90 ;
+END gf180mcu_fd_sc_mcu7t5v0__filltie
+
+MACRO gf180mcu_fd_sc_mcu7t5v0__tiel
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 3.1 BY 4.78 ;
+  SYMMETRY X Y R90 ;
+END gf180mcu_fd_sc_mcu7t5v0__tiel
+
+MACRO gf180mcu_fd_sc_mcu7t5v0__tieh
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 3.1 BY 4.78 ;
+  SYMMETRY X Y R90 ;
+END gf180mcu_fd_sc_mcu7t5v0__tieh
+
+MACRO R3_FIXED_CORE_SHAPES
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 1000 BY 1000 ;
+  SYMMETRY X Y R90 ;
+END R3_FIXED_CORE_SHAPES
+
+MACRO A44_PG_DRIVER_R2_01
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 985.8 BY 977 ;
+  SYMMETRY X Y R90 ;
+END A44_PG_DRIVER_R2_01
+
+MACRO EQ_TRACK_TG16
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 130.48 BY 62.03 ;
+  SYMMETRY X Y R90 ;
+END EQ_TRACK_TG16
+
+MACRO A44_INPUT_BUFFER
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 198.4 BY 249.24 ;
+  SYMMETRY X Y R90 ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+      RECT 91.68 7.63 91.72 7.67 ;
+    END
+  END VDD
+  PIN VINN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+      RECT 30.905 31.06 30.945 31.1 ;
+    END
+  END VINN
+  PIN VINP
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+      RECT 167.455 31.06 167.495 31.1 ;
+    END
+  END VINP
+  PIN VOUTN
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+      RECT 46.145 189.99 46.185 190.03 ;
+    END
+  END VOUTN
+  PIN VOUTP
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal5 ;
+      RECT 152.215 189.99 152.255 190.03 ;
+    END
+  END VOUTP
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+      RECT 94.68 10.63 94.72 10.67 ;
+    END
+  END VSS
+END A44_INPUT_BUFFER
+
+MACRO A44_R3_DFT_EAST
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 230.16 BY 220 ;
+  SYMMETRY X Y R90 ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+      RECT 20.16 40.15 210.56 41.75 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+      RECT 20.16 20.35 210.56 21.95 ;
+    END
+  END VSS
+  PIN abort_ack
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 145.74 0 146.02 0.52 ;
+    END
+  END abort_ack
+  PIN abort_request
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 144.06 0 144.34 0.52 ;
+    END
+  END abort_request
+  PIN cs_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 229.64 115.5 230.16 115.78 ;
+    END
+  END cs_n
+  PIN en
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 229.64 113.82 230.16 114.1 ;
+    END
+  END en
+  PIN payload[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 108.78 0 109.06 0.52 ;
+    END
+  END payload[0]
+  PIN payload[10]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 125.58 0 125.86 0.52 ;
+    END
+  END payload[10]
+  PIN payload[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 110.46 0 110.74 0.52 ;
+    END
+  END payload[1]
+  PIN payload[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 112.14 0 112.42 0.52 ;
+    END
+  END payload[2]
+  PIN payload[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 113.82 0 114.1 0.52 ;
+    END
+  END payload[3]
+  PIN payload[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 115.5 0 115.78 0.52 ;
+    END
+  END payload[4]
+  PIN payload[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 117.18 0 117.46 0.52 ;
+    END
+  END payload[5]
+  PIN payload[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 118.86 0 119.14 0.52 ;
+    END
+  END payload[6]
+  PIN payload[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 120.54 0 120.82 0.52 ;
+    END
+  END payload[7]
+  PIN payload[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 122.22 0 122.5 0.52 ;
+    END
+  END payload[8]
+  PIN payload[9]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 123.9 0 124.18 0.52 ;
+    END
+  END payload[9]
+  PIN por_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 150.78 0 151.06 0.52 ;
+    END
+  END por_n
+  PIN request
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 142.38 0 142.66 0.52 ;
+    END
+  END request
+  PIN sclk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 229.64 117.18 230.16 117.46 ;
+    END
+  END sclk
+  PIN sdi
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 229.64 118.86 230.16 119.14 ;
+    END
+  END sdi
+  PIN sdo
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 229.64 120.54 230.16 120.82 ;
+    END
+  END sdo
+  PIN snapshot[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 127.26 0 127.54 0.52 ;
+    END
+  END snapshot[0]
+  PIN snapshot[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 128.94 0 129.22 0.52 ;
+    END
+  END snapshot[1]
+  PIN snapshot[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 130.62 0 130.9 0.52 ;
+    END
+  END snapshot[2]
+  PIN snapshot[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 132.3 0 132.58 0.52 ;
+    END
+  END snapshot[3]
+  PIN snapshot[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 133.98 0 134.26 0.52 ;
+    END
+  END snapshot[4]
+  PIN snapshot[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 135.66 0 135.94 0.52 ;
+    END
+  END snapshot[5]
+  PIN snapshot[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 137.34 0 137.62 0.52 ;
+    END
+  END snapshot[6]
+  PIN snapshot[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 139.02 0 139.3 0.52 ;
+    END
+  END snapshot[7]
+  PIN snapshot[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 140.7 0 140.98 0.52 ;
+    END
+  END snapshot[8]
+  PIN snapshot_ack
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 149.1 0 149.38 0.52 ;
+    END
+  END snapshot_ack
+  PIN snapshot_req
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 147.42 0 147.7 0.52 ;
+    END
+  END snapshot_req
+END A44_R3_DFT_EAST
+
+MACRO A44_R3_SAR_WEST
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 260.16 BY 220 ;
+  SYMMETRY X Y R90 ;
+  PIN CLKS
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 100.38 0.52 100.66 ;
+    END
+  END CLKS
+  PIN CMPCK
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 259.64 139.02 260.16 139.3 ;
+    END
+  END CMPCK
+  PIN DCMPN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 259.64 142.38 260.16 142.66 ;
+    END
+  END DCMPN
+  PIN DCMPP
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 259.64 140.7 260.16 140.98 ;
+    END
+  END DCMPP
+  PIN DCTRLN[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 86.94 219.48 87.22 220 ;
+    END
+  END DCTRLN[1]
+  PIN DCTRLN[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 88.62 219.48 88.9 220 ;
+    END
+  END DCTRLN[2]
+  PIN DCTRLN[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 90.3 219.48 90.58 220 ;
+    END
+  END DCTRLN[3]
+  PIN DCTRLN[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 91.98 219.48 92.26 220 ;
+    END
+  END DCTRLN[4]
+  PIN DCTRLN[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 93.66 219.48 93.94 220 ;
+    END
+  END DCTRLN[5]
+  PIN DCTRLN[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 95.34 219.48 95.62 220 ;
+    END
+  END DCTRLN[6]
+  PIN DCTRLN[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 97.02 219.48 97.3 220 ;
+    END
+  END DCTRLN[7]
+  PIN DCTRLP[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 135.66 219.48 135.94 220 ;
+    END
+  END DCTRLP[1]
+  PIN DCTRLP[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 137.34 219.48 137.62 220 ;
+    END
+  END DCTRLP[2]
+  PIN DCTRLP[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 139.02 219.48 139.3 220 ;
+    END
+  END DCTRLP[3]
+  PIN DCTRLP[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 140.7 219.48 140.98 220 ;
+    END
+  END DCTRLP[4]
+  PIN DCTRLP[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 142.38 219.48 142.66 220 ;
+    END
+  END DCTRLP[5]
+  PIN DCTRLP[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 144.06 219.48 144.34 220 ;
+    END
+  END DCTRLP[6]
+  PIN DCTRLP[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 145.74 219.48 146.02 220 ;
+    END
+  END DCTRLP[7]
+  PIN DFT_EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 83.58 0 83.86 0.52 ;
+    END
+  END DFT_EN
+  PIN DFT_MON
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 86.94 0 87.22 0.52 ;
+    END
+  END DFT_MON
+  PIN DFT_STEP
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 85.26 0 85.54 0.52 ;
+    END
+  END DFT_STEP
+  PIN DOUT[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 102.06 0.52 102.34 ;
+    END
+  END DOUT[0]
+  PIN DOUT[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 103.74 0.52 104.02 ;
+    END
+  END DOUT[1]
+  PIN DOUT[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 105.42 0.52 105.7 ;
+    END
+  END DOUT[2]
+  PIN DOUT[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 107.1 0.52 107.38 ;
+    END
+  END DOUT[3]
+  PIN DOUT[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 108.78 0.52 109.06 ;
+    END
+  END DOUT[4]
+  PIN DOUT[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 110.46 0.52 110.74 ;
+    END
+  END DOUT[5]
+  PIN DOUT[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 112.14 0.52 112.42 ;
+    END
+  END DOUT[6]
+  PIN DOUT[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+      RECT 0 113.82 0.52 114.1 ;
+    END
+  END DOUT[7]
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER Metal5 ;
+      RECT 20.16 40.15 239.68 41.75 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER Metal5 ;
+      RECT 20.16 20.35 239.68 21.95 ;
+    END
+  END VSS
+  PIN abort_ack
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 115.5 0 115.78 0.52 ;
+    END
+  END abort_ack
+  PIN abort_request
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 113.82 0 114.1 0.52 ;
+    END
+  END abort_request
+  PIN guard_por_raw
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 230.3 219.48 230.58 220 ;
+    END
+  END guard_por_raw
+  PIN payload[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 122.22 0 122.5 0.52 ;
+    END
+  END payload[0]
+  PIN payload[10]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 139.02 0 139.3 0.52 ;
+    END
+  END payload[10]
+  PIN payload[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 123.9 0 124.18 0.52 ;
+    END
+  END payload[1]
+  PIN payload[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 125.58 0 125.86 0.52 ;
+    END
+  END payload[2]
+  PIN payload[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 127.26 0 127.54 0.52 ;
+    END
+  END payload[3]
+  PIN payload[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 128.94 0 129.22 0.52 ;
+    END
+  END payload[4]
+  PIN payload[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 130.62 0 130.9 0.52 ;
+    END
+  END payload[5]
+  PIN payload[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 132.3 0 132.58 0.52 ;
+    END
+  END payload[6]
+  PIN payload[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 133.98 0 134.26 0.52 ;
+    END
+  END payload[7]
+  PIN payload[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 135.66 0 135.94 0.52 ;
+    END
+  END payload[8]
+  PIN payload[9]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 137.34 0 137.62 0.52 ;
+    END
+  END payload[9]
+  PIN por_n
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 120.54 0 120.82 0.52 ;
+    END
+  END por_n
+  PIN request
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 112.14 0 112.42 0.52 ;
+    END
+  END request
+  PIN snapshot[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 140.7 0 140.98 0.52 ;
+    END
+  END snapshot[0]
+  PIN snapshot[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 142.38 0 142.66 0.52 ;
+    END
+  END snapshot[1]
+  PIN snapshot[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 144.06 0 144.34 0.52 ;
+    END
+  END snapshot[2]
+  PIN snapshot[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 145.74 0 146.02 0.52 ;
+    END
+  END snapshot[3]
+  PIN snapshot[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 147.42 0 147.7 0.52 ;
+    END
+  END snapshot[4]
+  PIN snapshot[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 149.1 0 149.38 0.52 ;
+    END
+  END snapshot[5]
+  PIN snapshot[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 150.78 0 151.06 0.52 ;
+    END
+  END snapshot[6]
+  PIN snapshot[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 152.46 0 152.74 0.52 ;
+    END
+  END snapshot[7]
+  PIN snapshot[8]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 154.14 0 154.42 0.52 ;
+    END
+  END snapshot[8]
+  PIN snapshot_ack
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 118.86 0 119.14 0.52 ;
+    END
+  END snapshot_ack
+  PIN snapshot_req
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal4 ;
+      RECT 117.18 0 117.46 0.52 ;
+    END
+  END snapshot_req
+END A44_R3_SAR_WEST
+
+MACRO A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 168 BY 100 ;
+  SYMMETRY X Y R90 ;
+END A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9
+
+MACRO A44_CLKS_BUFFER_R1
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 120 BY 60 ;
+  SYMMETRY X Y R90 ;
+END A44_CLKS_BUFFER_R1
+
+MACRO A44_CDAC_UNIT_W_R7
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 390 BY 609.85 ;
+  SYMMETRY X Y R90 ;
+END A44_CDAC_UNIT_W_R7
+
+MACRO A44_CDAC_UNIT_E_R7
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  SIZE 390 BY 609.85 ;
+  SYMMETRY X Y R90 ;
+END A44_CDAC_UNIT_E_R7
+
+END LIBRARY

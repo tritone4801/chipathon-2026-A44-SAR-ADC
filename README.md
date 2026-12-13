@@ -1,40 +1,48 @@
 # Chipathon 2026 Team A44 8-bit SAR ADC
 
-This repository contains the Team A44 8-bit, 2 MS/s, 3.3 V fully differential
-capacitive SAR ADC design, its layouts, and its simulation results.
+A44 is a fully differential, 3.3 V GF180MCU-D SAR ADC targeting 2 MS/s.
+The current release is **A44_A_DFT_BUFFER**. It integrates the DFT R3
+logic, input buffer and A6/W9 sampling and reference changes into the
+1110 × 1110 µm Block A user slot.
 
-## DEF-aligned layout integration
+## December 2026 submission · DFT_BUFFER
 
-The repository-root layout selected by `info.yaml` and `lvs_config.json` is
-the `A44_A` project-slot top:
+[Versioned GDS](gds/A44_A_DFT_BUFFER.gds) · [Layout catalog](layout/README.md) · [Verification](verification/a44_20261213_DFT_BUFFER/README.md) · [Change log](layout/CHANGELOG.md)
 
-- [A44_A GDSII layout](gds/A44_A.gds)
-- [A44_A integrated DEF](layout/def/A44_A.def)
-- [A44_A LEF abstract](layout/lef/A44_A.lef)
-- [Current layout files and physical checks](verification/a44_current_driven_pg_20260908)
-- [Layout update record](layout/CHANGELOG.md)
-- [Component layouts](gds/components)
-- [Machine-readable current layout bindings](layout/CURRENT_LAYOUT.json)
-- [Layout catalog and integration views](layout/README.md)
+[![A44_A_DFT_BUFFER metal and MIM layout](layout/images/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.png)](layout/README.md)
 
-`A44_A` uses the official DEF origin `(0, 0)` and 1110-by-1110 um outline. Its
-89 logical pins and 127 Metal2 pin shapes retain the official DEF locations:
-85 logical pins are on the west edge and the four analog pins are on the north
-edge. The 1000-by-1000 um SAR ADC CORE remains a child at `(55, 55)`.
+The organizer's design name remains `A44_A`. The submission path
+`gds/A44_A.gds` and the versioned download contain identical bytes.
 
-## Current DRIVER_R2 layout implementation
+| File | Role |
+| --- | --- |
+| [A44_A.gds](gds/A44_A.gds) | Hierarchical slot stream without the organizer I/O ring |
+| [info.yaml](info.yaml) and [lvs_config.json](lvs_config.json) | Team declaration and layout/source selection |
+| [A44_A_DFT_BUFFER.spice](verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice) | Project circuit for LVS with the GF180 7t5v0 library |
+| [Integrated DEF](layout/def/A44_A_DFT_BUFFER.def), [LEF](layout/lef/A44_A_DFT_BUFFER.lef) and [OpenDB](layout/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb) | Physical exchange views |
+| [Organizer DEF](verification/a44_20261213_DFT_BUFFER/organizer/A44_A.def) | Original Block A pin contract |
+| [Verification and replay](verification/a44_20261213_DFT_BUFFER/README.md) | DRC, LVS, database reconstruction and I/O connectivity |
+| [Layout inventory](layout/README.md) | Source bindings, cell names and history |
 
-The selected files are the local `DRIVER_R2` current-driven PG repair built on
-the published VMP3/Q2 analog-ESD snapshot. It retains the MIM M5 coverFT and
-earlier parent PG changes, then adds 209 metal rectangles and 1,924 ordinary
-via cuts at the TOP, CORE and comparator owner levels. The interface, circuit
-reference, DEF and LEF are unchanged. Current GDS files and saved views are
-listed in [CURRENT_LAYOUT.json](layout/CURRENT_LAYOUT.json).
+The [organizer update](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7633916900)
+assigns 22 team pads, 124 block ports and 162 Metal2 landings. The two
+reported NW.2b_LV spacings and two short MIM plate edges are repaired.
+KLayout and Magic found zero slot violations in the documented checks.
+Netgen matched all 124 ports and 11,043 nets with no property differences.
 
-The [current publication and physical-check records](verification/a44_current_driven_pg_20260908),
-[preserved VMP3 records](verification/a44_mslot_pg_20260905),
-[Q2 analog ESD circuit](verification/a44_q2_analog_esd) and
-[layout update record](layout/CHANGELOG.md) provide the corresponding files.
+The assembled ring has the same flat CUP.3 markers as the empty ring.
+The comparison does not grant a waiver. Full-chip sign-off, density,
+post-fill extraction and electrical performance after the plate edits remain open.
+
+## Earlier releases
+
+[September DRIVER_R2](verification/a44_current_driven_pg_20260908/README.md)
+records the preceding power-grid repair. Its 240 × 240 µm SAR logic view
+belongs to the earlier design. This revision has separate western SAR and
+eastern DFT blocks.
+
+The sections below document older design and simulation packages. Their
+component streams, metrics and scripts apply to their named revisions.
 
 ## Preserved earlier cap x1/3 baseline
 
@@ -68,7 +76,7 @@ The previously published transistor-level schematic baseline is the
 [W5P29 unit-transmission-gate-driver schematic package](verification/a44_w5p29_trans_driver/01_CURRENT_CIRCUIT_FILES).
 It is additive; the
 [original GitHub schematic](verification/a44_r2/01_CURRENT_CIRCUIT_FILES)
-remains unchanged. Relative to that original schematic, the current baseline
+remains unchanged. Relative to that original schematic, the W5P29 baseline
 changes only the following published components, bindings, and sizes:
 
 - **StrongARM comparator:** the input pair changes from M3/M4 at
@@ -100,8 +108,7 @@ changes only the following published components, bindings, and sizes:
 ## Preserved A44_W5P29_UNIT_TRANS_DRIVER electrical results
 
 The following five entries and their order are preserved from the prior W5P29
-publication. They describe the multiplier-18 capacitor baseline; current
-multiplier-6 CDAC results are listed in the current package above.
+publication. They describe the multiplier-18 capacitor baseline. The cap x1/3 package above contains the earlier multiplier-6 CDAC results.
 
 | Simulation or execution | Completion | Result summary |
 | --- | ---: | --- |
@@ -112,7 +119,7 @@ multiplier-6 CDAC results are listed in the current package above.
 | Quick result-reproduction run | **Planned** | No quick result-reproduction run corresponding to this entry is included in `PEX_GOLDEN_BASELINE`; the folder instead contains audited 100-sample dynamic, full-static, selected three-corner 20-sample, and 100-sample offset packages |
 
 Historical typical-corner results reproduce exactly when their historical
-electrical inputs are restored. The current C18 unit converter, TG8 switch,
+electrical inputs are restored. The revision 2 C18 unit converter, TG8 switch,
 CMP55_A input pair, control drivers, and C1 clock buffer form a different
 electrical baseline with its own result package.
 
@@ -133,7 +140,7 @@ the hard-dynamic results record failures at seeds 65, 68, and 141.
 See [Team A44 revision 2 progress and performance](docs/A44_SAR_ADC_R2_PROGRESS_AND_PERFORMANCE.md)
 for the complete methods, numerical results, and result locations.
 
-The current project tracker is available at
+The revision 2 project tracker is available at
 [Team A44 project tracker, revision 2](docs/A44_SAR_ADC_Project_Tracker_20260728_R2.xlsx).
 
 | Simulation or execution | Completion | Result summary |
@@ -150,7 +157,7 @@ absolute DNL is 0.610351 LSB, its maximum absolute INL is 0.686645 LSB, and it
 has no missing codes or reversals. Other TT seeds and the seed-44 SS and FF
 corner curves are diagnostic only.
 
-## One-click package entry points
+## Archived revision 2 simulation entry points
 
 From `verification/a44_r2` on Windows, run the quick result-reproduction flow:
 

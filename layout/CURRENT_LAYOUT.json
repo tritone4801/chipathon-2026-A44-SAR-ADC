@@ -1,543 +1,253 @@
 {
-  "schema": "a44-current-layout-binding-v1",
+  "schema": "a44-current-layout-binding-v2",
+  "candidate": "DFT R3 A6/W9 with two NW.2b_LV and two MIMTM.8a repairs",
   "repository_top": {
     "design": "A44_A",
     "gds": "gds/A44_A.gds",
     "def": "layout/def/A44_A.def",
     "lef": "layout/lef/A44_A.lef",
+    "odb": "layout/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb",
     "mag": null,
-    "lvs_reference": "verification/a44_q2_analog_esd/spice/A44_A_lvs_reference.spice",
+    "lvs_reference": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
     "origin_um": [
-      0.0,
-      0.0
+      0,
+      0
     ],
     "bbox_um": [
-      0.0,
-      0.0,
-      1110.0,
-      1110.0
+      0,
+      0,
+      1110,
+      1110
     ],
-    "logical_pins": 89,
-    "metal2_pin_shapes": 127
+    "logical_pins": 124,
+    "metal2_pin_shapes": 162
+  },
+  "submission": "Project slot only. The organizer supplies the I/O ring.",
+  "organizer": {
+    "archive": "verification/a44_20261213_DFT_BUFFER/organizer/A44.def.tgz",
+    "slot_def": "verification/a44_20261213_DFT_BUFFER/organizer/A44_A.def",
+    "padring_def": "verification/a44_20261213_DFT_BUFFER/organizer/A44_A_padring.def",
+    "team_pad_count": 22,
+    "slot_origin_um": [
+      350,
+      1475
+    ],
+    "orientation": "R0"
+  },
+  "embedded_cells": "layout/a44_20261213_DFT_BUFFER/CELL_INVENTORY.csv",
+  "verification": "verification/a44_20261213_DFT_BUFFER/README.md",
+  "manifest": "verification/a44_20261213_DFT_BUFFER/SHA256SUMS",
+  "checks": {
+    "slot_drc_722": 0,
+    "slot_drc_763": 0,
+    "slot_magic_full": 0,
+    "slot_lvs": "UNIQUE_MATCH",
+    "lvs_nets": 11043,
+    "reopened_database_xor_layers": 35,
+    "ring_interconnect_nets": 209,
+    "ring_flat_cup3_each": 7656,
+    "ring_flat_cup3_delta": 0,
+    "ring_waiver": false,
+    "post_fill_pex": false,
+    "post_eco_performance": "NOT_RETESTED"
+  },
+  "historical": "The former SAR_LOGIC_240X240 views, dated earlier releases, MAG tree and native_sources are historical. Use the current catalog for this slot.",
+  "sha256": {
+    "gds/A44_A.gds": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+    "gds/A44_A_DFT_BUFFER.gds": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+    "gds/A44_SAR_ADC_CORE_1000.gds": "41e1f212642644d9e5eb68cf5d4eb6f5f778940476a4635fed259958ac971454",
+    "gds/A44_SAR_ADC_CORE_1000_DFT_BUFFER.gds": "41e1f212642644d9e5eb68cf5d4eb6f5f778940476a4635fed259958ac971454",
+    "gds/components/A44_SAR_ADC_CDAC_E_390X399P7.gds": "945172712cee26099acc847973020f8e270931c6574dbe9dcc3b9596dbbcc1e5",
+    "gds/components/A44_SAR_ADC_CDAC_E_390X399P7_DFT_BUFFER.gds": "945172712cee26099acc847973020f8e270931c6574dbe9dcc3b9596dbbcc1e5",
+    "gds/components/A44_SAR_ADC_CDAC_W_390X399P7.gds": "28ec2fd01aef472ef05b01cdb49a002f0869769310b640d5325149c887bedee0",
+    "gds/components/A44_SAR_ADC_CDAC_W_390X399P7_DFT_BUFFER.gds": "28ec2fd01aef472ef05b01cdb49a002f0869769310b640d5325149c887bedee0",
+    "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60.gds": "2fd6eb71903af588c2a86ceeed366d415cf3b0715d687c06da781f2a5c4c60e4",
+    "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60_DFT_BUFFER.gds": "2fd6eb71903af588c2a86ceeed366d415cf3b0715d687c06da781f2a5c4c60e4",
+    "gds/components/A44_SAR_ADC_COMPARATOR_168X100.gds": "d35ea4c0932039c477104ad99ee9b0320afbd80d3cf5ed24d8edd5e538980754",
+    "gds/components/A44_SAR_ADC_COMPARATOR_168X100_DFT_BUFFER.gds": "d35ea4c0932039c477104ad99ee9b0320afbd80d3cf5ed24d8edd5e538980754",
+    "gds/components/A44_SAR_ADC_DFT_EAST_230P16X220_DFT_BUFFER.gds": "1acabbc0ab59885728a905e9b51a06ff62ab927685f0444f33c38a9d36796ffe",
+    "gds/components/A44_SAR_ADC_DFT_PAD_CONTROLS_616P605X30P5_DFT_BUFFER.gds": "7966e4f9e96b7213cf5efa837475eb5ffdbfd0afc18f126fb9ca1a31ed7c53b0",
+    "gds/components/A44_SAR_ADC_INPUT_BUFFER_198P4X249P24_DFT_BUFFER.gds": "a542d2f5671c97851a37fce115fc91abe7654f213800aa1801f784323b593057",
+    "gds/components/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.gds": "188cbf58fa0685434d26fccfe52057d18ea267fbeec8052066e458d18355da69",
+    "gds/components/A44_SAR_ADC_SAR_WEST_260P16X220_DFT_BUFFER.gds": "7c38730f0afccfb4e464754ee1f78db6c9c7c12523802309bddecdd40a171533",
+    "gds/components/A44_SAR_ADC_TRACK_TG16_130P48X62P03_DFT_BUFFER.gds": "5ea976e092b5cbdff7015b31f6b5ff82481dc3e97889fd1723a013dcd072a4a9",
+    "gds/components/A44_SAR_ADC_VREF_CDM_79P495X75P65_DFT_BUFFER.gds": "93243c0fd12c065df32050dcfa559527ec5a7b5d8ea3fe6df41bcac4fe3dfc65",
+    "gds/components/A44_SECONDARY_ESD_M2.gds": "8a9cdaadd1827dcee723ec04e447d63b55874f837e7c3960c2ea5c98154e26dd",
+    "gds/components/A44_SECONDARY_ESD_M2_DFT_BUFFER.gds": "8a9cdaadd1827dcee723ec04e447d63b55874f837e7c3960c2ea5c98154e26dd",
+    "info.yaml": "fff672faa674875da5fc19023497925696119fc448c056851f2b1404b50a16c5",
+    "layout/MODULE_NAMING_MAP.csv": "3d7e3446e0c73a6273515b40edd2b51830ab31b16bef04fb4a0b6a33a77c6962",
+    "layout/NAMING_POLICY.json": "6aef7b46a73fe3759c0196309c128829fee7a830dfcf996ec2b55c2fdf7351aa",
+    "layout/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb": "3ea1400c12b2217f2b816c356a838f2d19b605c023558370d0e5acd0b155e165",
+    "layout/a44_20261213_DFT_BUFFER/CELL_INVENTORY.csv": "fd5d374df88f3c24c1c5719dadbbf4b3bb9a65766642a9388765f7e979f3c342",
+    "layout/def/A44_A.def": "57737e416594f03823881d7b3220050f1b9b11f8a1905f056741cf582497c2a5",
+    "layout/def/A44_A_DFT_BUFFER.def": "57737e416594f03823881d7b3220050f1b9b11f8a1905f056741cf582497c2a5",
+    "layout/images/A44_SAR_ADC_CDAC_E_390X399P7.png": "6d5db14a03d21f00a591f5cbe9a52fc1cd916d4e36f4b40ef3269063a7bed9bd",
+    "layout/images/A44_SAR_ADC_CDAC_W_390X399P7.png": "e3bcf94895b2882e11fd6eb051522ed7b6a9dd4fe43f96b17bba384de4714b06",
+    "layout/images/A44_SAR_ADC_CLKS_BUFFER_120X60.png": "60030b02adb5baed10ab89727c15dc4d11c9fb60106094a24270208304445b75",
+    "layout/images/A44_SAR_ADC_COMPARATOR_168X100.png": "a80fec44d6a265a0a58cc7b5749891cccbfba87bd8c259317f4b11b416692d1c",
+    "layout/images/A44_SAR_ADC_CORE_1000.png": "6115b12a6790af32fe262b773af75fb8514acf6db1c97a3c9f5c5a5dd2514768",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.png": "9d85afc0c904ed3b62d079846113133b96353223c4abae1709c8243ce3307612",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CDAC_E_390X399P7_DFT_BUFFER.png": "6d5db14a03d21f00a591f5cbe9a52fc1cd916d4e36f4b40ef3269063a7bed9bd",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CDAC_W_390X399P7_DFT_BUFFER.png": "e3bcf94895b2882e11fd6eb051522ed7b6a9dd4fe43f96b17bba384de4714b06",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CLKS_BUFFER_120X60_DFT_BUFFER.png": "60030b02adb5baed10ab89727c15dc4d11c9fb60106094a24270208304445b75",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_COMPARATOR_168X100_DFT_BUFFER.png": "a80fec44d6a265a0a58cc7b5749891cccbfba87bd8c259317f4b11b416692d1c",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CORE_1000_DFT_BUFFER.png": "6115b12a6790af32fe262b773af75fb8514acf6db1c97a3c9f5c5a5dd2514768",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_DFT_EAST_230P16X220_DFT_BUFFER.png": "7530f715c9ff6651a714575cfe1d10b543ec1bc51c61b7f707b79213dec919e3",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_DFT_PAD_CONTROLS_616P605X30P5_DFT_BUFFER.png": "001444ece86d2c1617286702fee39e743a4e34c3f00ab0cd44244f78c8b847a7",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_INPUT_BUFFER_198P4X249P24_DFT_BUFFER.png": "dfd89c97e3bbff836c0ef85ad7a3e5807bb4b23cbd09813e5933baba820a8b00",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.png": "cba507b07d5656ccbe46acf1a02173c95fe4a0c60cd5a6d106a2741f70bf9b36",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_SAR_WEST_260P16X220_DFT_BUFFER.png": "09c5a65c525b19d1fc91b7381ef6957c5c35103236208f3a37e669c380ef6229",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_TRACK_TG16_130P48X62P03_DFT_BUFFER.png": "7b53fadad567ac0ac917ea9173a4dc23ddffdc16c8f201f7e2c71b9e1fd0ee3a",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_VREF_CDM_79P495X75P65_DFT_BUFFER.png": "fce9407f8b4fb1e78d173251629ca66fb11d0ff7b92ef741c3eb84d7d170abfe",
+    "layout/images/a44_20261213_DFT_BUFFER/A44_SECONDARY_ESD_M2_DFT_BUFFER.png": "79331da8480e183e216f3e337c9d0ee9405371813faf8eb1ee559f88b3ddeca4",
+    "layout/images/a44_20261213_DFT_BUFFER/IMAGE_BINDING.json": "990e3d201c52a41c9f4441f100b5a2a6f27b53eff191d3cfae3ac470cca38b4e",
+    "layout/lef/A44_A.lef": "5aa6782d0641025fb0e9802ff089d3c32fcd3cbab9e9c1ce25b095b97c23f2e7",
+    "layout/lef/A44_A_DFT_BUFFER.lef": "5aa6782d0641025fb0e9802ff089d3c32fcd3cbab9e9c1ce25b095b97c23f2e7",
+    "lvs_config.json": "cb618a51e4062f34c29adbd27df3ff58a3eaa5cc4d1f9b024b022d4e5c33efda",
+    "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice": "deddac96aaa91427973c4485fb572b1e3625fa8991057d3547fb53a7b362ba94",
+    "verification/a44_20261213_DFT_BUFFER/organizer/A44.def.tgz": "f5401f8c7c714c34bbf5ada546733e715fc47577fb1b318104ed8dd4b84edcb1",
+    "verification/a44_20261213_DFT_BUFFER/organizer/A44_A.def": "a486a6bfae950e827189b83c16dd03dad4d3ef6316db69473c9e09d18966d42b"
+  },
+  "version": "A44_A_DFT_BUFFER",
+  "version_suffix": "DFT_BUFFER",
+  "selected_case": "A44_A_DFT_BUFFER",
+  "module_naming_map": "layout/MODULE_NAMING_MAP.csv",
+  "image_binding": "layout/images/a44_20261213_DFT_BUFFER/IMAGE_BINDING.json",
+  "versioned_top": {
+    "gds": "gds/A44_A_DFT_BUFFER.gds",
+    "lef": "layout/lef/A44_A_DFT_BUFFER.lef",
+    "def": "layout/def/A44_A_DFT_BUFFER.def",
+    "odb": "layout/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb",
+    "lvs_reference": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
+    "image": "layout/images/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.png"
   },
   "embedded_core": {
-    "public_gds": "gds/A44_SAR_ADC_CORE_1000.gds",
+    "public_gds": "gds/A44_SAR_ADC_CORE_1000_DFT_BUFFER.gds",
     "contract_cell": "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR",
     "origin_um": [
-      55.0,
-      55.0
+      55,
+      55
     ],
     "orientation": "R0",
     "bbox_um": [
-      0.0,
-      0.0,
-      1000.0,
-      1000.0
-    ],
-    "cdac_implementation": "R8_M6 cap x1/3, R13 legal MIM/VBOT breakout, Q2_LINK18_HIER_R1 parent VTOP M5 links, DRIVER_R2 internal current-driven PG reinforcement",
-    "sar_implementation": "TG3G_R7A2 regenerated physical implementation; cell name SAR_LOGIC_ACTUAL_RTL_SS retained"
+      0,
+      0,
+      1000,
+      1000
+    ]
   },
   "components": [
     {
       "role": "CDAC_E",
-      "gds": "gds/components/A44_SAR_ADC_CDAC_E_390X399P7.gds",
       "top": "A44_CDAC_UNIT_E_R8_M6",
-      "bbox_um": [
-        0.0,
-        0.0,
-        390.0,
-        399.7
-      ]
+      "gds": "gds/components/A44_SAR_ADC_CDAC_E_390X399P7_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CDAC_E_390X399P7_DFT_BUFFER.png",
+      "width_um": 390.0,
+      "height_um": 399.7
     },
     {
       "role": "CDAC_W",
-      "gds": "gds/components/A44_SAR_ADC_CDAC_W_390X399P7.gds",
       "top": "A44_CDAC_UNIT_W_R8_M6",
-      "bbox_um": [
-        0.0,
-        0.0,
-        390.0,
-        399.7
-      ]
+      "gds": "gds/components/A44_SAR_ADC_CDAC_W_390X399P7_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CDAC_W_390X399P7_DFT_BUFFER.png",
+      "width_um": 390.0,
+      "height_um": 399.7
     },
     {
       "role": "COMPARATOR",
-      "gds": "gds/components/A44_SAR_ADC_COMPARATOR_168X100.gds",
       "top": "A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9",
-      "bbox_um": [
-        0.0,
-        0.0,
-        168.0,
-        100.0
-      ]
-    },
-    {
-      "role": "SAR_LOGIC",
-      "gds": "gds/components/A44_SAR_ADC_SAR_LOGIC_240X240.gds",
-      "top": "SAR_LOGIC_ACTUAL_RTL_SS",
-      "bbox_um": [
-        0.0,
-        0.0,
-        240.0,
-        240.0
-      ]
+      "gds": "gds/components/A44_SAR_ADC_COMPARATOR_168X100_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_COMPARATOR_168X100_DFT_BUFFER.png",
+      "width_um": 168.0,
+      "height_um": 100.0
     },
     {
       "role": "CLKS_BUFFER",
-      "gds": "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60.gds",
       "top": "A44_CLKS_BUFFER_R1",
-      "bbox_um": [
-        0.0,
-        0.0,
-        120.0,
-        60.0
-      ]
+      "gds": "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CLKS_BUFFER_120X60_DFT_BUFFER.png",
+      "width_um": 120.0,
+      "height_um": 60.0
+    },
+    {
+      "role": "SAR_WEST",
+      "top": "A44_R3_SAR_WEST",
+      "gds": "gds/components/A44_SAR_ADC_SAR_WEST_260P16X220_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_SAR_WEST_260P16X220_DFT_BUFFER.png",
+      "width_um": 260.16,
+      "height_um": 220.0
+    },
+    {
+      "role": "DFT_EAST",
+      "top": "A44_R3_DFT_EAST",
+      "gds": "gds/components/A44_SAR_ADC_DFT_EAST_230P16X220_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_DFT_EAST_230P16X220_DFT_BUFFER.png",
+      "width_um": 230.16,
+      "height_um": 220.0
+    },
+    {
+      "role": "DFT_PAD_CONTROLS",
+      "top": "A44_R3_DFT_PAD_CONTROLS",
+      "gds": "gds/components/A44_SAR_ADC_DFT_PAD_CONTROLS_616P605X30P5_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_DFT_PAD_CONTROLS_616P605X30P5_DFT_BUFFER.png",
+      "width_um": 616.605,
+      "height_um": 30.5
+    },
+    {
+      "role": "INPUT_BUFFER",
+      "top": "A44_INPUT_BUFFER",
+      "gds": "gds/components/A44_SAR_ADC_INPUT_BUFFER_198P4X249P24_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_INPUT_BUFFER_198P4X249P24_DFT_BUFFER.png",
+      "width_um": 198.4,
+      "height_um": 249.24
+    },
+    {
+      "role": "TRACK_TG16",
+      "top": "EQ_TRACK_TG16",
+      "gds": "gds/components/A44_SAR_ADC_TRACK_TG16_130P48X62P03_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_TRACK_TG16_130P48X62P03_DFT_BUFFER.png",
+      "width_um": 130.48,
+      "height_um": 62.03
+    },
+    {
+      "role": "PROGRAM",
+      "top": "A44_PROGRAM",
+      "gds": "gds/components/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.png",
+      "width_um": 57.12,
+      "height_um": 47.04
     },
     {
       "role": "SECONDARY_ESD",
-      "gds": "gds/components/A44_SECONDARY_ESD_M2.gds",
       "top": "io_secondary_5p0",
-      "source_envelope_um": [
-        -42,
-        0,
-        38,
-        76
-      ],
-      "visible_size_um": [
-        79.495,
-        75.65
-      ],
-      "instances": [
-        "XESD_VREFN",
-        "XESD_VINN",
-        "XESD_VINP",
-        "XESD_VREFP"
-      ]
+      "gds": "gds/components/A44_SECONDARY_ESD_M2_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SECONDARY_ESD_M2_DFT_BUFFER.png",
+      "width_um": 79.495,
+      "height_um": 75.65
+    },
+    {
+      "role": "VREF_CDM",
+      "top": "A44_VREF_CDM_SINGLE",
+      "gds": "gds/components/A44_SAR_ADC_VREF_CDM_79P495X75P65_DFT_BUFFER.gds",
+      "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_VREF_CDM_79P495X75P65_DFT_BUFFER.png",
+      "width_um": 79.495,
+      "height_um": 75.65
     }
   ],
-  "binding_files": [
-    "info.yaml",
-    "lvs_config.json",
-    "layout/MODULE_NAMING_MAP.csv",
-    "layout/NAMING_POLICY.json",
-    "layout/CHANGELOG.md",
-    "verification/a44_current_driven_pg_20260908/IMAGE_BINDING.json",
-    "verification/a44_current_driven_pg_20260908/IMPLEMENTATION.json",
-    "verification/a44_current_driven_pg_20260908/STATUS.json"
-  ],
-  "legacy_root": "gds/legacy/pre_def_alignment",
-  "selected_case": "DRIVER_R2_CURRENT_DRIVEN_PG_REPAIR",
-  "layout_phase": "PREFILL",
-  "lvs_reference": "verification/a44_q2_analog_esd/spice/A44_A_lvs_reference.spice",
-  "view_measurements": [
-    {
-      "role": "PROJECT_TOP",
-      "cell": "A44_A",
-      "gds": "gds/A44_A.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_A.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        1110.0,
-        1110.0
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "CORE",
-      "cell": "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR",
-      "gds": "gds/A44_SAR_ADC_CORE_1000.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_SAR_ADC_CORE_1000.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        1000.0,
-        1000.0
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "CDAC_E",
-      "cell": "A44_CDAC_UNIT_E_R8_M6",
-      "gds": "gds/components/A44_SAR_ADC_CDAC_E_390X399P7.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_SAR_ADC_CDAC_E_390X399P7.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        390.0,
-        399.7
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "CDAC_W",
-      "cell": "A44_CDAC_UNIT_W_R8_M6",
-      "gds": "gds/components/A44_SAR_ADC_CDAC_W_390X399P7.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_SAR_ADC_CDAC_W_390X399P7.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        390.0,
-        399.7
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "COMPARATOR",
-      "cell": "A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9",
-      "gds": "gds/components/A44_SAR_ADC_COMPARATOR_168X100.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_SAR_ADC_COMPARATOR_168X100.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        168.0,
-        100.0
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "SAR_LOGIC",
-      "cell": "SAR_LOGIC_ACTUAL_RTL_SS",
-      "gds": "gds/components/A44_SAR_ADC_SAR_LOGIC_240X240.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_SAR_ADC_SAR_LOGIC_240X240.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        240.0,
-        240.0
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "CLKS_BUFFER",
-      "cell": "A44_CLKS_BUFFER_R1",
-      "gds": "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60.gds",
-      "image": "layout/images/current_driven_pg_20260908/A44_SAR_ADC_CLKS_BUFFER_120X60.png",
-      "all_layer_bbox_um": [
-        0.0,
-        0.0,
-        120.0,
-        60.0
-      ],
-      "displayed_layers": [
-        [
-          34,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          42,
-          0
-        ],
-        [
-          46,
-          0
-        ],
-        [
-          75,
-          0
-        ],
-        [
-          81,
-          0
-        ]
-      ],
-      "frame_uses_cell_envelope": true,
-      "canvas_px": [
-        2000,
-        1800
-      ],
-      "hierarchy_preserved": true
-    },
-    {
-      "role": "SECONDARY_ESD",
-      "cell": "io_secondary_5p0",
-      "visible_bbox_um": [
-        -41.685,
-        0.0,
-        37.81,
-        75.65
-      ],
-      "visible_size_um": [
-        79.495,
-        75.65
-      ],
-      "all_layer_bbox_um": [
-        -41.685,
-        0.0,
-        37.81,
-        75.65
-      ],
-      "frame_uses_visible_physical_layers_only": true,
-      "included_layers": [
-        [
-          21,
-          0
-        ],
-        [
-          22,
-          0
-        ],
-        [
-          30,
-          0
-        ],
-        [
-          31,
-          0
-        ],
-        [
-          33,
-          0
-        ],
-        [
-          34,
-          0
-        ],
-        [
-          35,
-          0
-        ],
-        [
-          36,
-          0
-        ],
-        [
-          36,
-          10
-        ]
-      ],
-      "image": "layout/images/q2_analog_esd_20260903/io_secondary_5p0.png",
-      "canvas_px": [
-        1820,
-        1790
-      ],
-      "source_GDS": "gds/A44_A.gds"
-    }
-  ],
-  "ESD": {
-    "macro": "io_secondary_5p0",
-    "pins": [
-      "VREFN",
-      "VINN",
-      "VINP",
-      "VREFP"
-    ],
-    "instances": 4,
-    "series_poly_resistors": 4,
-    "added_diodes": 32
-  },
-  "change_record": "layout/CHANGELOG.md",
-  "previous_repository_layout": {
-    "commit": "5a30eed5dbb3db858119ff30cbfeba4c98259346"
-  },
-  "gds_cell_count": 143,
-  "retained_native_provenance": {
-    "directory": "layout/mag",
-    "commit": "7ed565d81c7d12fbe421034eee4b109fd713054f",
-    "represents_current_GDS": false,
-    "cache": "layout/native_sources/A44_A_Q2_BEFORE_ESD.gds"
-  },
-  "current_driver_r2_provenance": {
-    "record": "verification/a44_current_driven_pg_20260908/IMPLEMENTATION.json",
-    "owner_cells": [
-      "A44_A",
-      "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR",
-      "A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9"
-    ],
-    "additive_metal_rectangles": 209,
-    "additive_ordinary_via_cuts": 1924
-  },
-  "image_binding": "verification/a44_current_driven_pg_20260908/IMAGE_BINDING.json",
-  "physical_checks": "verification/a44_current_driven_pg_20260908/reports/GITHUB_CONFIG_DRC_LVS_R1/SUMMARY.json",
-  "base_implementation_record": "verification/a44_q2_analog_esd/IMPLEMENTATION.json"
+  "fixed_path_aliases": {
+    "gds/A44_A.gds": "gds/A44_A_DFT_BUFFER.gds",
+    "layout/def/A44_A.def": "layout/def/A44_A_DFT_BUFFER.def",
+    "layout/lef/A44_A.lef": "layout/lef/A44_A_DFT_BUFFER.lef",
+    "gds/A44_SAR_ADC_CORE_1000.gds": "gds/A44_SAR_ADC_CORE_1000_DFT_BUFFER.gds",
+    "layout/images/A44_SAR_ADC_CORE_1000.png": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CORE_1000_DFT_BUFFER.png",
+    "gds/components/A44_SAR_ADC_CDAC_E_390X399P7.gds": "gds/components/A44_SAR_ADC_CDAC_E_390X399P7_DFT_BUFFER.gds",
+    "layout/images/A44_SAR_ADC_CDAC_E_390X399P7.png": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CDAC_E_390X399P7_DFT_BUFFER.png",
+    "gds/components/A44_SAR_ADC_CDAC_W_390X399P7.gds": "gds/components/A44_SAR_ADC_CDAC_W_390X399P7_DFT_BUFFER.gds",
+    "layout/images/A44_SAR_ADC_CDAC_W_390X399P7.png": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CDAC_W_390X399P7_DFT_BUFFER.png",
+    "gds/components/A44_SAR_ADC_COMPARATOR_168X100.gds": "gds/components/A44_SAR_ADC_COMPARATOR_168X100_DFT_BUFFER.gds",
+    "layout/images/A44_SAR_ADC_COMPARATOR_168X100.png": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_COMPARATOR_168X100_DFT_BUFFER.png",
+    "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60.gds": "gds/components/A44_SAR_ADC_CLKS_BUFFER_120X60_DFT_BUFFER.gds",
+    "layout/images/A44_SAR_ADC_CLKS_BUFFER_120X60.png": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_CLKS_BUFFER_120X60_DFT_BUFFER.png",
+    "gds/components/A44_SECONDARY_ESD_M2.gds": "gds/components/A44_SECONDARY_ESD_M2_DFT_BUFFER.gds"
+  }
 }

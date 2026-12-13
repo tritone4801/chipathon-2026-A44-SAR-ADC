@@ -1,0 +1,291 @@
+{
+  "variant": "gf180mcuD",
+  "ciel": "2fdf40d5736413bb321c31418462aefc17b919b8",
+  "klayout": "0.30.8",
+  "empty_gds_sha256": "ac1a3e9d214284da2d159b9b775b3fe04738743512065259e018a1c4787a4494",
+  "source_files": {
+    "antenna.rb": "4e00f6f3c3db25bc844a98fb6b7e37bea3dfd141a2836fbec317a3abceb45bfa",
+    "comp.rb": "2f0235387e796a96158b681201d852c1c2bd093cec2f14fd15ef803cda4bd061",
+    "contact.rb": "8b464c190da3ebeddbf1ac78b240fe22251918d88e4084a31b0976cd01f4fe8d",
+    "cup.rb": "6dba4c9ee5555424e04b25b0125ea2ee769ac52afbf4e23eb090d741e0800273",
+    "density.rb": "5c15fd9dce0070d41d6f12e84e63502728a117a64b5307a86a9703f48eefe5ac",
+    "dnwell.rb": "6fd0cbc16f96eaab5c71ae75e92f94a32f2b9ae0967c99891a8375d80c66809c",
+    "drc_bjt.rb": "9f1b5ca6e8123b04c353b52f3ac25b8a8f3e6782a22ea5bab7996976ce61711a",
+    "dualgate.rb": "6b316840af37314ab4a04b5a09bb8fec8ccf7ac09f17dd38fecee9a2e9ac17b0",
+    "dummy_comp.rb": "63f8f3ea05676683a19b4fde02a1f76200b70bbeb49b9f3a7d857eb43e6df769",
+    "dummy_exclude.rb": "5d28ca707b6f6a652632b4fd3a097d1b2c2eb95c423c2836d21a3fa7f7720d8e",
+    "dummy_metal.rb": "6239ec9ddb96a6c5f6a5238b3b0b75bda2e7ca7596a93c258561ff0f17fc9ea3",
+    "dummy_poly2.rb": "63ab114f3be999f76a6f2f20d3d4cfc25fe9353c4726a9c860e2e70bbbd6d244",
+    "efuse.rb": "8688f3952f9b3cb3dfd5a32f61c517af9e87391a75acd320d42b199eed8d52b2",
+    "esd.rb": "ed986bc7bf91c90b17a4b969b3861c9cb84100314392fbea4e0147a7c37fa0e8",
+    "geom.rb": "f8652745b9b78c137f63daab7c8e19c0e349c7093787c8b7ce883d8de0305f96",
+    "guard_ring.rb": "20c8ec2b1d843c299e78a98111dfa46556fbe7e016023a6d2a0cf44bd99ce001",
+    "hres.rb": "eaed4ddef8806d65425512a409a2f7dcdcbe2325a10e797a3cadcecdf9fedd4e",
+    "ldnmos.rb": "f026a12c91807f846a0ad0da2966c2f7a4da8c1188fd58f5136aaf884ad19ca4",
+    "ldpmos.rb": "fb7da8183d20f72969e514ab8108d2f319bd3d57d1557bcda78ea38c863b3edb",
+    "lres.rb": "53dd5a9f68a45e0ea7f90862da7fb43c4f37fae9dd6e72d87b9c99bb7c8337ac",
+    "lvpwell.rb": "4251253299cdc1aa472ff683325e5b1f8eca2afdc05805dabfab31bd07667877",
+    "lvs_bjt.rb": "58bec979196b5b47e391550d1a10b5d54806d261fad0da1edea387b61c2c0688",
+    "mcell.rb": "9ae547d7ab9390e72bcd2db73e74a3a3415ae0b24d995311213e1900bb1716c9",
+    "metal.rb": "d8ba81b38adc8258c867c87a11a653640ad62b78ea61e7de3729b57bea2aee1e",
+    "metaltop.rb": "03cf4113d294a9e8d445cee4a01ce60db055dd93a1cb41b1ac704675f26c7da3",
+    "metaltop_30k.rb": "87d519bea0754a5436398af87650eec7e080cf900e4f89c54fbbe1ff220fbbfb",
+    "mim_a.rb": "e712155c89e0e55f1441e4588b9ff61d15d467a0136fa9b9f13e67c83ddbb40a",
+    "mim_b.rb": "79ac589f69f3a983e253e6c6e15df52180b2b9bf1d760aeb033312c45f1b1dc4",
+    "mslot.rb": "e13b27c8dbff98162a96a0f2483ab25f41666d8757ccfbb2ca72d9d85766bbce",
+    "nat.rb": "1af61b1c2ec2f91470001ab9fdb0dd6ff86cc513d06008cfd897e4124170440c",
+    "nplus.rb": "e848b12c408a32acb5aafbcd605f4d6a13f3efc496a18f2045f17bbd5aa91514",
+    "nwell.rb": "fe65056bf6179fe43f6f4f2923f3966d03a1231ab310ff6c175c07080d9290ae",
+    "otp_mk.rb": "41e33d7ce9796602c154edc903db259f46a11c61df16039a8fe713751a87b9c7",
+    "poly2.rb": "e1ecf7aef5a3376a8371a8b9578c3479ba925ed7c2cc4f1a8688f1e96ba8ec08",
+    "pplus.rb": "0cb0ea019125c68bf514c1c3a2c79ff87c87e8d740b695066bad6955e4444f7c",
+    "pres.rb": "4a2d2806dad4e876f3629283caba67be8c3f00af10b2db36c6329dfb9bf37ff8",
+    "sab.rb": "b2bb0b46c9188fae59a44c7cda468db8f16b16b1b77cad309d429241ea5c2d36",
+    "sram_3p3.rb": "cf4535d0577df23780c487715fb2779f518d0fb93535c0ce95b898d6fadadde1",
+    "sram_5p0.rb": "c6a8f80947b071fc15e3ed98261d37c5debc73ac9d2d65012b31da9d3d731e7c",
+    "via.rb": "b7e1ac7fa937de309ddf804d28d75a2e5c8baca21775a91b29babb822883870f",
+    "ymtp_mk.rb": "ca5956582c8639bcf0c4a1f76d7bfd4eaaa91c5c221592051f3a83ad3b264836"
+  },
+  "flat_CUP": {
+    "total_per_report": 7656,
+    "distinct_marker_records": 5104,
+    "added": 0,
+    "removed": 0,
+    "slot_overlap": 0,
+    "nearest_slot_bbox_clearance_linf_um": 288.0,
+    "byte_identical_reports": true,
+    "waiver": false
+  },
+  "notes": [
+    "The mainOrg control reproduces the published report on 85ae288.",
+    "native and nativeExtended used the unchanged Linux deck. Other local runs use a Windows path separator adaptation and a guard for the 41 rule files.",
+    "ringClean denotes the assembly using the clean user block. Deep item counts depend on hierarchy. Use flat CUP reports for the absolute comparison."
+  ],
+  "runs": {
+    "mainOrg": {
+      "sha256": "d50bdef5dcd34446917ecd78ec01d4822afedd8ae6a84c7c8509905141a5ccee",
+      "top": "A44_A",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 718,
+      "categories_evaluated": 722,
+      "items": 2,
+      "counts": {
+        "'NW.2b_LV'": 2
+      },
+      "sha_report": "61bbffc423fda0ea0334ab8cd8bc1e742b29aa4849e31210e7dd9273f5a4a7c1",
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density,-dummy,-cup"
+      }
+    },
+    "a6Full": {
+      "sha256": "6b680df1f296ee86ca113327201b820814a2fcf25133d9a4fbc9ca981479c617",
+      "top": "A44_A",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 767,
+      "categories_evaluated": 763,
+      "items": 2,
+      "counts": {
+        "'NW.2b_LV'": 2
+      },
+      "sha_report": "94291f9880e3b1d37b9d5a0d8745b2f093897bd1fe6e0ac3b38add27227b4b20",
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density"
+      }
+    },
+    "shipOrg": {
+      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "top": "A44_A",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 718,
+      "categories_evaluated": 722,
+      "items": 0,
+      "counts": {},
+      "sha_report": "2f91b99358d79c0bd45fe880d43a202cc07a27ede82e66251a7aabad59b5d6b4",
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density,-dummy,-cup"
+      }
+    },
+    "shipExtended": {
+      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "top": "A44_A",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 767,
+      "categories_evaluated": 763,
+      "items": 0,
+      "counts": {},
+      "sha_report": "4c5ae8c7f6e425aa8ab343888452eb1c04bb9e94ca9be08e575ce79cf4220e46",
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density"
+      }
+    },
+    "shipFlatGds": {
+      "sha256": "146502753e3c9503a31f5f31647bb3856b00e37c563f92b16f815333c4cc8ae0",
+      "top": "A44_A",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 718,
+      "categories_evaluated": 722,
+      "items": 0,
+      "counts": {},
+      "sha_report": "2f91b99358d79c0bd45fe880d43a202cc07a27ede82e66251a7aabad59b5d6b4",
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density,-dummy,-cup"
+      }
+    },
+    "ringClean": {
+      "sha256": "971f2708ae6e086701e562e04f7c1ceca0f3e7ad8eece421edc3a39dad934f7f",
+      "top": "A44_A_IN_PADRING",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 767,
+      "categories_evaluated": 763,
+      "items": 928,
+      "counts": {
+        "'CUP.3'": 928
+      },
+      "sha_report": "d290c86672968a7ac459857ea7d98ab608b20969a781e8e30e99355580c08a9d",
+      "options": {
+        "topcell": "A44_A_IN_PADRING",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density"
+      }
+    },
+    "ringEmpty": {
+      "sha256": "ac1a3e9d214284da2d159b9b775b3fe04738743512065259e018a1c4787a4494",
+      "top": "A44_A_IN_PADRING",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 767,
+      "categories_evaluated": 763,
+      "items": 522,
+      "counts": {
+        "'CUP.3'": 522
+      },
+      "sha_report": "bb9749fc33b178117d66e9e55ee3f01e8584d7e2ab979a28617a5da39342ff46",
+      "options": {
+        "topcell": "A44_A_IN_PADRING",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "deep",
+        "decks": "all,-density"
+      }
+    },
+    "shipCUP": {
+      "sha256": "971f2708ae6e086701e562e04f7c1ceca0f3e7ad8eece421edc3a39dad934f7f",
+      "top": "A44_A_IN_PADRING",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 10,
+      "categories_evaluated": 2,
+      "items": 7656,
+      "counts": {
+        "'CUP.3'": 7656
+      },
+      "sha_report": "0f4a6c71f4019b51198f10c3ec09b6149cb8abd86cab90d77443c606970a810f",
+      "options": {
+        "topcell": "A44_A_IN_PADRING",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "flat",
+        "decks": "cup"
+      }
+    },
+    "emptyCUP": {
+      "sha256": "ac1a3e9d214284da2d159b9b775b3fe04738743512065259e018a1c4787a4494",
+      "top": "A44_A_IN_PADRING",
+      "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
+      "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
+      "rules_logged": 10,
+      "categories_evaluated": 2,
+      "items": 7656,
+      "counts": {
+        "'CUP.3'": 7656
+      },
+      "sha_report": "0f4a6c71f4019b51198f10c3ec09b6149cb8abd86cab90d77443c606970a810f",
+      "options": {
+        "topcell": "A44_A_IN_PADRING",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "3",
+        "run_mode": "flat",
+        "decks": "cup"
+      }
+    },
+    "native": {
+      "top": "A44_A",
+      "categories_evaluated": 722,
+      "items": 0,
+      "sha_report": "c34a557c129905dffb29c52a4acf770351e485fc4abb9be9260d692e9abcac40",
+      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "deck_sha256": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
+      "rules_logged": 718,
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "2",
+        "run_mode": "deep",
+        "decks": "all,-density,-dummy,-cup"
+      }
+    },
+    "organizer": {
+      "top": "A44_A",
+      "categories_evaluated": 722,
+      "items": 2,
+      "sha_report": "17ad4281636306e173df8d49a0fd3b5f8264d888a802dd5d4f44760c4ccf908d",
+      "url": "https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7576542909",
+      "archive_sha256": "d7fc165bbe84458b8b8963c2d0da06c0f5c7bc9e816650e5d4832e4843ddaf49"
+    },
+    "nativeExtended": {
+      "top": "A44_A",
+      "categories_evaluated": 763,
+      "items": 0,
+      "sha_report": "f88366f59f88da05acfc5d47f93be09775d86908970135e133a0e619bbbb646b",
+      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "deck_sha256": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
+      "rules_logged": 767,
+      "options": {
+        "topcell": "A44_A",
+        "variant": "gf180mcuD",
+        "workers": "1",
+        "threads": "2",
+        "run_mode": "deep",
+        "decks": "all,-density"
+      }
+    }
+  }
+}

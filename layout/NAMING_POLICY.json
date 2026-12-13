@@ -1,26 +1,24 @@
 {
-  "schema": "a44-public-module-naming-v1",
+  "schema": "a44-public-module-naming-v2",
   "authority": {
-    "def": "layout/def/A44_A.def",
+    "def": "verification/a44_20261213_DFT_BUFFER/organizer/A44_A.def",
     "design": "A44_A",
-    "official_pin_count": 89,
-    "conflict_rule": "DEF_AND_FROZEN_HIERARCHY_CONTRACT_WINS"
+    "official_pin_count": 124
   },
-  "public_name_rule": "A44_SAR_ADC_<FUNCTION>_<BBOX_W>X<BBOX_H>",
+  "top": "Preserve the organizer design name and case.",
+  "embedded": "Preserve master names in the slot GDS hierarchy.",
+  "inventory": "layout/a44_20261213_DFT_BUFFER/CELL_INVENTORY.csv",
+  "slot_gds": "gds/A44_A.gds",
+  "archived": "The former 240 x 240 SAR logic belongs to the previous design.",
+  "version_suffix": "DFT_BUFFER",
+  "selected_case": "A44_A_DFT_BUFFER",
+  "public_name_rule": "A44_SAR_ADC_<FUNCTION>_<WIDTH>X<HEIGHT>_DFT_BUFFER",
+  "decimal_encoding": "Use P for the decimal point in micrometre dimensions.",
   "exceptions": {
-    "project_top": "A44_A is retained exactly because DESIGN A44_A is defined by the official DEF.",
-    "core": "A44_SAR_ADC_CORE_1000 is retained because the DEF-bound public contract already carries the 1000 um size token.",
-    "decimal_encoding": "P denotes the decimal point in a physical dimension; 399P7 means 399.7 um.",
-    "secondary_esd": "Official io_secondary_5p0 cell names are retained; public filename A44_SECONDARY_ESD_M2.gds identifies its role."
+    "project_top": "A44_A_DFT_BUFFER",
+    "core": "A44_SAR_ADC_CORE_1000_DFT_BUFFER",
+    "secondary_esd": "A44_SECONDARY_ESD_M2_DFT_BUFFER"
   },
-  "scope": {
-    "public_artifact_filenames_normalized": true,
-    "def_design_changed": false,
-    "def_ports_changed": false,
-    "def_connectivity_changed": false,
-    "gds_internal_cell_names_changed": false,
-    "change": "Existing VMP3 GDS publication: MIM M5 coverFT and additive parent PG geometry."
-  },
-  "selected_case": "Q2_ANALOG_ESD_MSLOT_COVERFT_PG_VMP3_DIAGNOSTIC",
-  "presentation_rule": "Public stems and GDS cell envelopes are retained. Current images display saved metal/MIM layers in each cell envelope."
+  "submission": "A44_A remains the DEF design, GDS top and source subcircuit. The submission tool reads gds/A44_A.gds.",
+  "module_map": "layout/MODULE_NAMING_MAP.csv"
 }

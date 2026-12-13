@@ -1,5 +1,15 @@
 # Layout updates
 
+## 2026-12-13 — A44_A_DFT_BUFFER
+
+- Published 14 [GDS views and images](README.md) with the `_DFT_BUFFER` suffix, including the input buffer, west SAR, east DFT and DFT pad controls.
+- Kept `A44_A` as the organizer top. The fixed GDS, DEF and LEF entry files match their versioned downloads byte for byte.
+- Rebuilt OpenDB with the GF180D nominal technology LEF pinned by the organizer. All 35 reconstructed layers have zero mask XOR.
+- Integrated the DFT R3 slot with the December organizer DEF. All 22 team pads, 124 terminals and 162 Metal2 landings match.
+- Increased two N-well gaps to 1.60 µm and resized the two grounded XC8 plates. Updated their reference parameters.
+- Replaced the selected DEF, LEF, GDS and project LVS source. Added the OpenDB view and replay scripts.
+- Documented the retained ring CUP.3 markers, unused receiver pins and limits on performance claims in the [verification record](../verification/a44_20261213_DFT_BUFFER/README.md).
+
 ## 2026-09-08 — current-driven PG repair
 
 - Replaced the selected `A44_A` GDS with the retained local `DRIVER_R2` candidate based on GitHub commit `5a30eed`.

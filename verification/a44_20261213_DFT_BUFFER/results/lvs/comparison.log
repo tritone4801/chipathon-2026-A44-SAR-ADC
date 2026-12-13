@@ -1,0 +1,470 @@
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0_m4m5_noshield are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0_m4m5_noshield       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0_m4m5_noshield are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell ppolyf_u and Circuit 2 cell ppolyf_u are black boxes.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_u is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u                        |Circuit 2: ppolyf_u                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u and ppolyf_u are equivalent.
+
+Circuit 1 cell ppolyf_s and Circuit 2 cell ppolyf_s are black boxes.
+Warning: Equate pins:  cell ppolyf_s is a placeholder, treated as a black box.
+Warning: Equate pins:  cell ppolyf_s is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: ppolyf_s                        |Circuit 2: ppolyf_s                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_s and ppolyf_s are equivalent.
+
+Circuit 1 cell nfet_06v0_nvt and Circuit 2 cell nfet_06v0_nvt are black boxes.
+Warning: Equate pins:  cell nfet_06v0_nvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_06v0_nvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_06v0_nvt                   |Circuit 2: nfet_06v0_nvt                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_06v0_nvt and nfet_06v0_nvt are equivalent.
+Flattening unmatched subcell A44_Q2_BASE_REF in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell A44_CLKS_BUFFER in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell A44_CDAC_UNIT_TRANS_DRIVER in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C2_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH in circuit A44_A (1)(4 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(4 instances)
+Flattening unmatched subcell A44_C4_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell A44_C8_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH in circuit A44_A (1)(16 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(16 instances)
+Flattening unmatched subcell A44_C16_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH in circuit A44_A (1)(32 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(32 instances)
+Flattening unmatched subcell A44_C64_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH_MSB40 in circuit A44_A (1)(128 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(128 instances)
+Flattening unmatched subcell A44_SWITCH_TRANS_TG8 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C32_SWITCH in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_C1_SWITCH in circuit A44_A (1)(64 instances)
+Flattening unmatched subcell A44_CAP_SWITCH in circuit A44_A (1)(64 instances)
+Flattening unmatched subcell A44_CONVERSION_BUFFER in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_Comparator_StrongARM in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell A44_R3_SAR_WEST in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__antenna in circuit A44_A (1)(6 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__inv_4 in circuit A44_A (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor2_1 in circuit A44_A (1)(44 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor3_4 in circuit A44_A (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or2_1 in circuit A44_A (1)(21 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand2_1 in circuit A44_A (1)(48 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 in circuit A44_A (1)(7 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyd_1 in circuit A44_A (1)(86 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 in circuit A44_A (1)(72 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand2_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or2_4 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and2_1 in circuit A44_A (1)(9 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand2_4 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand4_2 in circuit A44_A (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi22_4 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkinv_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and3_1 in circuit A44_A (1)(6 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand3_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand4_1 in circuit A44_A (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai21_1 in circuit A44_A (1)(14 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand4_4 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__mux2_2 in circuit A44_A (1)(27 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor3_1 in circuit A44_A (1)(9 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor3_2 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and4_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi21_1 in circuit A44_A (1)(14 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 in circuit A44_A (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi221_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai211_1 in circuit A44_A (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai211_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor4_1 in circuit A44_A (1)(6 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor4_4 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 in circuit A44_A (1)(36 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffnsnq_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xor2_1 in circuit A44_A (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand3_1 in circuit A44_A (1)(14 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or4_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 in circuit A44_A (1)(11 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai22_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai31_1 in circuit A44_A (1)(6 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai221_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai32_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__mux2_1 in circuit A44_A (1)(15 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xnor2_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 in circuit A44_A (1)(17 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffq_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffnq_1 in circuit A44_A (1)(7 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 in circuit A44_A (1)(27 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_8 in circuit A44_A (1)(33 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 in circuit A44_A (1)(19 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or2_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xor3_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and2_4 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xor2_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__tieh in circuit A44_A (1)(27 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlya_1 in circuit A44_A (1)(19 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__latrnq_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__latq_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell A44_R3_RAIL_RX in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__invz_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor4_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand4_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__inv_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__buf_2 in circuit A44_A (1)(11 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__buf_1 in circuit A44_A (1)(22 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__buf_4 in circuit A44_A (1)(31 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyc_1 in circuit A44_A (1)(93 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and2_2 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffnrnq_2 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__tiel in circuit A44_A (1)(68 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__icgtn_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__fillcap_8 in circuit A44_A (1)(108 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__fillcap_4 in circuit A44_A (1)(293 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__fillcap_16 in circuit A44_A (1)(67 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__fillcap_32 in circuit A44_A (1)(23 instances)
+Flattening unmatched subcell A44_R3_DFT_EAST in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 in circuit A44_A (1)(44 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor3_1 in circuit A44_A (1)(14 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor2_1 in circuit A44_A (1)(29 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand2_1 in circuit A44_A (1)(35 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__mux2_1 in circuit A44_A (1)(55 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and2_1 in circuit A44_A (1)(18 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand3_1 in circuit A44_A (1)(14 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xnor2_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand4_1 in circuit A44_A (1)(14 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or2_1 in circuit A44_A (1)(13 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xor2_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or4_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor4_1 in circuit A44_A (1)(13 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai32_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 in circuit A44_A (1)(16 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or3_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai21_1 in circuit A44_A (1)(21 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai211_1 in circuit A44_A (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and4_1 in circuit A44_A (1)(6 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi21_1 in circuit A44_A (1)(24 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi222_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai221_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai22_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and3_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai31_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 in circuit A44_A (1)(86 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyd_1 in circuit A44_A (1)(8 instances)
+Flattening unmatched subcell A44_INPUT_BUFFER in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell A44_PROGRAM in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand3_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor2_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xor2_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__inv_2 in circuit A44_A (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and2_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and3_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1 in circuit A44_A (1)(3 instances)
+Flattening unmatched subcell EQ_TRACK_TG16 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell EQ_CLOCK_DRIVER in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyc_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyd_1 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyb_1 in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__inv_2 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand3_4 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__inv_8 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__buf_16 in circuit A44_A (1)(1 instance)
+Flattening unmatched subcell A44_VREF_CDM_SINGLE in circuit A44_A (1)(2 instances)
+Flattening unmatched subcell A44_SECONDARY_ESD_M2_SCHEM in circuit A44_A (1)(2 instances)
+
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[7]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[6]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[5]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[4]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[3]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[2]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[1]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[0]
+Cell SLOT_FLAT (0) disconnected node: DFT_SDO_IN
+Cell SLOT_FLAT (0) disconnected node: DFT_MON_IN
+Cell A44_A (1) disconnected node: DOUT_IN[7]
+Cell A44_A (1) disconnected node: DOUT_IN[6]
+Cell A44_A (1) disconnected node: DOUT_IN[5]
+Cell A44_A (1) disconnected node: DOUT_IN[4]
+Cell A44_A (1) disconnected node: DOUT_IN[3]
+Cell A44_A (1) disconnected node: DOUT_IN[2]
+Cell A44_A (1) disconnected node: DOUT_IN[1]
+Cell A44_A (1) disconnected node: DOUT_IN[0]
+Cell A44_A (1) disconnected node: DFT_SDO_IN
+Cell A44_A (1) disconnected node: DFT_MON_IN
+Class SLOT_FLAT (0):  Merged 5744 parallel devices.
+Class A44_A (1):  Merged 2490 parallel devices.
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[7]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[6]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[5]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[4]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[3]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[2]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[1]
+Cell SLOT_FLAT (0) disconnected node: DOUT_IN[0]
+Cell SLOT_FLAT (0) disconnected node: DFT_SDO_IN
+Cell SLOT_FLAT (0) disconnected node: DFT_MON_IN
+Cell A44_A (1) disconnected node: DOUT_IN[7]
+Cell A44_A (1) disconnected node: DOUT_IN[6]
+Cell A44_A (1) disconnected node: DOUT_IN[5]
+Cell A44_A (1) disconnected node: DOUT_IN[4]
+Cell A44_A (1) disconnected node: DOUT_IN[3]
+Cell A44_A (1) disconnected node: DOUT_IN[2]
+Cell A44_A (1) disconnected node: DOUT_IN[1]
+Cell A44_A (1) disconnected node: DOUT_IN[0]
+Cell A44_A (1) disconnected node: DFT_SDO_IN
+Cell A44_A (1) disconnected node: DFT_MON_IN
+Subcircuit summary:
+Circuit 1: SLOT_FLAT                       |Circuit 2: A44_A                           
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (9818->8652)                     |nfet_05v0 (9818->8652)                     
+pfet_05v0 (9904->8614)                     |pfet_05v0 (9904->8614)                     
+nfet_03v3 (1916->385)                      |nfet_03v3 (1828->385)                      
+pfet_03v3 (2072->385)                      |pfet_03v3 (2008->385)                      
+cap_mim_2f0_m4m5_noshield (268->262)       |cap_mim_2f0_m4m5_noshield (268->262)       
+nfet_06v0_nvt (36->4)                      |nfet_06v0_nvt (36->4)                      
+diode_nd2ps_06v0 (23->7)                   |diode_nd2ps_06v0 (23->7)                   
+diode_pd2nw_06v0 (23->7)                   |diode_pd2nw_06v0 (23->7)                   
+ppolyf_u (15)                              |ppolyf_u (15)                              
+ppolyf_s (2)                               |ppolyf_s (2)                               
+Number of devices: 18333                   |Number of devices: 18333                   
+Number of nets: 11043                      |Number of nets: 11043                      
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 358 symmetries.
+
+Subcircuit pins:
+Circuit 1: SLOT_FLAT                       |Circuit 2: A44_A                           
+-------------------------------------------|-------------------------------------------
+CLKS_PU                                    |CLKS_PU                                    
+CLKS_PD                                    |CLKS_PD                                    
+DOUT_CS[7]                                 |DOUT_CS[7]                                 
+DOUT_SL[7]                                 |DOUT_SL[7]                                 
+DOUT_IE[7]                                 |DOUT_IE[7]                                 
+DOUT_PU[7]                                 |DOUT_PU[7]                                 
+DOUT_PD[7]                                 |DOUT_PD[7]                                 
+DOUT_PDRV0[7]                              |DOUT_PDRV0[7]                              
+DOUT_CS[6]                                 |DOUT_CS[6]                                 
+DOUT_SL[6]                                 |DOUT_SL[6]                                 
+DOUT_IE[6]                                 |DOUT_IE[6]                                 
+DOUT_PU[6]                                 |DOUT_PU[6]                                 
+DOUT_PD[6]                                 |DOUT_PD[6]                                 
+DOUT_PDRV0[6]                              |DOUT_PDRV0[6]                              
+DOUT_CS[5]                                 |DOUT_CS[5]                                 
+DOUT_SL[5]                                 |DOUT_SL[5]                                 
+DOUT_IE[5]                                 |DOUT_IE[5]                                 
+DOUT_PU[5]                                 |DOUT_PU[5]                                 
+DOUT_PD[5]                                 |DOUT_PD[5]                                 
+DOUT_PDRV0[5]                              |DOUT_PDRV0[5]                              
+DOUT_CS[4]                                 |DOUT_CS[4]                                 
+DOUT_SL[4]                                 |DOUT_SL[4]                                 
+DOUT_IE[4]                                 |DOUT_IE[4]                                 
+DOUT_PU[4]                                 |DOUT_PU[4]                                 
+DOUT_PD[4]                                 |DOUT_PD[4]                                 
+DOUT_PDRV0[4]                              |DOUT_PDRV0[4]                              
+DOUT_CS[3]                                 |DOUT_CS[3]                                 
+DOUT_SL[3]                                 |DOUT_SL[3]                                 
+DOUT_IE[3]                                 |DOUT_IE[3]                                 
+DOUT_PU[3]                                 |DOUT_PU[3]                                 
+DOUT_PD[3]                                 |DOUT_PD[3]                                 
+DOUT_PDRV0[3]                              |DOUT_PDRV0[3]                              
+DOUT_CS[2]                                 |DOUT_CS[2]                                 
+DOUT_SL[2]                                 |DOUT_SL[2]                                 
+DOUT_IE[2]                                 |DOUT_IE[2]                                 
+DOUT_PU[2]                                 |DOUT_PU[2]                                 
+DOUT_PD[2]                                 |DOUT_PD[2]                                 
+DOUT_PDRV0[2]                              |DOUT_PDRV0[2]                              
+DOUT_CS[1]                                 |DOUT_CS[1]                                 
+DOUT_SL[1]                                 |DOUT_SL[1]                                 
+DOUT_IE[1]                                 |DOUT_IE[1]                                 
+DOUT_PU[1]                                 |DOUT_PU[1]                                 
+DOUT_PD[1]                                 |DOUT_PD[1]                                 
+DOUT_PDRV0[1]                              |DOUT_PDRV0[1]                              
+DOUT_CS[0]                                 |DOUT_CS[0]                                 
+DOUT_SL[0]                                 |DOUT_SL[0]                                 
+DOUT_IE[0]                                 |DOUT_IE[0]                                 
+DOUT_PU[0]                                 |DOUT_PU[0]                                 
+DOUT_PD[0]                                 |DOUT_PD[0]                                 
+DOUT_PDRV1[0]                              |DOUT_PDRV1[0]                              
+DFT_EN_PU                                  |DFT_EN_PU                                  
+DFT_CS_N_PD                                |DFT_CS_N_PD                                
+DFT_SCLK_PU                                |DFT_SCLK_PU                                
+DFT_SDI_PU                                 |DFT_SDI_PU                                 
+DFT_SDO_CS                                 |DFT_SDO_CS                                 
+DFT_SDO_SL                                 |DFT_SDO_SL                                 
+DFT_SDO_IE                                 |DFT_SDO_IE                                 
+DFT_SDO_PU                                 |DFT_SDO_PU                                 
+DFT_SDO_PD                                 |DFT_SDO_PD                                 
+DFT_SDO_PDRV0                              |DFT_SDO_PDRV0                              
+DFT_STEP_PU                                |DFT_STEP_PU                                
+DFT_MON_CS                                 |DFT_MON_CS                                 
+DFT_MON_SL                                 |DFT_MON_SL                                 
+DFT_MON_IE                                 |DFT_MON_IE                                 
+DFT_MON_PU                                 |DFT_MON_PU                                 
+DFT_MON_PD                                 |DFT_MON_PD                                 
+DFT_MON_PDRV0                              |DFT_MON_PDRV0                              
+DOUT_OE[7]                                 |DOUT_OE[7]                                 
+DOUT_PDRV1[7]                              |DOUT_PDRV1[7]                              
+DOUT_OE[6]                                 |DOUT_OE[6]                                 
+DOUT_PDRV1[6]                              |DOUT_PDRV1[6]                              
+DOUT_OE[5]                                 |DOUT_OE[5]                                 
+DOUT_PDRV1[5]                              |DOUT_PDRV1[5]                              
+DOUT_OE[4]                                 |DOUT_OE[4]                                 
+DOUT_PDRV1[4]                              |DOUT_PDRV1[4]                              
+DOUT_OE[3]                                 |DOUT_OE[3]                                 
+DOUT_PDRV1[3]                              |DOUT_PDRV1[3]                              
+DOUT_OE[2]                                 |DOUT_OE[2]                                 
+DOUT_PDRV1[2]                              |DOUT_PDRV1[2]                              
+DOUT_OE[1]                                 |DOUT_OE[1]                                 
+DOUT_PDRV1[1]                              |DOUT_PDRV1[1]                              
+DOUT_OE[0]                                 |DOUT_OE[0]                                 
+DOUT_PDRV0[0]                              |DOUT_PDRV0[0]                              
+DFT_EN_PD                                  |DFT_EN_PD                                  
+DFT_CS_N_PU                                |DFT_CS_N_PU                                
+DFT_SCLK_PD                                |DFT_SCLK_PD                                
+DFT_SDI_PD                                 |DFT_SDI_PD                                 
+DFT_SDO_OE                                 |DFT_SDO_OE                                 
+DFT_SDO_PDRV1                              |DFT_SDO_PDRV1                              
+DFT_STEP_PD                                |DFT_STEP_PD                                
+DFT_MON_OE                                 |DFT_MON_OE                                 
+DFT_MON_PDRV1                              |DFT_MON_PDRV1                              
+VREFN                                      |VREFN                                      
+VINN                                       |VINN                                       
+VINP                                       |VINP                                       
+VREFP                                      |VREFP                                      
+DFT_EN                                     |DFT_EN                                     
+DFT_SDO_OUT                                |DFT_SDO_OUT                                
+DFT_CS_N                                   |DFT_CS_N                                   
+DFT_MON_OUT                                |DFT_MON_OUT                                
+VDD                                        |VDD                                        
+CLKS                                       |CLKS                                       
+DFT_STEP                                   |DFT_STEP                                   
+DFT_SCLK                                   |DFT_SCLK                                   
+DFT_SDI                                    |DFT_SDI                                    
+DOUT_OUT[7]                                |DOUT_OUT[7]                                
+DOUT_OUT[0]                                |DOUT_OUT[0]                                
+DOUT_OUT[3]                                |DOUT_OUT[3]                                
+DOUT_OUT[1]                                |DOUT_OUT[1]                                
+DOUT_OUT[6]                                |DOUT_OUT[6]                                
+DOUT_OUT[5]                                |DOUT_OUT[5]                                
+DOUT_OUT[4]                                |DOUT_OUT[4]                                
+DOUT_OUT[2]                                |DOUT_OUT[2]                                
+GND                                        |GND                                        
+DOUT_IN[7]                                 |DOUT_IN[7]                                 
+DOUT_IN[6]                                 |DOUT_IN[6]                                 
+DOUT_IN[5]                                 |DOUT_IN[5]                                 
+DOUT_IN[4]                                 |DOUT_IN[4]                                 
+DOUT_IN[3]                                 |DOUT_IN[3]                                 
+DOUT_IN[2]                                 |DOUT_IN[2]                                 
+DOUT_IN[1]                                 |DOUT_IN[1]                                 
+DOUT_IN[0]                                 |DOUT_IN[0]                                 
+DFT_SDO_IN                                 |DFT_SDO_IN                                 
+DFT_MON_IN                                 |DFT_MON_IN                                 
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes SLOT_FLAT and A44_A are equivalent.
+
+Final result: Circuits match uniquely.
+.

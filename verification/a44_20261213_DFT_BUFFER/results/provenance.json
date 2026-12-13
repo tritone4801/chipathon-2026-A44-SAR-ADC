@@ -1,0 +1,37 @@
+{
+  "organizer": "https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7633916900",
+  "archive": "https://github.com/user-attachments/files/36241381/A44.def.tgz",
+  "archive_sha256": "f5401f8c7c714c34bbf5ada546733e715fc47577fb1b318104ed8dd4b84edcb1",
+  "slot_def_sha256": "a486a6bfae950e827189b83c16dd03dad4d3ef6316db69473c9e09d18966d42b",
+  "info_sha256": "fff672faa674875da5fc19023497925696119fc448c056851f2b1404b50a16c5",
+  "target_repo": "https://github.com/tritone4801/chipathon-2026-A44-SAR-ADC",
+  "parent": "85ae288c8b5d1bc10ce72e71a33e9dba587fcb5f",
+  "parent_gds_sha256": "d50bdef5dcd34446917ecd78ec01d4822afedd8ae6a84c7c8509905141a5ccee",
+  "input_local_commit": "204bab1718702fcc07ea1467192e33bb64f475f8",
+  "input_path": "verification/a44_track150/physical/A44_A.gds",
+  "input_gds_sha256": "6b680df1f296ee86ca113327201b820814a2fcf25133d9a4fbc9ca981479c617",
+  "slot_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "before_library_separation_sha256": "62d607580031f18424b5f2309bef4f26012fd8c3b498e106512e865c0d513607",
+  "project_source_sha256": "deddac96aaa91427973c4485fb572b1e3625fa8991057d3547fb53a7b362ba94",
+  "magic": "8.3.693",
+  "magic_commit": "9fd4ee57386c08346b20389a55e4eb9d32553979",
+  "netgen": "1.5.318",
+  "openroad": "26Q2-254-g61932e897",
+  "ciel_release": "https://github.com/fossi-foundation/ciel-releases/releases/tag/gf180mcu-2fdf40d5736413bb321c31418462aefc17b919b8",
+  "archives_sha256": {
+    "common.tar.zst": "b8c0dc85e2908e04daf7e52317ed5575e02d1f9f2098e44d22ec19805d30aaed",
+    "gf180mcu_fd_sc_mcu7t5v0.tar.zst": "f97251409e2ec3e8b2ab09fc032573582f1ba4690ea8eda062b4d7f67e987d29",
+    "magic_source.tar.gz": "dcdfdd40058b4f2029cce20d12e0225ae415fda42d3980eafbbfe53ba54fc6e9"
+  },
+  "io_gds_sha256": "5cd8253ed1d973244acfd9379c6b5236e0e8dacb15b0eb542574f78004a5c75f",
+  "release": "A44_A_DFT_BUFFER",
+  "project_source_path": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
+  "config_sha256": "cb618a51e4062f34c29adbd27df3ff58a3eaa5cc4d1f9b024b022d4e5c33efda",
+  "techlef_sha256": "842b186318d53844561af4ec530b4e30d8ba519bcc58d512a363ef255acc7abd",
+  "odb_sha256": "3ea1400c12b2217f2b816c356a838f2d19b605c023558370d0e5acd0b155e165",
+  "prior_odb": {
+    "sha256": "8f61375000a286847d81e3838ce3e86e07677c6a0d5aef4f2101e79ff9997ede",
+    "techlef_sha256": "1e15a88b384e015e5609a163fb8ce961309e122d450a69e189e57e528d464d65",
+    "change": "Rebuilt with the organizer Ciel nominal technology LEF. Four ANTENNAGATEPLUSDIFF values change from 2 to 15. All 35 mask layers retain zero XOR."
+  }
+}

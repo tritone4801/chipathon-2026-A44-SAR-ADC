@@ -1,0 +1,371 @@
+
+Magic 8.3 revision 693 - Compiled on Sun Dec 13 05:29:36 PM CET 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology gf180mcuD ...
+10 Magic internal units = 1 Lambda
+Input style import: scaleFactor=10, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Scaled tech values by 10 / 1 to match internal grid scaling
+Loading gf180mcuD Device Generator Menu ...
+Loading "/out/publish_DFT_BUFFER/lvs/extract.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: A44_A
+Reading "R8W__pfet_03v3_XNC3G5_CDM3".
+Reading "R8W__nfet_03v3_ATEY9D_CDM3".
+Reading "R8E__pfet_03v3_XNC3G5_CDM3".
+Reading "R8E__nfet_03v3_ATEY9D_CDM3".
+Reading "R8W__pfet_03v3_FKHA32".
+Reading "R8W__pfet_03v3_X2N4NU".
+Reading "R8W__nfet_03v3_GE79XY".
+Reading "R8W__nfet_03v3_9HSG6M".
+Reading "R8W__pfet_03v3_PUCBRS".
+Reading "R8W__pfet_03v3_TTAYZ7".
+Reading "R8W__nfet_03v3_YTQ48T".
+Reading "R8W__nfet_03v3_YTZ44F".
+Reading "R8W__A44_G6_PFET_M3_GUARD0_R0".
+Reading "R8W__A44_G6_NFET_M3_GUARD0_R0".
+Reading "R8E__pfet_03v3_FKHA32".
+Reading "R8E__pfet_03v3_X2N4NU".
+Reading "R8E__nfet_03v3_GE79XY".
+Reading "R8E__nfet_03v3_9HSG6M".
+Reading "R8E__pfet_03v3_PUCBRS".
+Reading "R8E__pfet_03v3_TTAYZ7".
+Reading "R8E__nfet_03v3_YTQ48T".
+Reading "R8E__nfet_03v3_YTZ44F".
+Reading "R8E__A44_G6_PFET_M3_GUARD0_R0".
+Reading "R8E__A44_G6_NFET_M3_GUARD0_R0".
+Reading "R8E__SYS_MIM1_regular".
+Reading "R8W__SYS_MIM1_regular".
+Reading "R8W__A44_TGDRV_PCLK_ROW_W_R1".
+Reading "R8W__A44_TGDRV_NCLK_ROW_W_R1".
+Reading "R8W__pfet_03v3_C2L3T7".
+Reading "R8W__nfet_03v3_SD8HJT".
+Reading "R8W__pfet_03v3_8RS7KV".
+Reading "R8W__nfet_03v3_6LX9QF".
+Reading "R8W__pfet_03v3_GXTH48".
+Reading "R8W__nfet_03v3_WHE5HU".
+Reading "R8W__A44_CAP_SWITCH_BANK_CORE_O2".
+Reading "R8W__A44_C1_MIM6_R0".
+Reading "R8E__A44_TGDRV_PCLK_ROW_E_R1".
+Reading "R8E__A44_TGDRV_NCLK_ROW_E_R1".
+Reading "R8E__pfet_03v3_C2L3T7".
+Reading "R8E__nfet_03v3_SD8HJT".
+Reading "R8E__pfet_03v3_8RS7KV".
+Reading "R8E__nfet_03v3_6LX9QF".
+Reading "R8E__pfet_03v3_GXTH48".
+Reading "R8E__nfet_03v3_WHE5HU".
+Reading "R8E__A44_CAP_SWITCH_BANK_CORE_O2".
+Reading "R8E__A44_C1_MIM6_R0".
+Reading "R8E__R4_DUMMY_BANK".
+Reading "R8W__R4_DUMMY_BANK".
+Reading "R8E__MSB_C1_50".
+Reading "R8W__MSB_C1_50".
+Reading "R8W__A44_TGCLK_DRIVER_UDRV_W_R1".
+Making label "VDD" on type metal2 in cell R8W__A44_TGCLK_DRIVER_UDRV_W_R1 sticky.
+Making label "VDD" on type metal2 in cell R8W__A44_TGCLK_DRIVER_UDRV_W_R1 sticky.
+Making label "GND" on type metal2 in cell R8W__A44_TGCLK_DRIVER_UDRV_W_R1 sticky.
+Reading "R8W__A44_TG8_CORE_W_R2".
+Reading "R8W__A44_DCTRL_BIT_DRIVER_R4".
+Moving label "NAND_I" from metal3 to via2 in cell R8W__A44_DCTRL_BIT_DRIVER_R4.
+Moving label "NSTACK" from metal3 to via2 in cell R8W__A44_DCTRL_BIT_DRIVER_R4.
+Moving label "NOR_I" from metal3 to via2 in cell R8W__A44_DCTRL_BIT_DRIVER_R4.
+Moving label "PSTACK" from metal3 to via2 in cell R8W__A44_DCTRL_BIT_DRIVER_R4.
+Reading "R8W__A44_SW_BANK64_SOUTH_R8_M6".
+Reading "R8W__A44_SW_BANK64_NORTH_R8_M6".
+Reading "R8W__A44_CAP_CORE128_M6_R1".
+Reading "R8E__A44_TGCLK_DRIVER_UDRV_E_R1".
+Making label "VDD" on type metal2 in cell R8E__A44_TGCLK_DRIVER_UDRV_E_R1 sticky.
+Making label "VDD" on type metal2 in cell R8E__A44_TGCLK_DRIVER_UDRV_E_R1 sticky.
+Making label "GND" on type metal2 in cell R8E__A44_TGCLK_DRIVER_UDRV_E_R1 sticky.
+Reading "R8E__A44_TG8_CORE_R7".
+Reading "R8E__A44_DCTRL_BIT_DRIVER_R4".
+Moving label "NAND_I" from metal3 to via2 in cell R8E__A44_DCTRL_BIT_DRIVER_R4.
+Moving label "NSTACK" from metal3 to via2 in cell R8E__A44_DCTRL_BIT_DRIVER_R4.
+Moving label "NOR_I" from metal3 to via2 in cell R8E__A44_DCTRL_BIT_DRIVER_R4.
+Moving label "PSTACK" from metal3 to via2 in cell R8E__A44_DCTRL_BIT_DRIVER_R4.
+Reading "R8E__A44_SW_BANK64_SOUTH_R8_M6".
+Reading "R8E__A44_SW_BANK64_NORTH_R8_M6".
+Reading "R8E__A44_CAP_CORE128_M6_R1".
+Reading "EQT__VIA_Via2_VH".
+Reading "EQT__VIA_Via1_VV".
+Reading "EQT__VIA_Via1_HV".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__filltie".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__buf_16".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__inv_8".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__inv_2".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__nand3_4".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__endcap".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__dlyb_1".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__dlyd_1".
+Reading "EQT__gf180mcu_fd_sc_mcu7t5v0__dlyc_1".
+Reading "R8W__A44_TG8_SLICE_UDRV_W_R1".
+Reading "R8W__A44_DCTRL_STRIP_W_R2".
+Reading "R8W__A44_CDAC_CAP_BANK_ASSEMBLY_R8_M6".
+Reading "R8E__A44_TG8_SLICE_UDRV_E_R1".
+Reading "R8E__A44_DCTRL_STRIP_E_R2".
+Reading "R8E__A44_CDAC_CAP_BANK_ASSEMBLY_R8_M6".
+Reading "R3P_A44_R3_RX_LIMIT".
+Reading "R3P_filltie$1".
+Reading "R3P_invz_1$1".
+Reading "R3P_nor4_1$1".
+Reading "R3P_nand4_1$1".
+Reading "R3P_inv_1$1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_8".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_2".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_4".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_16".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_32".
+Reading "gf180mcu_fd_sc_mcu7t5v0__fill_64".
+Reading "R3E_endcap".
+Reading "R3E_filltie".
+Reading "gf180mcu_fd_sc_mcu7t5v0__clkinv_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__nor3_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__nor2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__nand2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__mux2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__and2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__nand3_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__xnor2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__nand4_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__or2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__xor2_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__or4_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__nor4_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__oai32_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__aoi22_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__or3_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__oai21_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__oai211_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__and4_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__aoi21_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__aoi211_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__aoi222_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__oai221_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__oai22_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__and3_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__oai31_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1".
+Reading "gf180mcu_fd_sc_mcu7t5v0__clkbuf_4".
+Reading "gf180mcu_fd_sc_mcu7t5v0__dlyd_1".
+Reading "VIA_via4_5_3200_3200_3_3_1040_1040".
+Reading "VIA_via3_4_3200_1200_1_3_1040_1040".
+Reading "VIA_via2_3_3200_1200_1_3_1040_1040".
+Reading "VIA_via1_2_3200_1200_1_3_1040_1040".
+Reading "VIA_Via1_VV".
+Reading "VIA_Via1_HV".
+Reading "VIA_Via2_VH".
+Reading "VIA_Via3_HV".
+Reading "R82D00".
+Reading "R82D01".
+Reading "R82D02".
+Reading "R82D03".
+Reading "R82D04".
+Reading "R82D05".
+Reading "R82D06".
+Reading "R82D07".
+Reading "R82D08".
+Reading "R82D09".
+Reading "R82D10".
+Reading "R82D11".
+Reading "R82D12".
+Reading "R82D13".
+Reading "R82D14".
+Reading "R82D15".
+Reading "R82D16".
+Reading "R82D17".
+Reading "R82D18".
+Reading "R82D19".
+Reading "R82D20".
+Reading "R82D21".
+Reading "R82D22".
+Reading "R82D23".
+Reading "R82D24".
+Reading "R82D25".
+Reading "EQT__EQ_CLOCK_DRIVER".
+Reading "EQT__EQ_C_n4".
+Reading "EQT__EQ_C_p4".
+Reading "A44_CDAC_UNIT_W_R8_M6".
+Reading "A44_CDAC_UNIT_E_R8_M6".
+Reading "A44_PG_DRIVER_R2_02".
+Reading "R3P_VIA_Via4_VH".
+Reading "R3P_VIA_Via3_HV".
+Reading "R3P_VIA_Via1_HV".
+Reading "R3P_VIA_Via2_VH".
+Reading "R3P_VIA_Via1_VV".
+Reading "R3P_VIA_via1_2_3200_1200_1_3_1040_1040".
+Reading "R3P_VIA_via2_3_3200_1200_1_3_1040_1040".
+Reading "R3P_VIA_via3_4_3200_1200_1_3_1040_1040".
+Reading "R3P_VIA_via4_5_3200_3200_3_3_1040_1040".
+Reading "R3P_icgtn_2".
+Reading "R3P_clkbuf_4".
+Reading "R3P_clkbuf_1".
+Reading "R3P_tiel".
+Reading "R3P_dffnrnq_2".
+Reading "R3P_and2_2".
+Reading "R3P_inv_1".
+Reading "R3P_dlyc_1".
+Reading "R3P_buf_4".
+Reading "R3P_buf_1".
+Reading "R3P_buf_2".
+Reading "R3P_A44_R3_RAIL_RX".
+Reading "R3P_latq_1".
+Reading "R3P_latrnq_1".
+Reading "R3P_dlya_1".
+Reading "R3P_tieh".
+Reading "R3P_xor2_2".
+Reading "R3P_and2_4".
+Reading "R3P_xor3_2".
+Reading "R3P_or2_2".
+Reading "R3P_clkbuf_2".
+Reading "R3P_clkbuf_8".
+Reading "R3P_clkbuf_16".
+Reading "R3P_dffnq_1".
+Reading "R3P_dffq_1".
+Reading "R3P_dffrnq_1".
+Reading "R3P_xnor2_1".
+Reading "R3P_mux2_1".
+Reading "R3P_oai32_1".
+Reading "R3P_oai221_1".
+Reading "R3P_oai31_1".
+Reading "R3P_oai22_1".
+Reading "R3P_aoi211_1".
+Reading "R3P_or4_1".
+Reading "R3P_nand3_1".
+Reading "R3P_xor2_1".
+Reading "R3P_dffrnq_2".
+Reading "R3P_dffnsnq_1".
+Reading "R3P_dffnrnq_1".
+Reading "R3P_nor4_4".
+Reading "R3P_nor4_1".
+Reading "R3P_oai211_2".
+Reading "R3P_oai211_1".
+Reading "R3P_aoi221_1".
+Reading "R3P_aoi22_1".
+Reading "R3P_aoi21_1".
+Reading "R3P_and4_1".
+Reading "R3P_nor3_2".
+Reading "R3P_nor3_1".
+Reading "R3P_mux2_2".
+Reading "R3P_nand4_4".
+Reading "R3P_oai21_1".
+Reading "R3P_nand4_1".
+Reading "R3P_nand3_2".
+Reading "R3P_and3_1".
+Reading "R3P_clkinv_2".
+Reading "R3P_aoi22_4".
+Reading "R3P_nand4_2".
+Reading "R3P_nand2_4".
+Reading "R3P_and2_1".
+Reading "R3P_or2_4".
+Reading "R3P_nand2_2".
+Reading "R3P_clkinv_1".
+Reading "R3P_filltie".
+Reading "R3P_endcap".
+Reading "R3P_fill_2".
+Reading "R3P_fill_1".
+Reading "R3P_fillcap_32".
+Reading "R3P_dlyd_1".
+Reading "R3P_dlyb_1".
+Reading "R3P_nand2_1".
+Reading "R3P_or2_1".
+Reading "R3P_nor3_4".
+Reading "R3P_nor2_1".
+Reading "R3P_inv_4".
+Reading "R3P_fillcap_16".
+Reading "R3P_fillcap_4".
+Reading "R3P_fillcap_8".
+Reading "R3P_antenna".
+Reading "A44_PROG_CDMN".
+Reading "A44_PROG_CDMP".
+Reading "A44_VREF_SERIES_POLY".
+Reading "A44_R3_DFT_EAST".
+    5000 uses
+Reading "A44_INPUT_BUFFER".
+Reading "EQ_TRACK_TG16".
+Reading "via_dev$2$1$1".
+Reading "ppolyf_u_9H3LNU$1$1".
+Reading "diode_pd2nw_06v0_5DG9HC$1$1".
+Reading "diode_nd2ps_06v0_MV3SZ3$1$1".
+Reading "A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9".
+CIF file read warning: CIF style import: units rescaled by factor of 5 / 1
+Moving label "GLP1" from metal2 to via1 in cell A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9.
+Moving label "GLP2" from metal2 to via1 in cell A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9.
+Moving label "GLN1" from metal2 to via1 in cell A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9.
+Reading "A44_CLKS_BUFFER_R1".
+Reading "A44_CDAC_UNIT_W_R7".
+Reading "A44_CDAC_UNIT_E_R7".
+Reading "A44_PG_DRIVER_R2_01".
+Reading "A44_R3_SAR_WEST".
+    5000 uses
+Reading "gf180mcu_fd_sc_mcu7t5v0__tiel".
+Reading "gf180mcu_fd_sc_mcu7t5v0__filltie".
+Reading "gf180mcu_fd_sc_mcu7t5v0__endcap".
+Reading "gf180mcu_fd_sc_mcu7t5v0__tieh".
+Reading "A44_PROGRAM_REF_CLAMPS".
+Reading "A44_VREF_CDM_SINGLE".
+Reading "A44_R3_INTERFACE_SIGNALS_02".
+Reading "A44_R3_BRIDGE_SPLIT_01".
+Reading "A44_R3_NATIVE_SIGNAL_03".
+Reading "A44_R3_NATIVE_SIGNAL_01".
+Reading "A44_R3_LOCAL_SUPPLY_STRAPS".
+Reading "A44_PROGRAM_WIRES".
+Reading "A44_PROGRAM".
+Moving label "VDD" from metal4 to via3 in cell A44_PROGRAM.
+Reading "A44_REF_BBM_GN_W7".
+Reading "A44_REF_BBM_GN_W6".
+Reading "A44_REF_BBM_GN_W5".
+Reading "A44_REF_BBM_GN_W4".
+Reading "A44_REF_BBM_GN_W3".
+Reading "A44_REF_BBM_GN_W2".
+Reading "A44_REF_BBM_GN_W1".
+Reading "A44_REF_BBM_GN_E7".
+Reading "A44_REF_BBM_GN_E6".
+Reading "A44_REF_BBM_GN_E5".
+Reading "A44_REF_BBM_GN_E4".
+Reading "A44_REF_BBM_GN_E3".
+Reading "A44_REF_BBM_GN_E2".
+Reading "A44_REF_BBM_GN_E1".
+Reading "A44_SCREEN_AND_DUMMIES".
+Reading "A44_L74_REFERENCE_PARALLEL".
+Reading "A44_PROTECTED_VIN_M3_FEEDS".
+Reading "A44_R3_REF_METAL".
+Reading "io_secondary_5p0".
+Reading "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR".
+Making label "VFON" on type metal5 in cell A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR sticky.
+Making label "VFOP" on type metal5 in cell A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR sticky.
+Making label "VINP" on type metal3 in cell A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR sticky.
+Reading "A44_PG_DRIVER_R2_00".
+Reading "A44_INPUT_TERMINATOR_90X2".
+Reading "A44_INPUT_TERMINATION_ROUTE".
+Reading "A44_REF_SOURCE_UPPER_WIDE".
+Reading "A44_R3_INPUT_PAIR_INTERCONNECT".
+Reading "A44_R3_WEST_SUPPLY_STRAPS".
+Reading "A44_R3_NATIVE_SIGNAL_02".
+Reading "A44_R3_NATIVE_SIGNAL_04".
+Reading "A44_R3_DFT_PAD_CONTROLS".
+Reading "A44_A".
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_FULL_COUNT 0
+No errors found.
+Moving label "DFT_EN" from metal2 to via1 in cell SLOT_FLAT.
+Moving label "DFT_SCLK" from metal2 to via2 in cell SLOT_FLAT.
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive mvobsactive filldiff fillpoly m1hole obsm1 fillm1 obsv1 m2hole obsm2 fillm2 obsv2 m3hole obsm3 fillm3 m4hole obsm4 fillm4 m5hole obsm5 fillm5 glass fillblock lvstext obscomment 
+Extraction style is now "ngspice()"
+Extracting SLOT_FLAT into /out/publish_DFT_BUFFER/lvs/SLOT_FLAT.ext:
+Processing SLOT_FLAT
+exttospice finished.
+SLOT_EXPORT_COMPLETE

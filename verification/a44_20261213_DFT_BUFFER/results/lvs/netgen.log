@@ -1,0 +1,313 @@
+Netgen 1.5.318 compiled on Thu Apr 16 09:02:45 PM CEST 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Call to undefined subcircuit nfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit pfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_03v3
+Creating placeholder cell definition.
+Call to undefined subcircuit pfet_03v3
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_mim_2f0_m4m5_noshield
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_06v0_nvt
+Creating placeholder cell definition.
+Call to undefined subcircuit ppolyf_u
+Creating placeholder cell definition.
+Call to undefined subcircuit ppolyf_s
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit pfet_05v0
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_03v3
+Creating placeholder cell definition.
+Call to undefined subcircuit pfet_03v3
+Creating placeholder cell definition.
+Call to undefined subcircuit cap_mim_2f0_m4m5_noshield
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C1_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C2_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C4_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C8_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C16_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C64_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_SWITCH_TRANS_TG8
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_C32_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_CONVERSION_BUFFER
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_CAP_SWITCH
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_R3_SAR_WEST
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_R3_DFT_EAST
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_INPUT_BUFFER
+Creating placeholder cell definition.
+Call to undefined subcircuit EQ_TRACK_TG16
+Creating placeholder cell definition.
+Call to undefined subcircuit ppolyf_u
+Creating placeholder cell definition.
+Call to undefined subcircuit ppolyf_s
+Creating placeholder cell definition.
+Call to undefined subcircuit nfet_06v0_nvt
+Creating placeholder cell definition.
+Call to undefined subcircuit A44_R3_RAIL_RX
+Creating placeholder cell definition.
+Generating JSON file result
+
+Reading setup file /out/tech/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl
+
+Model ppolyf_u pin 1 == 2
+No property par found for device ppolyf_u
+No property pm found for device ppolyf_u
+No property par found for device ppolyf_u
+No property r found for device ppolyf_u
+Model ppolyf_u pin 1 == 2
+No property par found for device ppolyf_u
+No property pm found for device ppolyf_u
+No property par found for device ppolyf_u
+No property r found for device ppolyf_u
+Model ppolyf_s pin 1 == 2
+No property par found for device ppolyf_s
+No property pm found for device ppolyf_s
+No property par found for device ppolyf_s
+No property r found for device ppolyf_s
+Model ppolyf_s pin 1 == 2
+No property par found for device ppolyf_s
+No property pm found for device ppolyf_s
+No property par found for device ppolyf_s
+No property r found for device ppolyf_s
+Model nfet_03v3 pin 1 == 3
+No property par found for device nfet_03v3
+No property NRD found for device nfet_03v3
+No property NRS found for device nfet_03v3
+No property par found for device nfet_03v3
+No property sa found for device nfet_03v3
+No property sb found for device nfet_03v3
+No property sd found for device nfet_03v3
+No property par found for device nfet_03v3
+No property dtemp found for device nfet_03v3
+No property nf found for device nfet_03v3
+No property $D found for device nfet_03v3
+No property $X found for device nfet_03v3
+No property $Y found for device nfet_03v3
+Model nfet_03v3 pin 1 == 3
+No property par found for device nfet_03v3
+No property par found for device nfet_03v3
+No property dtemp found for device nfet_03v3
+No property $D found for device nfet_03v3
+No property $X found for device nfet_03v3
+No property $Y found for device nfet_03v3
+Model pfet_03v3 pin 1 == 3
+No property par found for device pfet_03v3
+No property NRD found for device pfet_03v3
+No property NRS found for device pfet_03v3
+No property par found for device pfet_03v3
+No property sa found for device pfet_03v3
+No property sb found for device pfet_03v3
+No property sd found for device pfet_03v3
+No property par found for device pfet_03v3
+No property dtemp found for device pfet_03v3
+No property nf found for device pfet_03v3
+No property $D found for device pfet_03v3
+No property $X found for device pfet_03v3
+No property $Y found for device pfet_03v3
+Model pfet_03v3 pin 1 == 3
+No property par found for device pfet_03v3
+No property par found for device pfet_03v3
+No property dtemp found for device pfet_03v3
+No property $D found for device pfet_03v3
+No property $X found for device pfet_03v3
+No property $Y found for device pfet_03v3
+Model nfet_05v0 pin 1 == 3
+No property par found for device nfet_05v0
+No property NRD found for device nfet_05v0
+No property NRS found for device nfet_05v0
+No property par found for device nfet_05v0
+No property sa found for device nfet_05v0
+No property sb found for device nfet_05v0
+No property sd found for device nfet_05v0
+No property par found for device nfet_05v0
+No property dtemp found for device nfet_05v0
+No property nf found for device nfet_05v0
+No property $D found for device nfet_05v0
+No property $X found for device nfet_05v0
+No property $Y found for device nfet_05v0
+Model nfet_05v0 pin 1 == 3
+No property par found for device nfet_05v0
+No property NRD found for device nfet_05v0
+No property NRS found for device nfet_05v0
+No property par found for device nfet_05v0
+No property sa found for device nfet_05v0
+No property sb found for device nfet_05v0
+No property sd found for device nfet_05v0
+No property par found for device nfet_05v0
+No property dtemp found for device nfet_05v0
+No property nf found for device nfet_05v0
+No property as found for device nfet_05v0
+No property ad found for device nfet_05v0
+No property ps found for device nfet_05v0
+No property pd found for device nfet_05v0
+No property $D found for device nfet_05v0
+No property $X found for device nfet_05v0
+No property $Y found for device nfet_05v0
+Model pfet_05v0 pin 1 == 3
+No property par found for device pfet_05v0
+No property NRD found for device pfet_05v0
+No property NRS found for device pfet_05v0
+No property par found for device pfet_05v0
+No property sa found for device pfet_05v0
+No property sb found for device pfet_05v0
+No property sd found for device pfet_05v0
+No property par found for device pfet_05v0
+No property dtemp found for device pfet_05v0
+No property nf found for device pfet_05v0
+No property $D found for device pfet_05v0
+No property $X found for device pfet_05v0
+No property $Y found for device pfet_05v0
+Model pfet_05v0 pin 1 == 3
+No property par found for device pfet_05v0
+No property NRD found for device pfet_05v0
+No property NRS found for device pfet_05v0
+No property par found for device pfet_05v0
+No property sa found for device pfet_05v0
+No property sb found for device pfet_05v0
+No property sd found for device pfet_05v0
+No property par found for device pfet_05v0
+No property dtemp found for device pfet_05v0
+No property nf found for device pfet_05v0
+No property as found for device pfet_05v0
+No property ad found for device pfet_05v0
+No property ps found for device pfet_05v0
+No property pd found for device pfet_05v0
+No property $D found for device pfet_05v0
+No property $X found for device pfet_05v0
+No property $Y found for device pfet_05v0
+Model nfet_06v0_nvt pin 1 == 3
+No property par found for device nfet_06v0_nvt
+No property NRD found for device nfet_06v0_nvt
+No property NRS found for device nfet_06v0_nvt
+No property par found for device nfet_06v0_nvt
+No property sa found for device nfet_06v0_nvt
+No property sb found for device nfet_06v0_nvt
+No property sd found for device nfet_06v0_nvt
+No property par found for device nfet_06v0_nvt
+No property dtemp found for device nfet_06v0_nvt
+No property nf found for device nfet_06v0_nvt
+No property $D found for device nfet_06v0_nvt
+No property $X found for device nfet_06v0_nvt
+No property $Y found for device nfet_06v0_nvt
+Model nfet_06v0_nvt pin 1 == 3
+No property NRD found for device nfet_06v0_nvt
+No property NRS found for device nfet_06v0_nvt
+No property par found for device nfet_06v0_nvt
+No property sa found for device nfet_06v0_nvt
+No property sb found for device nfet_06v0_nvt
+No property sd found for device nfet_06v0_nvt
+No property par found for device nfet_06v0_nvt
+No property dtemp found for device nfet_06v0_nvt
+No property nf found for device nfet_06v0_nvt
+No property $D found for device nfet_06v0_nvt
+No property $X found for device nfet_06v0_nvt
+No property $Y found for device nfet_06v0_nvt
+No property par found for device diode_nd2ps_06v0
+No property par found for device diode_nd2ps_06v0
+No property par found for device diode_pd2nw_06v0
+No property par found for device diode_pd2nw_06v0
+No property par found for device cap_mim_2f0_m4m5_noshield
+No property par found for device cap_mim_2f0_m4m5_noshield
+Comparison output logged to file /out/publish_DFT_BUFFER/lvs/comparison.log
+Logging to file "/out/publish_DFT_BUFFER/lvs/comparison.log" enabled
+Circuit nfet_03v3 contains no devices.
+Circuit pfet_03v3 contains no devices.
+Circuit cap_mim_2f0_m4m5_noshield contains no devices.
+Circuit nfet_05v0 contains no devices.
+Circuit pfet_05v0 contains no devices.
+Circuit ppolyf_u contains no devices.
+Circuit ppolyf_s contains no devices.
+Circuit nfet_06v0_nvt contains no devices.
+
+Contents of circuit 1:  Circuit: 'SLOT_FLAT'
+Circuit SLOT_FLAT contains 24077 device instances.
+  Class: pfet_05v0             instances: 9904
+  Class: cap_mim_2f0_m4m5_noshield instances: 268
+  Class: diode_pd2nw_06v0      instances:  23
+  Class: ppolyf_u              instances:  15
+  Class: nfet_03v3             instances: 1916
+  Class: diode_nd2ps_06v0      instances:  23
+  Class: nfet_05v0             instances: 9818
+  Class: ppolyf_s              instances:   2
+  Class: pfet_03v3             instances: 2072
+  Class: nfet_06v0_nvt         instances:  36
+Circuit contains 11043 nets, and 10 disconnected pins.
+Contents of circuit 2:  Circuit: 'A44_A'
+Circuit A44_A contains 20823 device instances.
+  Class: pfet_05v0             instances: 9904
+  Class: cap_mim_2f0_m4m5_noshield instances: 262
+  Class: diode_pd2nw_06v0      instances:  23
+  Class: ppolyf_u              instances:  15
+  Class: nfet_03v3             instances: 386
+  Class: diode_nd2ps_06v0      instances:  23
+  Class: nfet_05v0             instances: 9818
+  Class: ppolyf_s              instances:   2
+  Class: pfet_03v3             instances: 386
+  Class: nfet_06v0_nvt         instances:   4
+Circuit contains 11423 nets, and 10 disconnected pins.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'SLOT_FLAT'
+Circuit SLOT_FLAT contains 18333 device instances.
+  Class: pfet_05v0             instances: 8614
+  Class: cap_mim_2f0_m4m5_noshield instances: 262
+  Class: diode_pd2nw_06v0      instances:   7
+  Class: ppolyf_u              instances:  15
+  Class: nfet_03v3             instances: 385
+  Class: diode_nd2ps_06v0      instances:   7
+  Class: nfet_05v0             instances: 8652
+  Class: ppolyf_s              instances:   2
+  Class: pfet_03v3             instances: 385
+  Class: nfet_06v0_nvt         instances:   4
+Circuit contains 11043 nets, and 10 disconnected pins.
+Contents of circuit 2:  Circuit: 'A44_A'
+Circuit A44_A contains 18333 device instances.
+  Class: pfet_05v0             instances: 8614
+  Class: cap_mim_2f0_m4m5_noshield instances: 262
+  Class: diode_pd2nw_06v0      instances:   7
+  Class: ppolyf_u              instances:  15
+  Class: nfet_03v3             instances: 385
+  Class: diode_nd2ps_06v0      instances:   7
+  Class: nfet_05v0             instances: 8652
+  Class: ppolyf_s              instances:   2
+  Class: pfet_03v3             instances: 385
+  Class: nfet_06v0_nvt         instances:   4
+Circuit contains 11423 nets, and 10 disconnected pins.
+
+Circuit 1 contains 18333 devices, Circuit 2 contains 18333 devices.
+Circuit 1 contains 11043 nets,    Circuit 2 contains 11043 nets.
+
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+No more changes can be made to series/parallel networks.
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "/out/publish_DFT_BUFFER/lvs/comparison.log" disabled
+LVS Done.

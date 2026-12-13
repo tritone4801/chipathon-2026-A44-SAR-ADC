@@ -1,0 +1,23 @@
+{
+  "source_sha256": "b80858e46e3f7a3a1a7590202681a9293b16d59fa466a5e6d26137332e10a3b2",
+  "source_netlist_sha256": "be9e9cd8296872c00dc8b7939a6259b8b0d53382d20fe578039359d873cae9be",
+  "gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "reference_sha256": "62d607580031f18424b5f2309bef4f26012fd8c3b498e106512e865c0d513607",
+  "top": "A44_A",
+  "modified_per_side": 1,
+  "changes_from_well_only_xor_um2": {
+    "41/0": 7.5488,
+    "75/0": 62.0043,
+    "117/5": 86.7603
+  },
+  "via4_per_cap": 32,
+  "original": "XC8 VTOP GND cap_mim_2f0_m4m5_noshield c_width=12.64e-6 c_length=2.05e-6 m=1",
+  "replacement": "XC8 VTOP GND cap_mim_2f0_m4m5_noshield c_width=5.33e-6 c_length=5.055e-6 m=1",
+  "nominal_model": "1.99 * W * L + 0.4766 * (W + L), micrometres to fF, sm141064_mim.ngspice",
+  "nominal_old_fF": 58.566134,
+  "nominal_new_fF": 58.5663595,
+  "delta_ppm": 3.850348052614194,
+  "old_area_um2": 25.912,
+  "new_area_um2": 26.94315,
+  "scope": "Nominal model only. Area-dependent leakage and extracted parasitics can change."
+}
