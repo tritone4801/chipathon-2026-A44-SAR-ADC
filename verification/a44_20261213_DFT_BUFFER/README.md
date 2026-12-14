@@ -6,6 +6,10 @@ The GDS SHA-256 is `6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd
 [Provenance](results/provenance.json) records parent and input hashes.
 
 The configured circuit is [A44_A_DFT_BUFFER.spice](A44_A_DFT_BUFFER.spice).
+The [December 14 hierarchy update](HIERARCHY.md) adds the `R3P_` definitions
+and matching instance references, a [model map](lvs_aliases.csv), and
+repeatable hierarchical tests. See that record for the checker profiles,
+the stock runner warning, and the unchanged-GDS controls.
 The [fixed stream](../../gds/A44_A.gds) and [versioned stream](../../gds/A44_A_DFT_BUFFER.gds)
 share this hash. Both use `A44_A` as the top. The suffix identifies files
 and leaves the organizer's design name unchanged.
@@ -23,7 +27,8 @@ uses finer units and includes the placed masters and routing.
 | Interface | 22 assigned pads, 124 ordered formals, 162 Metal2 shapes, 1110 × 1110 µm | [Interface check](verify_interface.py) |
 | KLayout 0.30.8 | 0 items in each of the 722 and 763 category configurations | [Reports](results/drc/summary.json) |
 | Magic 8.3.693 | `drc(full)` with Euclidean checking, 0 errors | [Import and DRC](results/lvs/magic.log) |
-| Netgen 1.5.318 | Unique match, 124 pins, 11,043 matched nets, 0 device, net or property differences | [Comparison](results/lvs/comparison.log) and [counts](results/lvs/result.json) |
+| Flat Netgen 1.5.318 | Unique match, 124 pins, 11,043 matched nets, 0 device, net or property differences | [Comparison](results/lvs/comparison.log) and [counts](results/lvs/result.json) |
+| Hierarchical Netgen 1.5.318 | WEST 58 pins and 871 nets, slot 124 pins and 589 nets. Both match uniquely. | [Ciel exit 0](results/hierarchy/ciel/result.json) and [wafer branch warning 5](results/hierarchy/wafer/result.json) |
 | OpenROAD 26Q2-254-g61932e897 | Reopened database, zero mask XOR on 35 layers | [Reconstruction](results/exchange_readback.json) |
 | Ring assembly | 552 I/O instances plus slot at (350, 1475) µm R0, 162 full-width seams | [Readback](results/ring/ring_readback.json) and [table](results/ring/seams.csv) |
 | Ring interconnect | 2,380 I/O terminals, 124 slot pins, 88 outer pads, 209 expected nets with zero splits or shorts | [Net check](results/ring/ring_network.json) |
@@ -84,7 +89,8 @@ This comparison does not establish a clean full ring or a waiver.
 The project SPICE contains the integrated digital and analog circuit.
 The GF180 7t5v0 library is loaded once. No external RTL model is required.
 The interface check compares the GDS text, pin shapes and metal coverage
-with the official files. Magic flattens without inherited labels, then assigns
+with the official files. [Hierarchical replay](HIERARCHY.md) retains WEST.
+For the independent flat control, Magic flattens without inherited labels and assigns
 one ordered port per verified signal at its DEF landing. Netgen reads the raw
 Magic SPICE without device-card edits. The comparison checks all nine
 sections, including device properties. Both sides have the same ten unused
@@ -119,7 +125,7 @@ r=verification/a44_20261213_DFT_BUFFER
 out=$(mktemp -d)
 pdk="$PDK_ROOT/gf180mcuD"
 python3 "$r/verify_interface.py"
-python3 "$r/verify_slot.py" "$out/lvs"
+python3 "$r/verify_slot.py" "$out/lvs" --check-xc8
 bash "$r/replay_odb.sh" "$out/odb"
 python3 "$r/verify_ring.py" "$pdk/libs.ref/gf180mcu_fd_io" "$out/ring"
 deck="$pdk/libs.tech/klayout/tech/drc/gf180mcu.drc"

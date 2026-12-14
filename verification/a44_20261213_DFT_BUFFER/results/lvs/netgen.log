@@ -61,11 +61,11 @@ Call to undefined subcircuit ppolyf_s
 Creating placeholder cell definition.
 Call to undefined subcircuit nfet_06v0_nvt
 Creating placeholder cell definition.
-Call to undefined subcircuit A44_R3_RAIL_RX
+Call to undefined subcircuit R3P_A44_R3_RAIL_RX
 Creating placeholder cell definition.
 Generating JSON file result
 
-Reading setup file /out/tech/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl
+Reading setup file /old/tech/gf180mcuD/libs.tech/netgen/gf180mcuD_setup.tcl
 
 Model ppolyf_u pin 1 == 2
 No property par found for device ppolyf_u
@@ -226,8 +226,8 @@ No property par found for device diode_pd2nw_06v0
 No property par found for device diode_pd2nw_06v0
 No property par found for device cap_mim_2f0_m4m5_noshield
 No property par found for device cap_mim_2f0_m4m5_noshield
-Comparison output logged to file /out/publish_DFT_BUFFER/lvs/comparison.log
-Logging to file "/out/publish_DFT_BUFFER/lvs/comparison.log" enabled
+Comparison output logged to file /out/flat_live/comparison.log
+Logging to file "/out/flat_live/comparison.log" enabled
 Circuit nfet_03v3 contains no devices.
 Circuit pfet_03v3 contains no devices.
 Circuit cap_mim_2f0_m4m5_noshield contains no devices.
@@ -309,5 +309,5 @@ No more changes can be made to series/parallel networks.
 Final result: 
 Circuits match uniquely.
 .
-Logging to file "/out/publish_DFT_BUFFER/lvs/comparison.log" disabled
+Logging to file "/out/flat_live/comparison.log" disabled
 LVS Done.

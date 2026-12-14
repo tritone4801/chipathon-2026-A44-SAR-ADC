@@ -1,0 +1,238 @@
+{
+  "profile": "wafer",
+  "checker_commit": "63acfc20de1b9d79c8b0fcf7c0763b2c4f342ca0",
+  "runner_exit": 5,
+  "wrapper_notices": [
+    "ppolyf_s is a black box in the layout and source",
+    "ppolyf_s contains no devices",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_32 contains no devices",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_64 contains no devices"
+  ],
+  "netgen_unique": true,
+  "identical_without_blackbox": true,
+  "source_sha256": "fee8531fd2975fe47752dae063c672ea5efcb6bc78a478fc25eb4e26121b69eb",
+  "gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "config_sha256": "b98d34048dad498b76be5b4867a4db7d4ae26e18c5d8e5d10a46263a280227a0",
+  "aliases_sha256": "70cc0ce15b766b35e4897969252849ddc80af98859ad648bf614e046a16fbf9c",
+  "sc_sha256": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+  "raw_sha256": "1761e79f04f4ff51beb85e5b248b0c206b614e033bb9011d2bc4774ece012986",
+  "comparison_sha256": "bb9c56647b6ca6525ef2ef97ff588583a95e1fe770d7fcebeb01440256b70ae1",
+  "json_sha256": "f0877b565e661b9f2338c31385efa9d9ee2ca63d07090c1ef33b0642ec375df1",
+  "inputs": {
+    "run_full_lvs": "f2ceac3e9b3cfb7bdd6ffdf37b79a150565be7baf7a56d5c4bc40df6fe13c551",
+    "run_extract": "6359ef28f7d585a5c66d2a3ac8f5c66dedf39502916c1c6a226c83bae1111284",
+    "tech/magicrc": "1c72a5cf7a968b3ac948012580823baae2514fd5d83a906748cefed574840ba3",
+    "tech/gf180mcuD/lvs_config.base.json": "6c42e7b598ae97a41ac99ac9875d4c0ce021a790060470b901746c4761ca7a54",
+    "tech/gf180mcuD/gf180mcuD_setup.tcl": "9f07cc36f179ad4c55e323137ab71c4de76c7fb780a7b2257bb47a5ee0df615a"
+  },
+  "magic_tech_sha256": "e37cb0e278978960743d98cb6f2008e4d9cb1bcd2ccebbeab22274c210b7d42f",
+  "instance_counts": {
+    "A44_R3_SAR_WEST": {
+      "R3P_A44_R3_RAIL_RX": 2,
+      "R3P_and2_1": 9,
+      "R3P_and2_2": 2,
+      "R3P_and2_4": 2,
+      "R3P_and3_1": 6,
+      "R3P_and4_1": 8,
+      "R3P_antenna": 6,
+      "R3P_aoi211_1": 11,
+      "R3P_aoi21_1": 14,
+      "R3P_aoi221_1": 2,
+      "R3P_aoi22_1": 5,
+      "R3P_aoi22_4": 1,
+      "R3P_buf_1": 22,
+      "R3P_buf_2": 11,
+      "R3P_buf_4": 31,
+      "R3P_clkbuf_1": 1,
+      "R3P_clkbuf_16": 27,
+      "R3P_clkbuf_2": 19,
+      "R3P_clkbuf_4": 1,
+      "R3P_clkbuf_8": 33,
+      "R3P_clkinv_1": 72,
+      "R3P_clkinv_2": 1,
+      "R3P_dffnq_1": 7,
+      "R3P_dffnrnq_1": 36,
+      "R3P_dffnrnq_2": 2,
+      "R3P_dffnsnq_1": 3,
+      "R3P_dffq_1": 8,
+      "R3P_dffrnq_1": 17,
+      "R3P_dffrnq_2": 2,
+      "R3P_dlya_1": 19,
+      "R3P_dlyb_1": 7,
+      "R3P_dlyc_1": 93,
+      "R3P_dlyd_1": 86,
+      "R3P_endcap": 100,
+      "R3P_fill_1": 24,
+      "R3P_fill_2": 4,
+      "R3P_fillcap_16": 67,
+      "R3P_fillcap_32": 23,
+      "R3P_fillcap_4": 293,
+      "R3P_fillcap_8": 108,
+      "R3P_filltie": 260,
+      "R3P_icgtn_2": 1,
+      "R3P_inv_1": 6,
+      "R3P_inv_4": 4,
+      "R3P_latq_1": 8,
+      "R3P_latrnq_1": 3,
+      "R3P_mux2_1": 15,
+      "R3P_mux2_2": 27,
+      "R3P_nand2_1": 48,
+      "R3P_nand2_2": 1,
+      "R3P_nand2_4": 1,
+      "R3P_nand3_1": 14,
+      "R3P_nand3_2": 1,
+      "R3P_nand4_1": 5,
+      "R3P_nand4_2": 5,
+      "R3P_nand4_4": 3,
+      "R3P_nor2_1": 44,
+      "R3P_nor3_1": 9,
+      "R3P_nor3_2": 2,
+      "R3P_nor3_4": 4,
+      "R3P_nor4_1": 6,
+      "R3P_nor4_4": 1,
+      "R3P_oai211_1": 5,
+      "R3P_oai211_2": 1,
+      "R3P_oai21_1": 14,
+      "R3P_oai221_1": 1,
+      "R3P_oai22_1": 8,
+      "R3P_oai31_1": 6,
+      "R3P_oai32_1": 8,
+      "R3P_or2_1": 21,
+      "R3P_or2_2": 1,
+      "R3P_or2_4": 2,
+      "R3P_or4_1": 2,
+      "R3P_tieh": 2,
+      "R3P_tiel": 1,
+      "R3P_xnor2_1": 1,
+      "R3P_xor2_1": 5,
+      "R3P_xor2_2": 1,
+      "R3P_xor3_2": 1
+    },
+    "R3P_A44_R3_RAIL_RX": {
+      "R3P_A44_R3_RX_LIMIT": 1,
+      "R3P_filltie$1": 2,
+      "R3P_inv_1$1": 1,
+      "R3P_invz_1$1": 1,
+      "R3P_nand4_1$1": 1,
+      "R3P_nor4_1$1": 1
+    },
+    "A44_R3_DFT_EAST": {
+      "R3E_endcap": 90,
+      "R3E_filltie": 211,
+      "gf180mcu_fd_sc_mcu7t5v0__and2_1": 18,
+      "gf180mcu_fd_sc_mcu7t5v0__and3_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__and4_1": 6,
+      "gf180mcu_fd_sc_mcu7t5v0__aoi211_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__aoi21_1": 24,
+      "gf180mcu_fd_sc_mcu7t5v0__aoi222_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__aoi22_1": 16,
+      "gf180mcu_fd_sc_mcu7t5v0__clkbuf_4": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__clkinv_1": 44,
+      "gf180mcu_fd_sc_mcu7t5v0__dffrnq_1": 86,
+      "gf180mcu_fd_sc_mcu7t5v0__dffsnq_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__dlyd_1": 8,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_1": 234,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_16": 118,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_2": 199,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_32": 64,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_4": 235,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_64": 31,
+      "gf180mcu_fd_sc_mcu7t5v0__fill_8": 132,
+      "gf180mcu_fd_sc_mcu7t5v0__mux2_1": 55,
+      "gf180mcu_fd_sc_mcu7t5v0__nand2_1": 35,
+      "gf180mcu_fd_sc_mcu7t5v0__nand3_1": 14,
+      "gf180mcu_fd_sc_mcu7t5v0__nand4_1": 14,
+      "gf180mcu_fd_sc_mcu7t5v0__nor2_1": 29,
+      "gf180mcu_fd_sc_mcu7t5v0__nor3_1": 14,
+      "gf180mcu_fd_sc_mcu7t5v0__nor4_1": 13,
+      "gf180mcu_fd_sc_mcu7t5v0__oai211_1": 5,
+      "gf180mcu_fd_sc_mcu7t5v0__oai21_1": 21,
+      "gf180mcu_fd_sc_mcu7t5v0__oai221_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__oai22_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__oai31_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__oai32_1": 2,
+      "gf180mcu_fd_sc_mcu7t5v0__or2_1": 13,
+      "gf180mcu_fd_sc_mcu7t5v0__or3_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__or4_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__xnor2_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__xor2_1": 2
+    },
+    "EQT__EQ_CLOCK_DRIVER": {
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__buf_16": 1,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__dlyb_1": 2,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__dlyc_1": 1,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__dlyd_1": 1,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__endcap": 2,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__filltie": 9,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__inv_2": 1,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__inv_8": 1,
+      "EQT__gf180mcu_fd_sc_mcu7t5v0__nand3_4": 1
+    }
+  },
+  "summary": {
+    "A44_R3_SAR_WEST": {
+      "ports": 58,
+      "nets": 871,
+      "devices": 1345
+    },
+    "A44_A": {
+      "ports": 124,
+      "nets": 589,
+      "devices": 1224
+    }
+  },
+  "controls": {
+    "nand": {
+      "cell": "R3P_nand2_1",
+      "properties": [
+        [
+          [
+            "nfet_05v0:3",
+            [
+              [
+                "w",
+                "8.2e-7"
+              ]
+            ]
+          ],
+          [
+            "nfet_05v0:_i_1",
+            [
+              [
+                "W",
+                "1.64e-6"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "altered_source_sha256": "bc14bff4fdc7d793625b754edc7f91dbf96d5a8b7fbb2e085d554efd61cc705f"
+    },
+    "kelvin": {
+      "cell": "A44_INPUT_BUFFER",
+      "properties": [
+        [
+          [
+            "R82D05_1/ppolyf_s:0",
+            [
+              [
+                "r_length",
+                "7.37e-6"
+              ]
+            ]
+          ],
+          [
+            "ppolyf_s:RkelvinP",
+            [
+              [
+                "r_length",
+                "1.2e-5"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "altered_source_sha256": "7054e2da4e7b5e92e914ec256c76319d396a384553a7d1e2aa25b44f5e7e0113"
+    }
+  }
+}

@@ -12,7 +12,7 @@
   "input_gds_sha256": "6b680df1f296ee86ca113327201b820814a2fcf25133d9a4fbc9ca981479c617",
   "slot_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
   "before_library_separation_sha256": "62d607580031f18424b5f2309bef4f26012fd8c3b498e106512e865c0d513607",
-  "project_source_sha256": "deddac96aaa91427973c4485fb572b1e3625fa8991057d3547fb53a7b362ba94",
+  "project_source_sha256": "fee8531fd2975fe47752dae063c672ea5efcb6bc78a478fc25eb4e26121b69eb",
   "magic": "8.3.693",
   "magic_commit": "9fd4ee57386c08346b20389a55e4eb9d32553979",
   "netgen": "1.5.318",
@@ -26,12 +26,27 @@
   "io_gds_sha256": "5cd8253ed1d973244acfd9379c6b5236e0e8dacb15b0eb542574f78004a5c75f",
   "release": "A44_A_DFT_BUFFER",
   "project_source_path": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
-  "config_sha256": "cb618a51e4062f34c29adbd27df3ff58a3eaa5cc4d1f9b024b022d4e5c33efda",
+  "config_sha256": "b98d34048dad498b76be5b4867a4db7d4ae26e18c5d8e5d10a46263a280227a0",
   "techlef_sha256": "842b186318d53844561af4ec530b4e30d8ba519bcc58d512a363ef255acc7abd",
   "odb_sha256": "3ea1400c12b2217f2b816c356a838f2d19b605c023558370d0e5acd0b155e165",
   "prior_odb": {
     "sha256": "8f61375000a286847d81e3838ce3e86e07677c6a0d5aef4f2101e79ff9997ede",
     "techlef_sha256": "1e15a88b384e015e5609a163fb8ce961309e122d450a69e189e57e528d464d65",
     "change": "Rebuilt with the organizer Ciel nominal technology LEF. Four ANTENNAGATEPLUSDIFF values change from 2 to 15. All 35 mask layers retain zero XOR."
+  },
+  "hierarchy_update": {
+    "base_commit": "f62b560071ad1844e0c2377dd64348303c360e9f",
+    "issue": "https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7690426709",
+    "base_source_sha256": "deddac96aaa91427973c4485fb572b1e3625fa8991057d3547fb53a7b362ba94",
+    "base_config_sha256": "cb618a51e4062f34c29adbd27df3ff58a3eaa5cc4d1f9b024b022d4e5c33efda",
+    "base_gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+    "models_sha256": "70cc0ce15b766b35e4897969252849ddc80af98859ad648bf614e046a16fbf9c",
+    "standard_library_sha256": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+    "builder": "verification/a44_20261213_DFT_BUFFER/build_lvs_source.py",
+    "library_license": "verification/a44_20261213_DFT_BUFFER/LICENSE.GF180-2.0.txt",
+    "checks": [
+      "verification/a44_20261213_DFT_BUFFER/results/hierarchy/ciel/result.json",
+      "verification/a44_20261213_DFT_BUFFER/results/hierarchy/wafer/result.json"
+    ]
   }
 }

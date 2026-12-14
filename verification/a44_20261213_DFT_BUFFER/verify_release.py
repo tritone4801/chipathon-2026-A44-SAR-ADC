@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 
+from verify_hierarchy import verify_saved
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 RESULTS = HERE / "results"
@@ -113,7 +115,26 @@ def verify():
     a, b = last["pins"]
     check(a == b and len(set(a)) == 124 and last["nets"] == [11043, 11043], "top nets and pins")
     check(last["devices"][0] == last["devices"][1] == slot["devices"], "devices")
-    check(len(data("lvs/negative_control.json")["properties"]) == 2, "XC8 negative control")
+    negative = data("lvs/negative_control.json")
+    check(len(negative["properties"]) == 2 and negative["raw_layout_sha256"] == slot["raw_sha256"]
+          and negative["outcome"] == "REJECT_PROPERTY_MISMATCH", "XC8 negative control")
+    profiles = [verify_saved(name) for name in ("ciel", "wafer")]
+    check(profiles[0]["summary"] == profiles[1]["summary"], "hierarchical summaries")
+    meta = json.loads((ROOT / "layout/CURRENT_LAYOUT.json").read_bytes())
+    flags = json.loads((HERE / "STATUS.json").read_bytes())
+    provenance = data("provenance.json")
+    for key in ("config", "source"):
+        expected = slot[key + "_sha256"]
+        check(flags[key + "_sha256"] == expected and
+              provenance[("project_" if key == "source" else "") + key + "_sha256"] == expected,
+              key + " release metadata")
+    check(flags["hierarchy"] == meta["checks"]["hierarchy"], "hierarchy metadata")
+    check(flags["hierarchy"]["summary"] == profiles[0]["summary"] and
+          flags["hierarchy"]["runner_exit"] == {r["profile"]: r["runner_exit"] for r in profiles},
+          "hierarchy totals")
+    for name in ("ciel", "wafer"):
+        for report_file in ("result.json", "comparison.json", "comparison.log.gz"):
+            check(RESULTS / "hierarchy" / name / report_file in files, "missing hierarchy evidence")
     rr = data("ring/ring_readback.json")
     rn = data("ring/ring_network.json")
     check(rr["user_sha256"] == sha(gds) and rn["context_sha256"] == rr["context_sha256"], "context")
@@ -149,8 +170,9 @@ def verify():
         check({m[0] for m in report(name)[1]} == {"CUP.3"}, name)
         target = rr["context_sha256"] if name in ["ringClean", "shipCUP"] else drc["empty_gds_sha256"]
         check(drc["runs"][name]["sha256"] == target, name)
-    print(f"Verified {len(files)} files and saved reports. Slot DRC 0, LVS 124 pins, "
-          "209 context nets, flat CUP.3 delta 0. No tools rerun.")
+    print(f"Verified {len(files)} files and saved reports. Slot DRC 0, flat LVS 124 pins, "
+          "hierarchical Netgen WEST 58 and top 124 pins, runner exits 0 (Ciel) and 5 "
+          "(wafer warning), 209 context nets, flat CUP.3 delta 0. No tools rerun.")
 
 
 if __name__ == "__main__":

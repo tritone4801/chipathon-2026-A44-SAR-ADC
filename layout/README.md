@@ -47,8 +47,11 @@ in the check assembly is (350, 1475) µm.
 
 The [OpenDB database](a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb) carries 158 placements and 3,778
 editable routing boxes and via cuts. Its 177 physical DEF nets describe
-interconnect between hard masters. LVS resolves the devices inside the slot
-and compares 11,043 nets. Reconstructing masks also uses the embedded GDS
+interconnect between hard masters. The flat slot LVS compares 11,043 nets.
+The [December 14 hierarchical check](../verification/a44_20261213_DFT_BUFFER/HIERARCHY.md)
+uses matching GDS and SPICE names for WEST, including the receiver and
+limiter. The slot and component drawings remain unchanged.
+Reconstructing masks also uses the embedded GDS
 masters and [fixed parent planes](a44_20261213_DFT_BUFFER/fixed_parent_planes.gds). The
 [readback](../verification/a44_20261213_DFT_BUFFER/results/exchange_readback.json) records
 zero polygon difference across 35 layers.

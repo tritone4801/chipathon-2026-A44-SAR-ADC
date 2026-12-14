@@ -28,7 +28,14 @@ The [organizer update](https://github.com/sscs-ose/sscs-chipathon-2026/issues/19
 assigns 22 team pads, 124 block ports and 162 Metal2 landings. The two
 reported NW.2b_LV spacings and two short MIM plate edges are repaired.
 KLayout and Magic found zero slot violations in the documented checks.
-Netgen matched all 124 ports and 11,043 nets with no property differences.
+The flat Netgen check matched all 124 ports and 11,043 nets with no property differences.
+
+**December 14 LVS update.** The [configured source](verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice)
+now defines and instantiates the `R3P_*` cells used in `A44_R3_SAR_WEST`.
+Both GDS files are unchanged. The [hierarchical replay](verification/a44_20261213_DFT_BUFFER/HIERARCHY.md)
+matches all 58 WEST ports and 124 slot ports. The Ciel-paired checker exits 0.
+The second checker reports a primitive warning (exit 5) despite a unique
+Netgen match. Its resistor sensitivity test and full result are included.
 
 The assembled ring has the same flat CUP.3 markers as the empty ring.
 The comparison does not grant a waiver. Full-chip sign-off, density,

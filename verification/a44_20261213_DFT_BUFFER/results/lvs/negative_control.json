@@ -1,8 +1,8 @@
 {
-  "change": "Only restore the former dimensions of XC8 in the source. The extracted layout is unchanged.",
+  "change": "Restore only the former XC8 dimensions in a copy of the source.",
   "outcome": "REJECT_PROPERTY_MISMATCH",
   "raw_layout_sha256": "69436ed9061cde0c6d2d9142fa6ac4808bbfc8a5f7e67abb807fcef398d4b203",
-  "altered_source_sha256": "617da36242d4904167e3d8be6f9614de0fa76f66bd97a13967b391249e5e6186",
+  "altered_source_sha256": "00c502a8ef1fcbd94a116e8c84d2e11cb1d9d1c2c78cfebb16c17421e8d88690",
   "properties": [
     [
       [

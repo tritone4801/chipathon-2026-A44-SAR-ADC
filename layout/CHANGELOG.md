@@ -1,5 +1,11 @@
 # Layout updates
 
+## 2026-12-14 — A44_A_DFT_BUFFER hierarchical LVS
+
+- Aligned the [project SPICE](../verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice) with the physical `R3P_` masters identified in [issue #192](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7690426709). The top, GDS, DEF, LEF, OpenDB, pin map and images are unchanged.
+- Updated [LVS configuration](../lvs_config.json) and [tests](../verification/a44_20261213_DFT_BUFFER/HIERARCHY.md). Both Netgen replays match WEST and the slot. The Ciel-paired run exits 0. The stock wafer branch returns a primitive warning (5).
+- Rechecked the flat slot, interface, 14 component views and source perturbations. Electrical results and ring limitations are unchanged.
+
 ## 2026-12-13 — A44_A_DFT_BUFFER
 
 - Published 14 [GDS views and images](README.md) with the `_DFT_BUFFER` suffix, including the input buffer, west SAR, east DFT and DFT pad controls.

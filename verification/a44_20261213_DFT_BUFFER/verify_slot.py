@@ -11,6 +11,32 @@ def require(test,why):
 def run(cmd,out,log):
     with (out/log).open('wb') as f:subprocess.run(cmd,cwd=out,stdout=f,stderr=subprocess.STDOUT,check=True)
     return sub(out/log)
+def check_xc8(out, source):
+    before = sha(out / "layout.spice")
+    old = "XC8 VTOP GND cap_mim_2f0_m4m5_noshield c_width=5.33e-6 c_length=5.055e-6"
+    new = "XC8 VTOP GND cap_mim_2f0_m4m5_noshield c_width=1.264e-5 c_length=2.05e-6"
+    text = sub(source)
+    require(text.count(old) == 1, "expected XC8 card")
+    altered = out / "former_xc8.spice"
+    altered.write_text(text.replace(old, new))
+    trial = out / "former_xc8.tcl"
+    script = sub(out / "netgen.tcl").replace(str(source), str(altered))
+    trial.write_text(script.replace("comparison.log", "former_xc8.log"))
+    run(["netgen", "-batch", "source", str(trial)], out, "former_xc8.stdout")
+    records = json.loads((out / "former_xc8.json").read_bytes())
+    errors = [p for r in records for p in r.get("properties", [])]
+    require(sha(out / "layout.spice") == before and len(errors) == 2, "XC8 sensitivity")
+    for a, b in errors:
+        require("cap_mim" in a[0] and "cap_mim" in b[0], "XC8 device type")
+        for side, wl in ((a, (5.33e-6, 5.055e-6)), (b, (1.264e-5, 2.05e-6))):
+            dims = dict(side[1])
+            require((float(dims["c_width"]), float(dims["c_length"])) == wl, "XC8 dimensions")
+    result = dict(change="Restore only the former XC8 dimensions in a copy of the source.",
+                  outcome="REJECT_PROPERTY_MISMATCH", raw_layout_sha256=before,
+                  altered_source_sha256=sha(altered), properties=errors)
+    (out / "negative_control.json").write_text(json.dumps(result, indent=2) + "\n")
+
+
 def main(root,out):
     out.mkdir(exist_ok=False,parents=True)
     rec=root/'verification/a44_20261213_DFT_BUFFER'
@@ -29,8 +55,10 @@ def main(root,out):
     source,=[path(v) for v in cfg['LVS_SPICE_FILES']]
     require(not any(cfg['LVS_VERILOG_FILES']) and not any(cfg['LVS_IGNORE']),'standalone SPICE only')
     require(sha(lib)=='0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664','cell library mismatch')
-    for k in ['EXTRACT_ABSTRACT','LVS_NOFLATTEN','EXTRACT_FLATGLOB','LVS_FLATTEN']:
-        require(not any(cfg[k]),k)
+    # This independent control always expands the entire slot. Check the public
+    # hierarchy settings here too, then exercise them in verify_hierarchy.py.
+    from verify_hierarchy import check_config
+    check_config(cfg)
     ports=rec/'ports.tcl'
     names=re.findall(r'(?m)^label \{([^}]+)\} center m2',sub(ports))
     formals=re.search(r'(?im)^\.subckt A44_A ([^\n]+)',sub(source))[1].split()
@@ -115,4 +143,6 @@ lvs "$layout SLOT_FLAT" "$source {top}" {{{setup}}} {{{out/'comparison.log'}}} -
         comparison_sha256=sha(out/'comparison.log'),magic_banner=log.strip().splitlines()[0].split(' - ')[0])
     (out/'result.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result))
+    if "--check-xc8" in sys.argv[2:]:
+        check_xc8(out, source)
 if __name__=='__main__':main(Path(__file__).resolve().parents[2],Path(sys.argv[1]).resolve())
