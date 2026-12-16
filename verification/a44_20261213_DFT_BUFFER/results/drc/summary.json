@@ -105,7 +105,7 @@
       }
     },
     "shipOrg": {
-      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
       "top": "A44_A",
       "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
       "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
@@ -124,7 +124,7 @@
       }
     },
     "shipExtended": {
-      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
       "top": "A44_A",
       "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
       "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
@@ -143,7 +143,7 @@
       }
     },
     "shipFlatGds": {
-      "sha256": "146502753e3c9503a31f5f31647bb3856b00e37c563f92b16f815333c4cc8ae0",
+      "sha256": "c25c4603ec9fa5c453c06a34c9047000332f9354a03bcd17ece2f06a0c1107b3",
       "top": "A44_A",
       "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
       "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
@@ -162,7 +162,7 @@
       }
     },
     "ringClean": {
-      "sha256": "971f2708ae6e086701e562e04f7c1ceca0f3e7ad8eece421edc3a39dad934f7f",
+      "sha256": "ecaa3e21a279d4ac93b3e8922c0e9e7c55de2b7bb32ed16d3d324620c8583459",
       "top": "A44_A_IN_PADRING",
       "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
       "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
@@ -204,7 +204,7 @@
       }
     },
     "shipCUP": {
-      "sha256": "971f2708ae6e086701e562e04f7c1ceca0f3e7ad8eece421edc3a39dad934f7f",
+      "sha256": "ecaa3e21a279d4ac93b3e8922c0e9e7c55de2b7bb32ed16d3d324620c8583459",
       "top": "A44_A_IN_PADRING",
       "deck_sha256": "2cc2d10614cb9864211fe59e6df0c3a289fc46290633b317f8331677e2113ba1",
       "exe_sha256": "4d779e6b79dadf214514bf368eafec7723248fbe895e05008132b790be18c7dd",
@@ -249,8 +249,8 @@
       "top": "A44_A",
       "categories_evaluated": 722,
       "items": 0,
-      "sha_report": "c34a557c129905dffb29c52a4acf770351e485fc4abb9be9260d692e9abcac40",
-      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "sha_report": "011ce9db66096888069ac2e471527d658f2dbaa2664134acd3bc14696e6cd49f",
+      "sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
       "deck_sha256": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
       "rules_logged": 718,
       "options": {
@@ -274,8 +274,8 @@
       "top": "A44_A",
       "categories_evaluated": 763,
       "items": 0,
-      "sha_report": "f88366f59f88da05acfc5d47f93be09775d86908970135e133a0e619bbbb646b",
-      "sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "sha_report": "ccc8d77d573a9f320852764d3a177513bdcc85a30260af5588a1ba59781fe83f",
+      "sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
       "deck_sha256": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
       "rules_logged": 767,
       "options": {

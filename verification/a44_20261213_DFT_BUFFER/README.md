@@ -2,14 +2,15 @@
 
 This record applies to the A6/W9 DFT R3 user block selected by
 [info.yaml](../../info.yaml) and [lvs_config.json](../../lvs_config.json).
-The GDS SHA-256 is `6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c`.
+The GDS SHA-256 is `6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d`.
 [Provenance](results/provenance.json) records parent and input hashes.
 
 The configured circuit is [A44_A_DFT_BUFFER.spice](A44_A_DFT_BUFFER.spice).
-The [December 14 hierarchy update](HIERARCHY.md) adds the `R3P_` definitions
-and matching instance references, a [model map](lvs_aliases.csv), and
-repeatable hierarchical tests. See that record for the checker profiles,
-the stock runner warning, and the unchanged-GDS controls.
+The [December 15 update](HIERARCHY.md) restores the PROGRAM standard cells
+and removes the import exception that obscured their internal labels.
+The December 14 [WEST mapping](lvs_aliases.csv) and source remain in use.
+See the [controlled comparison](program/controls.json) for the prior failure,
+new result and checker return codes.
 The [fixed stream](../../gds/A44_A.gds) and [versioned stream](../../gds/A44_A_DFT_BUFFER.gds)
 share this hash. Both use `A44_A` as the top. The suffix identifies files
 and leaves the organizer's design name unchanged.
@@ -28,7 +29,7 @@ uses finer units and includes the placed masters and routing.
 | KLayout 0.30.8 | 0 items in each of the 722 and 763 category configurations | [Reports](results/drc/summary.json) |
 | Magic 8.3.693 | `drc(full)` with Euclidean checking, 0 errors | [Import and DRC](results/lvs/magic.log) |
 | Flat Netgen 1.5.318 | Unique match, 124 pins, 11,043 matched nets, 0 device, net or property differences | [Comparison](results/lvs/comparison.log) and [counts](results/lvs/result.json) |
-| Hierarchical Netgen 1.5.318 | WEST 58 pins and 871 nets, slot 124 pins and 589 nets. Both match uniquely. | [Ciel exit 0](results/hierarchy/ciel/result.json) and [wafer branch warning 5](results/hierarchy/wafer/result.json) |
+| Hierarchical Netgen 1.5.318 | PROGRAM 9 ports and 18 nets, WEST 58 ports and 871 nets, slot 124 ports and 532 nets. All match uniquely. | [Ciel exit 0](results/hierarchy/ciel/result.json) and [wafer branch warning 5](results/hierarchy/wafer/result.json) |
 | OpenROAD 26Q2-254-g61932e897 | Reopened database, zero mask XOR on 35 layers | [Reconstruction](results/exchange_readback.json) |
 | Ring assembly | 552 I/O instances plus slot at (350, 1475) µm R0, 162 full-width seams | [Readback](results/ring/ring_readback.json) and [table](results/ring/seams.csv) |
 | Ring interconnect | 2,380 I/O terminals, 124 slot pins, 88 outer pads, 209 expected nets with zero splits or shorts | [Net check](results/ring/ring_network.json) |
@@ -45,7 +46,7 @@ LEF SHA-256. The nominal LEF from the organizer's Ciel revision changes
 four ANTENNAGATEPLUSDIFF values from 2 to 15 relative to the earlier local
 database. The replacement database reconstructs the same GDS masks.
 The slot checks were repeated through the published configuration. The
-ring evidence is bound to the same unchanged slot GDS.
+ring, DRC and OpenDB checks use the new hierarchical slot GDS.
 
 ### Repair history and controls
 
@@ -89,7 +90,7 @@ This comparison does not establish a clean full ring or a waiver.
 The project SPICE contains the integrated digital and analog circuit.
 The GF180 7t5v0 library is loaded once. No external RTL model is required.
 The interface check compares the GDS text, pin shapes and metal coverage
-with the official files. [Hierarchical replay](HIERARCHY.md) retains WEST.
+with the official files. [Hierarchical replay](HIERARCHY.md) retains PROGRAM and WEST.
 For the independent flat control, Magic flattens without inherited labels and assigns
 one ordered port per verified signal at its DEF landing. Netgen reads the raw
 Magic SPICE without device-card edits. The comparison checks all nine

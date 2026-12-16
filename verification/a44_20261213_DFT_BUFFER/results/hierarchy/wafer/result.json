@@ -1,6 +1,6 @@
 {
   "profile": "wafer",
-  "checker_commit": "63acfc20de1b9d79c8b0fcf7c0763b2c4f342ca0",
+  "checker_commit": "088d07b5e374b9b1e7e5c5463b6a7c9c6be4cb2a",
   "runner_exit": 5,
   "wrapper_notices": [
     "ppolyf_s is a black box in the layout and source",
@@ -11,18 +11,18 @@
   "netgen_unique": true,
   "identical_without_blackbox": true,
   "source_sha256": "fee8531fd2975fe47752dae063c672ea5efcb6bc78a478fc25eb4e26121b69eb",
-  "gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
-  "config_sha256": "b98d34048dad498b76be5b4867a4db7d4ae26e18c5d8e5d10a46263a280227a0",
+  "gds_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
+  "config_sha256": "3220d50c72deeeff5982fa9842e3303e962bad2c8d95cf50c807dff66b0ba2e7",
   "aliases_sha256": "70cc0ce15b766b35e4897969252849ddc80af98859ad648bf614e046a16fbf9c",
   "sc_sha256": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
-  "raw_sha256": "1761e79f04f4ff51beb85e5b248b0c206b614e033bb9011d2bc4774ece012986",
-  "comparison_sha256": "bb9c56647b6ca6525ef2ef97ff588583a95e1fe770d7fcebeb01440256b70ae1",
-  "json_sha256": "f0877b565e661b9f2338c31385efa9d9ee2ca63d07090c1ef33b0642ec375df1",
+  "raw_sha256": "c4d2aa2430dbb1dafa2a159fefcf01e369ca5910b9ecb65db2894e7e5dbc274e",
+  "comparison_sha256": "594c66993c7be4458a6532fb25c1b84e3b2ba121d365a6a502eb01f12ab26159",
+  "json_sha256": "c4176928cfb35a4a8ac4036b1d8e0f5ea4002d9c7e56b4d1777a9a0edb7e5827",
   "inputs": {
     "run_full_lvs": "f2ceac3e9b3cfb7bdd6ffdf37b79a150565be7baf7a56d5c4bc40df6fe13c551",
     "run_extract": "6359ef28f7d585a5c66d2a3ac8f5c66dedf39502916c1c6a226c83bae1111284",
     "tech/magicrc": "1c72a5cf7a968b3ac948012580823baae2514fd5d83a906748cefed574840ba3",
-    "tech/gf180mcuD/lvs_config.base.json": "6c42e7b598ae97a41ac99ac9875d4c0ce021a790060470b901746c4761ca7a54",
+    "tech/gf180mcuD/lvs_config.base.json": "06662488beea37d42c1e0dbeef31aeaa04ef61f14c4e48362d1f3e8130f115c0",
     "tech/gf180mcuD/gf180mcuD_setup.tcl": "9f07cc36f179ad4c55e323137ab71c4de76c7fb780a7b2257bb47a5ee0df615a"
   },
   "magic_tech_sha256": "e37cb0e278978960743d98cb6f2008e4d9cb1bcd2ccebbeab22274c210b7d42f",
@@ -167,6 +167,15 @@
       "EQT__gf180mcu_fd_sc_mcu7t5v0__inv_2": 1,
       "EQT__gf180mcu_fd_sc_mcu7t5v0__inv_8": 1,
       "EQT__gf180mcu_fd_sc_mcu7t5v0__nand3_4": 1
+    },
+    "A44_PROGRAM": {
+      "gf180mcu_fd_sc_mcu7t5v0__and2_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__and3_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1": 3,
+      "gf180mcu_fd_sc_mcu7t5v0__inv_2": 4,
+      "gf180mcu_fd_sc_mcu7t5v0__nand3_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__nor2_1": 1,
+      "gf180mcu_fd_sc_mcu7t5v0__xor2_1": 1
     }
   },
   "summary": {
@@ -175,10 +184,15 @@
       "nets": 871,
       "devices": 1345
     },
+    "A44_PROGRAM": {
+      "ports": 9,
+      "nets": 18,
+      "devices": 12
+    },
     "A44_A": {
       "ports": 124,
-      "nets": 589,
-      "devices": 1224
+      "nets": 532,
+      "devices": 1099
     }
   },
   "controls": {
@@ -233,6 +247,12 @@
         ]
       ],
       "altered_source_sha256": "7054e2da4e7b5e92e914ec256c76319d396a384553a7d1e2aa25b44f5e7e0113"
+    },
+    "program": {
+      "cell": "A44_PROGRAM",
+      "change": "XstateA D from da to db",
+      "bad_net_groups": 1,
+      "altered_source_sha256": "976d2531f3e8a8c74516105ce2469b4ffdb6b95931038ce334261b8a8801d281"
     }
   }
 }

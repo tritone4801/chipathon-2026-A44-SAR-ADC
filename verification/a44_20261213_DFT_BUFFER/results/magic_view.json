@@ -1,6 +1,6 @@
 {
-  "gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
-  "mag_sha256": "49bf77e0293bde1c8306b712aef1951e6f7ec2ce7e26c9d09df6e6d75e580576",
+  "gds_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
+  "mag_sha256": "3d97988faa1186f7d306dd18dd9da5d466dde30f6cce9214f17f75cecb5a2f47",
   "standalone_flat_view": true,
   "verified_port_names_classes_and_uses": 124
 }

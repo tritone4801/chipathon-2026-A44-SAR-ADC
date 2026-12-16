@@ -1,7 +1,7 @@
 {
   "version": "DFT_BUFFER",
   "source": "gds/A44_A.gds",
-  "source_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "source_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
   "comparison": "KLayout LayoutDiff with flags=0 and tolerance=0. Empty layer declarations aligned.",
   "layers": {
     "M1": "34/0",
@@ -20,9 +20,9 @@
       "stem": "A44_A_DFT_BUFFER",
       "gds": "gds/A44_A_DFT_BUFFER.gds",
       "image": "layout/images/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.png",
-      "gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+      "gds_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
       "image_sha256": "9d85afc0c904ed3b62d079846113133b96353223c4abae1709c8243ce3307612",
-      "hierarchy_cells": 312,
+      "hierarchy_cells": 317,
       "exact_hierarchy_match": true,
       "polygons": {
         "M1": 52251,
@@ -251,9 +251,9 @@
       "stem": "A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER",
       "gds": "gds/components/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.gds",
       "image": "layout/images/a44_20261213_DFT_BUFFER/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.png",
-      "gds_sha256": "188cbf58fa0685434d26fccfe52057d18ea267fbeec8052066e458d18355da69",
+      "gds_sha256": "a3017883d36e703c597f1d693f4f5ff3dd865e0f81d453f2ec2c39396ed1971f",
       "image_sha256": "cba507b07d5656ccbe46acf1a02173c95fe4a0c60cd5a6d106a2741f70bf9b36",
-      "hierarchy_cells": 1,
+      "hierarchy_cells": 17,
       "exact_hierarchy_match": true,
       "polygons": {
         "M1": 1511,

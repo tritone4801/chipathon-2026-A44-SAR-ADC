@@ -6,7 +6,7 @@
   "TOP_SOURCE": "A44_A",
   "TOP_LAYOUT": "$TOP_SOURCE",
   "EXTRACT_FLATGLOB": [
-    "A44_PROGRAM"
+    ""
   ],
   "EXTRACT_ABSTRACT": [
     ""
@@ -19,14 +19,7 @@
     "R3P_endcap",
     "R3P_fill_1",
     "R3P_fill_2",
-    "R3P_filltie*",
-    "gf180mcu_fd_sc_mcu7t5v0__and2_1",
-    "gf180mcu_fd_sc_mcu7t5v0__and3_1",
-    "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1",
-    "gf180mcu_fd_sc_mcu7t5v0__inv_2",
-    "gf180mcu_fd_sc_mcu7t5v0__nand3_1",
-    "gf180mcu_fd_sc_mcu7t5v0__nor2_1",
-    "gf180mcu_fd_sc_mcu7t5v0__xor2_1"
+    "R3P_filltie*"
   ],
   "LVS_NOFLATTEN": [
     ""

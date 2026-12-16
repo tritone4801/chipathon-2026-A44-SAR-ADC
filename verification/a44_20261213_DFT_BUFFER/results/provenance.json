@@ -10,7 +10,7 @@
   "input_local_commit": "204bab1718702fcc07ea1467192e33bb64f475f8",
   "input_path": "verification/a44_track150/physical/A44_A.gds",
   "input_gds_sha256": "6b680df1f296ee86ca113327201b820814a2fcf25133d9a4fbc9ca981479c617",
-  "slot_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "slot_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
   "before_library_separation_sha256": "62d607580031f18424b5f2309bef4f26012fd8c3b498e106512e865c0d513607",
   "project_source_sha256": "fee8531fd2975fe47752dae063c672ea5efcb6bc78a478fc25eb4e26121b69eb",
   "magic": "8.3.693",
@@ -26,7 +26,7 @@
   "io_gds_sha256": "5cd8253ed1d973244acfd9379c6b5236e0e8dacb15b0eb542574f78004a5c75f",
   "release": "A44_A_DFT_BUFFER",
   "project_source_path": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
-  "config_sha256": "b98d34048dad498b76be5b4867a4db7d4ae26e18c5d8e5d10a46263a280227a0",
+  "config_sha256": "3220d50c72deeeff5982fa9842e3303e962bad2c8d95cf50c807dff66b0ba2e7",
   "techlef_sha256": "842b186318d53844561af4ec530b4e30d8ba519bcc58d512a363ef255acc7abd",
   "odb_sha256": "3ea1400c12b2217f2b816c356a838f2d19b605c023558370d0e5acd0b155e165",
   "prior_odb": {
@@ -48,5 +48,21 @@
       "verification/a44_20261213_DFT_BUFFER/results/hierarchy/ciel/result.json",
       "verification/a44_20261213_DFT_BUFFER/results/hierarchy/wafer/result.json"
     ]
+  },
+  "program_hierarchy_update": {
+    "date": "2026-12-15",
+    "base_commit": "32d31dec811c52e46336a2f8dc37e15a413157de",
+    "issue": "https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7757743370",
+    "previous_gds_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+    "previous_config_sha256": "b98d34048dad498b76be5b4867a4db7d4ae26e18c5d8e5d10a46263a280227a0",
+    "routed_gds_sha256": "23f5469b84de650a5cef4f7008ee85d3fcb08d705806f3bac07e8029156ab694",
+    "source_spice_unchanged": true,
+    "record": "verification/a44_20261213_DFT_BUFFER/program/rebuild.json",
+    "controls": "verification/a44_20261213_DFT_BUFFER/program/controls.json",
+    "builder": "verification/a44_20261213_DFT_BUFFER/program/restore_program.py",
+    "source": "Routed PROGRAM macro before embedding. The two supply labels come from the previous slot.",
+    "mask_layers_compared": 35,
+    "changed_mask_layers": 0,
+    "organizer_acceptance": "PENDING"
   }
 }

@@ -1,5 +1,11 @@
 # Layout updates
 
+## 2026-12-15 — A44_A_DFT_BUFFER PROGRAM hierarchy
+
+- Restored the routed `A44_PROGRAM` hierarchy following [issue #192](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7757743370). Both slot streams and the PROGRAM component now contain the original standard cells and vias. The 35-layer [mask comparison](../verification/a44_20261213_DFT_BUFFER/program/rebuild.json) against `32d31de` is empty.
+- Removed the PROGRAM import override and seven forced standard-cell expansions from [lvs_config.json](../lvs_config.json). The source SPICE, top, pads, DEF, LEF, OpenDB and images are unchanged.
+- [Two local replays](../verification/a44_20261213_DFT_BUFFER/HIERARCHY.md) match PROGRAM at 9 ports, 18 nets and 12 logic instances. The stock wafer checker still returns warning 5. The organizer has yet to confirm this revision.
+
 ## 2026-12-14 — A44_A_DFT_BUFFER hierarchical LVS
 
 - Aligned the [project SPICE](../verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice) with the physical `R3P_` masters identified in [issue #192](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7690426709). The top, GDS, DEF, LEF, OpenDB, pin map and images are unchanged.

@@ -4,7 +4,7 @@ The [submission stream](../gds/A44_A.gds) and [versioned stream](../gds/A44_A_DF
 are identical. Internal cell names and the DEF design stay fixed. Public filenames
 use `_DFT_BUFFER` after the function and dimensions. Decimal dimensions use `P`.
 
-[Layout bindings](CURRENT_LAYOUT.json) · [Public naming map](MODULE_NAMING_MAP.csv) · [All 312 cells](a44_20261213_DFT_BUFFER/CELL_INVENTORY.csv) · [Verification](../verification/a44_20261213_DFT_BUFFER/README.md)
+[Layout bindings](CURRENT_LAYOUT.json) · [Public naming map](MODULE_NAMING_MAP.csv) · [All 317 cells](a44_20261213_DFT_BUFFER/CELL_INVENTORY.csv) · [Verification](../verification/a44_20261213_DFT_BUFFER/README.md)
 
 ## Layout catalog
 
@@ -48,9 +48,10 @@ in the check assembly is (350, 1475) µm.
 The [OpenDB database](a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb) carries 158 placements and 3,778
 editable routing boxes and via cuts. Its 177 physical DEF nets describe
 interconnect between hard masters. The flat slot LVS compares 11,043 nets.
-The [December 14 hierarchical check](../verification/a44_20261213_DFT_BUFFER/HIERARCHY.md)
-uses matching GDS and SPICE names for WEST, including the receiver and
-limiter. The slot and component drawings remain unchanged.
+The [December 15 hierarchical check](../verification/a44_20261213_DFT_BUFFER/HIERARCHY.md)
+compares the PROGRAM controller separately from WEST. PROGRAM contains 12 logic,
+653 physical-only and 211 via instances. Its pins, routing and mask shapes are
+unchanged. The [configuration](../lvs_config.json) keeps its logic cells hierarchical.
 Reconstructing masks also uses the embedded GDS
 masters and [fixed parent planes](a44_20261213_DFT_BUFFER/fixed_parent_planes.gds). The
 [readback](../verification/a44_20261213_DFT_BUFFER/results/exchange_readback.json) records

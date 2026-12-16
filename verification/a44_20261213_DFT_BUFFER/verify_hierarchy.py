@@ -23,11 +23,12 @@ TOP = "A44_A"
 CORE = "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR"
 RX = "R3P_A44_R3_RAIL_RX"
 TAPS = {"R3P_endcap", "R3P_fill_1", "R3P_fill_2", "R3P_filltie", "R3P_filltie$1"}
-PROGRAM_CELLS = {"and2_1", "and3_1", "dffnrnq_1", "inv_2", "nand3_1", "nor2_1", "xor2_1"}
+PROGRAM = "A44_PROGRAM"
+PROGRAM_FILL = Counter({SC + "__fill_1": 615, SC + "__endcap": 20, SC + "__filltie": 18})
 PROFILES = {
     "ciel": ("4957b9911777b6720ca1130e258e3d8fd9b24179",
              "88a91ba53a0db6ec57dfdc236a79a340d3e5a8df0311d919131cac5632f160a8"),
-    "wafer": ("63acfc20de1b9d79c8b0fcf7c0763b2c4f342ca0",
+    "wafer": ("088d07b5e374b9b1e7e5c5463b6a7c9c6be4cb2a",
               "f2ceac3e9b3cfb7bdd6ffdf37b79a150565be7baf7a56d5c4bc40df6fe13c551"),
 }
 
@@ -51,7 +52,7 @@ def write(path, value):
 
 def check_config(cfg):
     expected = {CORE, LIMIT, "R3P_endcap", "R3P_fill_1", "R3P_fill_2", "R3P_filltie*",
-                "R3E_endcap", "R3E_filltie"} | {SC + "__" + n for n in PROGRAM_CELLS}
+                "R3E_endcap", "R3E_filltie"}
     require(cfg["STD_CELL_LIBRARY"] == SC and cfg["TOP_SOURCE"] == TOP
             and cfg["TOP_LAYOUT"] == "$TOP_SOURCE", "top or library")
     require(cfg["LAYOUT_FILE"] == "$UPRJ_ROOT/gds/A44_A.gds" and
@@ -59,7 +60,7 @@ def check_config(cfg):
             "project files")
     require(cfg["INCLUDE_CONFIGS"] == ["$LVS_ROOT/tech/$PDK/lvs_config.base.json"],
             "base configuration")
-    require(cfg["EXTRACT_FLATGLOB"] == ["A44_PROGRAM"], "Magic import boundary")
+    require(cfg["EXTRACT_FLATGLOB"] == [""], "Magic import boundary")
     require(set(cfg["LVS_FLATTEN"]) == expected and len(cfg["LVS_FLATTEN"]) == len(expected),
             "unexpected Netgen flatten selection")
     for key in ("EXTRACT_ABSTRACT", "LVS_IGNORE", "LVS_NOFLATTEN", "LVS_VERILOG_FILES"):
@@ -129,10 +130,32 @@ def check_layout(raw, library):
         calls = instances(source[name])
         require(placed == calls, f"{name} placement and call counts {placed-calls} {calls-placed}")
         counts[name] = dict(sorted(calls.items()))
-    extracted = blocks(raw.read_text())
+    # A continued .subckt header adds pins. A continued X call adds arguments.
+    extracted = blocks(re.sub(r"\n\+[ \t]*", " ", raw.read_text()))
     require({n for n in extracted if n.startswith("R3P_")} == private - TAPS,
             "active R3P library coverage")
-    require("A44_PROGRAM" not in extracted, "internal program labels still exposed")
+    active = instances(source[PROGRAM])
+    require(len(active) == 7 and sum(active.values()) == 12, "PROGRAM reference")
+    macro = layout.cell(PROGRAM)
+    placed = Counter()
+    vias = 0
+    for inst in macro.each_inst():
+        if inst.cell.name.startswith("VIA_"):
+            vias += inst.size()
+        else:
+            placed[inst.cell.name] += inst.size()
+    require(placed == active + PROGRAM_FILL and vias == 211, "PROGRAM placed hierarchy")
+    labels = Counter(s.text.string for j in layout.layer_indices()
+                     for s in macro.shapes(j).each() if s.is_text())
+    ports = Counter(source[PROGRAM][0].split()[2:])
+    require(labels == ports and sum(labels.values()) == 9, "PROGRAM direct labels")
+    body = extracted[PROGRAM]
+    require(Counter(body[0].split()[2:]) == ports and
+            not any(line.startswith(("+", "R")) for line in body), "PROGRAM extracted terminals")
+    extracted_calls = instances(body)
+    require(extracted_calls - PROGRAM_FILL == active and not (extracted_calls - placed),
+            "PROGRAM extracted logic")
+    counts[PROGRAM] = dict(sorted(active.items()))
     return counts
 
 
@@ -159,12 +182,13 @@ def check_records(records, report):
     require({n for n in cells if n.startswith("R3P_")} == private - TAPS - {LIMIT},
             "WEST leaf lost from comparison")
     for name in (TOP, WEST, EAST, RX, "EQT__EQ_CLOCK_DRIVER", "EQ_TRACK_TG16",
-                 "A44_VREF_CDM_SINGLE", "A44_INPUT_BUFFER"):
+                 "A44_VREF_CDM_SINGLE", "A44_INPUT_BUFFER", PROGRAM):
         pins = cells[name]["pins"][0]
         require(sorted(pins) == sorted(source[name][0].split()[2:]), name + " formal pins")
     require(records[-1]["name"] == [TOP, TOP], "wrong comparison root")
     summaries = {}
-    for name, expected in [(WEST, (58, 871, 1345)), (TOP, (124, 589, 1224))]:
+    for name, expected in [(WEST, (58, 871, 1345)), (PROGRAM, (9, 18, 12)),
+                           (TOP, (124, 532, 1099))]:
         row = cells[name]
         observed = len(row["pins"][0]), row["nets"][0], sum(n for _, n in row["devices"][0])
         require(observed == expected, name + " comparison totals")
@@ -172,6 +196,8 @@ def check_records(records, report):
     require(dict(cells[WEST]["devices"][0]) == instances(source[WEST]) - Counter(
         {name: n for name, n in instances(source[WEST]).items() if name in TAPS}),
         "WEST active instance inventory")
+    require(dict(cells[PROGRAM]["devices"][0]) == instances(source[PROGRAM]) and
+            all(n in cells for n in instances(source[PROGRAM])), "PROGRAM cell comparisons")
     return summaries
 
 
@@ -180,6 +206,9 @@ def validate_controls(controls):
         "nand": ("R3P_nand2_1", "w", 8.2e-7, 1.64e-6),
         "kelvin": ("A44_INPUT_BUFFER", "r_length", 7.37e-6, 12e-6)
     }
+    fault = controls["program"]
+    require(fault["cell"] == PROGRAM and fault["bad_net_groups"] > 0 and
+            fault["change"] == "XstateA D from da to db", "PROGRAM miswire not detected")
     for key, (cell, field, layout, altered) in expected.items():
         record = controls[key]
         require(record["cell"] == cell and len(record["properties"]) == 1, key + " sensitivity")
@@ -195,11 +224,14 @@ def capture_evidence(profile, out, code, runner, pdk):
     lib = pdk / "libs.ref" / SC / "spice" / (SC + ".spice")
     raw = d / "ext" / ("A44_A.gds.spice" if profile == "ciel" else "A44_A.layout.spice")
     counts = check_layout(raw, lib)
+    extract_log = (d / "ext.log").read_text()
+    require("Extracting A44_PROGRAM into A44_PROGRAM.ext:" in extract_log and
+            "electrically shorted" not in extract_log, "PROGRAM extraction or port conflicts")
     report = (d / "lvs.report").read_text()
     rows = read(d / "lvs.json")
     summary = check_records(rows, report)
     require((d / "ignore.glob").read_text().strip() == "", "ignored cells")
-    require("A44_PROGRAM" in (d / "ext/flatglob.glob").read_text().splitlines(), "import")
+    require(PROGRAM not in (d / "ext/flatglob.glob").read_text().splitlines(), "PROGRAM flattened")
     require(code == (0 if profile == "ciel" else 5), "review checker status")
     notices = (d / "lvs.unflattened").read_text().splitlines()
     allowed = ({"pfet_05v0", "nfet_05v0", "pfet_03v3", "nfet_03v3", "ppolyf_s"}
@@ -214,8 +246,9 @@ def capture_evidence(profile, out, code, runner, pdk):
     nand = original[:start] + original[start:].replace("W=8.2e-07", "W=1.64e-06", 1)
     kelvin = original.replace("XRkelvinP VOUTP SENSEP VSS ppolyf_s r_width=4u r_length=7.365u",
                               "XRkelvinP VOUTP SENSEP VSS ppolyf_s r_width=4u r_length=12u")
+    program = original.replace("XstateA da POR_RELEASE", "XstateA db POR_RELEASE", 1)
     controls = {}
-    for key, text in (("direct", original), ("nand", nand), ("kelvin", kelvin)):
+    for key, text in (("direct", original), ("nand", nand), ("kelvin", kelvin), ("program", program)):
         path = out / (key + ".spice")
         path.write_text(text)
         # Run the actual circuit check with no -blackbox and no edited extraction.
@@ -232,6 +265,13 @@ def capture_evidence(profile, out, code, runner, pdk):
         if key == "direct":
             require(sha(path) == sha(SOURCE) and trial == rows, "comparison without -blackbox")
             check_records(trial, (out / "direct.log").read_text())
+        elif key == "program":
+            bad, = [r for r in trial if r.get("name") == [PROGRAM, PROGRAM]]
+            require(sha(path) != sha(SOURCE) and bad.get("badnets") and
+                    "Final result: Circuits match uniquely." not in (out / "program.log").read_text(),
+                    "PROGRAM miswire not rejected")
+            controls[key] = dict(cell=PROGRAM, change="XstateA D from da to db",
+                                 bad_net_groups=len(bad["badnets"]), altered_source_sha256=sha(path))
         else:
             bad, = [r for r in trial if r.get("properties")]
             require(sha(path) != sha(SOURCE), "ineffective negative control")
@@ -255,7 +295,7 @@ def capture_evidence(profile, out, code, runner, pdk):
         magic_tech_sha256=sha(pdk / "libs.tech/magic/gf180mcuD.tech"),
         instance_counts=counts, summary=summary, controls=controls))
     print(profile, "run_full_lvs exit", code, "Netgen unique match", summary,
-          "no -blackbox replay identical, both property controls rejected")
+          "no -blackbox replay identical, both property controls and PROGRAM miswire rejected")
 
 
 def verify_saved(profile):
@@ -274,7 +314,7 @@ def verify_saved(profile):
     rows = read(path / "comparison.json")
     require(check_records(rows, log.decode()) == result["summary"], "summary")
     source, _ = check_source()
-    for key in (WEST, EAST, RX, "EQT__EQ_CLOCK_DRIVER"):
+    for key in (WEST, EAST, RX, "EQT__EQ_CLOCK_DRIVER", PROGRAM):
         require(result["instance_counts"][key] == instances(source[key]), key + " source calls")
     validate_controls(result["controls"])
     return result

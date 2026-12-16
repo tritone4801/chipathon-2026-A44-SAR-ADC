@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SOURCE = ROOT / "gds/A44_A.gds"
 IMAGES = Path("layout/images") / HERE.name
-SLOT_SHA = "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c"
+SLOT_SHA = "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d"
 # Public role, internal cell name and optional legacy public stem.
 SPECS = [
     ("PROJECT_TOP", "A44_A", "A44_A"),

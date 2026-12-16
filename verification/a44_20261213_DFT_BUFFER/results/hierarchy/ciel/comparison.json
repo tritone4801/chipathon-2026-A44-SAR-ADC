@@ -3851,6 +3851,48 @@
   },
   {
    "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__nor2_1",
+      "gf180mcu_fd_sc_mcu7t5v0__nor2_1"
+   ],
+   "devices": [
+       [
+         ["pfet_05v0", 2],
+         ["nfet_05v0", 2 ]
+       ], [
+         ["pfet_05v0", 2 ],
+         ["nfet_05v0", 2 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "A2",
+        "VSS",
+        "VPW",
+        "A1",
+        "VNW",
+        "ZN"
+      ], [
+        "VDD",
+        "A2",
+        "VSS",
+        "VPW",
+        "A1",
+        "VNW",
+        "ZN"
+      ]
+   ]
+  },
+  {
+   "name": [
       "gf180mcu_fd_sc_mcu7t5v0__nand2_1",
       "gf180mcu_fd_sc_mcu7t5v0__nand2_1"
    ],
@@ -3932,6 +3974,92 @@
         "Z",
         "I1",
         "I0"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__and2_1",
+      "gf180mcu_fd_sc_mcu7t5v0__and2_1"
+   ],
+   "devices": [
+       [
+         ["pfet_05v0", 3],
+         ["nfet_05v0", 3 ]
+       ], [
+         ["pfet_05v0", 3 ],
+         ["nfet_05v0", 3 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "A1",
+        "VSS",
+        "A2",
+        "Z",
+        "VPW",
+        "VDD",
+        "VNW"
+      ], [
+        "A1",
+        "VSS",
+        "A2",
+        "Z",
+        "VPW",
+        "VDD",
+        "VNW"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__nand3_1",
+      "gf180mcu_fd_sc_mcu7t5v0__nand3_1"
+   ],
+   "devices": [
+       [
+         ["nfet_05v0", 3],
+         ["pfet_05v0", 3 ]
+       ], [
+         ["nfet_05v0", 3 ],
+         ["pfet_05v0", 3 ]
+       ]
+   ],
+   "nets": [
+    10,
+    10
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VPW",
+        "VDD",
+        "VNW",
+        "A3",
+        "A2",
+        "A1",
+        "ZN"
+      ], [
+        "VSS",
+        "VPW",
+        "VDD",
+        "VNW",
+        "A3",
+        "A2",
+        "A1",
+        "ZN"
       ]
    ]
   },
@@ -4062,6 +4190,48 @@
         "A2",
         "Z",
         "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__xor2_1",
+      "gf180mcu_fd_sc_mcu7t5v0__xor2_1"
+   ],
+   "devices": [
+       [
+         ["pfet_05v0", 5],
+         ["nfet_05v0", 5 ]
+       ], [
+         ["pfet_05v0", 5 ],
+         ["nfet_05v0", 5 ]
+       ]
+   ],
+   "nets": [
+    11,
+    11
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "A2",
+        "VSS",
+        "A1",
+        "Z",
+        "VDD",
+        "VPW",
+        "VNW"
+      ], [
+        "A2",
+        "VSS",
+        "A1",
+        "Z",
+        "VDD",
+        "VPW",
+        "VNW"
       ]
    ]
   },
@@ -4667,6 +4837,50 @@
   },
   {
    "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__and3_1",
+      "gf180mcu_fd_sc_mcu7t5v0__and3_1"
+   ],
+   "devices": [
+       [
+         ["pfet_05v0", 4],
+         ["nfet_05v0", 4 ]
+       ], [
+         ["pfet_05v0", 4 ],
+         ["nfet_05v0", 4 ]
+       ]
+   ],
+   "nets": [
+    11,
+    11
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VPW",
+        "VDD",
+        "VNW",
+        "A1",
+        "VSS",
+        "A3",
+        "A2",
+        "Z"
+      ], [
+        "VPW",
+        "VDD",
+        "VNW",
+        "A1",
+        "VSS",
+        "A3",
+        "A2",
+        "Z"
+      ]
+   ]
+  },
+  {
+   "name": [
       "gf180mcu_fd_sc_mcu7t5v0__oai31_1",
       "gf180mcu_fd_sc_mcu7t5v0__oai31_1"
    ],
@@ -4876,6 +5090,90 @@
         "VDD",
         "I",
         "Z"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__inv_2",
+      "gf180mcu_fd_sc_mcu7t5v0__inv_2"
+   ],
+   "devices": [
+       [
+         ["pfet_05v0", 1],
+         ["nfet_05v0", 1 ]
+       ], [
+         ["pfet_05v0", 1 ],
+         ["nfet_05v0", 1 ]
+       ]
+   ],
+   "nets": [
+    6,
+    6
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "ZN",
+        "I",
+        "VSS",
+        "VPW",
+        "VDD",
+        "VNW"
+      ], [
+        "ZN",
+        "I",
+        "VSS",
+        "VPW",
+        "VDD",
+        "VNW"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1",
+      "gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1"
+   ],
+   "devices": [
+       [
+         ["pfet_05v0", 14],
+         ["nfet_05v0", 14 ]
+       ], [
+         ["pfet_05v0", 14 ],
+         ["nfet_05v0", 14 ]
+       ]
+   ],
+   "nets": [
+    20,
+    20
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "CLKN",
+        "D",
+        "Q",
+        "VDD",
+        "RN",
+        "VPW",
+        "VNW"
+      ], [
+        "VSS",
+        "CLKN",
+        "D",
+        "Q",
+        "VDD",
+        "RN",
+        "VPW",
+        "VNW"
       ]
    ]
   },
@@ -5303,8 +5601,7 @@
          ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 14],
          ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 35],
-         ["pfet_05v0", 176],
-         ["nfet_05v0", 176],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 18],
          ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 21],
          ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_1", 86],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 1],
@@ -5319,11 +5616,15 @@
          ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__dffsnq_1", 3],
          ["gf180mcu_fd_sc_mcu7t5v0__or3_1", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 29],
          ["gf180mcu_fd_sc_mcu7t5v0__mux2_1", 55],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_1", 13],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 14],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 3],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi222_1", 1],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 24],
          ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 5],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 2],
          ["gf180mcu_fd_sc_mcu7t5v0__dlyd_1", 8],
          ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 2],
          ["gf180mcu_fd_sc_mcu7t5v0__or4_1", 1 ]
@@ -5331,8 +5632,7 @@
          ["gf180mcu_fd_sc_mcu7t5v0__clkbuf_4", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__nor3_1", 14 ],
          ["gf180mcu_fd_sc_mcu7t5v0__nand2_1", 35 ],
-         ["pfet_05v0", 176 ],
-         ["nfet_05v0", 176 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 18 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai21_1", 21 ],
          ["gf180mcu_fd_sc_mcu7t5v0__dffrnq_1", 86 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi211_1", 1 ],
@@ -5347,19 +5647,23 @@
          ["gf180mcu_fd_sc_mcu7t5v0__oai221_1", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__dffsnq_1", 3 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or3_1", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 29 ],
          ["gf180mcu_fd_sc_mcu7t5v0__mux2_1", 55 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or2_1", 13 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 14 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 3 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi222_1", 1 ],
          ["gf180mcu_fd_sc_mcu7t5v0__aoi21_1", 24 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai211_1", 5 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 2 ],
          ["gf180mcu_fd_sc_mcu7t5v0__dlyd_1", 8 ],
          ["gf180mcu_fd_sc_mcu7t5v0__oai32_1", 2 ],
          ["gf180mcu_fd_sc_mcu7t5v0__or4_1", 1 ]
        ]
    ],
    "nets": [
-    569,
-    569
+    459,
+    459
    ],
    "badnets": [
    ],
@@ -5367,70 +5671,70 @@
    ],
    "pins": [
       [
-        "snapshot[4]",
         "abort_request",
         "snapshot[2]",
         "payload[0]",
-        "payload[1]",
         "payload[3]",
         "payload[2]",
+        "payload[1]",
         "snapshot[7]",
         "payload[8]",
         "payload[9]",
         "payload[10]",
+        "payload[4]",
+        "payload[6]",
+        "payload[5]",
+        "payload[7]",
+        "por_n",
+        "sdo",
         "snapshot[8]",
         "abort_ack",
         "sdi",
         "sclk",
-        "request",
-        "snapshot_ack",
         "snapshot[0]",
+        "snapshot[6]",
         "snapshot[1]",
         "snapshot_req",
-        "payload[4]",
-        "payload[5]",
-        "payload[7]",
-        "payload[6]",
-        "por_n",
-        "snapshot[6]",
-        "snapshot[3]",
         "en",
         "cs_n",
-        "sdo",
+        "snapshot[4]",
+        "request",
+        "snapshot_ack",
+        "snapshot[3]",
         "VDD",
         "VSS",
         "snapshot[5]"
       ], [
-        "snapshot[4]",
         "abort_request",
         "snapshot[2]",
         "payload[0]",
-        "payload[1]",
         "payload[3]",
         "payload[2]",
+        "payload[1]",
         "snapshot[7]",
         "payload[8]",
         "payload[9]",
         "payload[10]",
+        "payload[4]",
+        "payload[6]",
+        "payload[5]",
+        "payload[7]",
+        "por_n",
+        "sdo",
         "snapshot[8]",
         "abort_ack",
         "sdi",
         "sclk",
-        "request",
-        "snapshot_ack",
         "snapshot[0]",
+        "snapshot[6]",
         "snapshot[1]",
         "snapshot_req",
-        "payload[4]",
-        "payload[5]",
-        "payload[7]",
-        "payload[6]",
-        "por_n",
-        "snapshot[6]",
-        "snapshot[3]",
         "en",
         "cs_n",
-        "sdo",
+        "snapshot[4]",
+        "request",
+        "snapshot_ack",
+        "snapshot[3]",
         "VDD",
         "VSS",
         "snapshot[5]"
@@ -5482,6 +5786,62 @@
         "VOUTP",
         "VOUTN",
         "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "A44_PROGRAM",
+      "A44_PROGRAM"
+   ],
+   "devices": [
+       [
+         ["gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1", 3],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 4],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 1],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 1 ]
+       ], [
+         ["gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1", 3 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nand3_1", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and3_1", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__xor2_1", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__inv_2", 4 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__nor2_1", 1 ],
+         ["gf180mcu_fd_sc_mcu7t5v0__and2_1", 1 ]
+       ]
+   ],
+   "nets": [
+    18,
+    18
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "REF_ENABLE",
+        "TRACK",
+        "VIN_CLOCK",
+        "GLP1",
+        "GLN1",
+        "GLP2",
+        "POR_RELEASE",
+        "VDD",
+        "VSS"
+      ], [
+        "REF_ENABLE",
+        "TRACK",
+        "VIN_CLOCK",
+        "GLP1",
+        "GLN1",
+        "GLP2",
+        "POR_RELEASE",
+        "VDD",
+        "VSS"
       ]
    ]
   },
@@ -5583,8 +5943,7 @@
          ["nfet_03v3", 363],
          ["cap_mim_2f0_m4m5_noshield", 256],
          ["EQ_TRACK_TG16", 1],
-         ["nfet_05v0", 63],
-         ["pfet_05v0", 63 ]
+         ["A44_PROGRAM", 1 ]
        ], [
          ["gf180mcu_fd_sc_mcu7t5v0__tiel", 67 ],
          ["diode_nd2ps_06v0", 3 ],
@@ -5599,13 +5958,12 @@
          ["nfet_03v3", 363 ],
          ["cap_mim_2f0_m4m5_noshield", 256 ],
          ["EQ_TRACK_TG16", 1 ],
-         ["nfet_05v0", 63 ],
-         ["pfet_05v0", 63 ]
+         ["A44_PROGRAM", 1 ]
        ]
    ],
    "nets": [
-    589,
-    589
+    532,
+    532
    ],
    "badnets": [
    ],

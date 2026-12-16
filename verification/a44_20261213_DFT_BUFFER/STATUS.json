@@ -4,7 +4,7 @@
   "layout_file": "gds/A44_A.gds",
   "versioned_gds": "gds/A44_A_DFT_BUFFER.gds",
   "source": "verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice",
-  "slot_sha256": "6da79a447c41cf2231ef758eda8a5cbfcb634e583695eb601a21baf437cd539c",
+  "slot_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
   "release_files": "verification/a44_20261213_DFT_BUFFER/SHA256SUMS",
   "public_views": 14,
   "unique_lvs": true,
@@ -13,10 +13,10 @@
   "ring_flat_cup3_delta": 0,
   "performance_after_eco": "NOT_RETESTED",
   "signoff": false,
-  "config_sha256": "b98d34048dad498b76be5b4867a4db7d4ae26e18c5d8e5d10a46263a280227a0",
+  "config_sha256": "3220d50c72deeeff5982fa9842e3303e962bad2c8d95cf50c807dff66b0ba2e7",
   "source_sha256": "fee8531fd2975fe47752dae063c672ea5efcb6bc78a478fc25eb4e26121b69eb",
   "hierarchy": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "alias_table": "verification/a44_20261213_DFT_BUFFER/lvs_aliases.csv",
     "r3p_models": 85,
     "r3p_active": 80,
@@ -26,10 +26,15 @@
         "nets": 871,
         "devices": 1345
       },
+      "A44_PROGRAM": {
+        "ports": 9,
+        "nets": 18,
+        "devices": 12
+      },
       "A44_A": {
         "ports": 124,
-        "nets": 589,
-        "devices": 1224
+        "nets": 532,
+        "devices": 1099
       }
     },
     "netgen": "UNIQUE_MATCH_BOTH_PROFILES",
@@ -37,7 +42,18 @@
       "ciel": 0,
       "wafer": 5
     },
-    "wafer_warning": "The stock checker flags the ppolyf_s primitive. A length perturbation is rejected. See results/hierarchy/wafer/result.json.",
-    "organizer_acceptance": "PENDING"
+    "wafer_warning": "The stock checker flags ppolyf_s. Its two fill notices refer to base abstract views. See results/hierarchy/wafer/result.json.",
+    "organizer_acceptance": "PENDING",
+    "program": {
+      "placement_instances": 876,
+      "logic_instances": 12,
+      "labels_on_macro": 9,
+      "expanded_labels": 5290,
+      "reference_commit": "32d31dec811c52e46336a2f8dc37e15a413157de",
+      "slot_mask_xor_nonempty_layers": 0,
+      "restore_record": "verification/a44_20261213_DFT_BUFFER/program/rebuild.json",
+      "controlled_runs": "verification/a44_20261213_DFT_BUFFER/program/controls.json",
+      "program_retained": true
+    }
   }
 }
