@@ -39,8 +39,10 @@ The circuit and the prior `R3P_` mapping are unchanged.
 
 Both [hierarchical replays](verification/a44_20261213_DFT_BUFFER/HIERARCHY.md)
 match PROGRAM, WEST and all 124 slot ports. The Ciel-paired checker exits 0.
-The stock wafer checker returns warning 5 for a primitive and empty fill views.
-Organizer confirmation is pending.
+The stock wafer checker returns warning 5 for the GF180D `ppolyf_s` resistor.
+[An isolated filter test](verification/a44_20261213_DFT_BUFFER/WAFER_LVS.md)
+returns 0 with identical Netgen records. Both runners reject all eight
+injected faults. Organizer confirmation is pending.
 
 The assembled ring has the same flat CUP.3 markers as the empty ring.
 The comparison does not grant a waiver. Full-chip sign-off, density,

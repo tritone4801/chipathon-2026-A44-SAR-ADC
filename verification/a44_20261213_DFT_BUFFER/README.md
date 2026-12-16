@@ -99,6 +99,11 @@ receiver returns, `DOUT_IN[7:0]`, `DFT_SDO_IN` and `DFT_MON_IN`. Their
 output drivers are used. Netgen reports placeholders for primitive device
 classes. No project subcircuit is added to an ignore list.
 
+[Wafer status 5](WAFER_LVS.md) describes the primitive classification,
+the risk for a strict exit-code gate and a separate checker proposal.
+The [paired tests](results/wafer_filter/result.json) retain the upstream
+status and the eight failure cases for both runners.
+
 The ring check traces metal and vias between vendor hard-macro terminals
 against the organizer Verilog. The transistor-level comparison covers the
 user block. Vendor I/O device internals, full-chip fill, density, post-fill

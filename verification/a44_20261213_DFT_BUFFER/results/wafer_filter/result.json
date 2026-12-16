@@ -1,0 +1,67 @@
+{
+  "checker_commit": "088d07b5e374b9b1e7e5c5463b6a7c9c6be4cb2a",
+  "patch_sha256": "2e331a3d3554b3efde147a6334b7bdf471563bc8978b7a10ed019dd91f7da9d8",
+  "filters": {
+    "stock": "38f072b0978347742eeb58fc7e3821f55e85bb46adb70d3826863a48244d314e",
+    "proposal": "6b539d36b3e45700b99133bad0f9c318acc54122249b9ee6c138f67326027665"
+  },
+  "gds_sha256": "6d5390e008e0ee4fed77df1d3fb5a22894ba5869b58b013dd397a1a5bae5cc1d",
+  "config_sha256": "3220d50c72deeeff5982fa9842e3303e962bad2c8d95cf50c807dff66b0ba2e7",
+  "source_sha256": "fee8531fd2975fe47752dae063c672ea5efcb6bc78a478fc25eb4e26121b69eb",
+  "raw_sha256": "c4d2aa2430dbb1dafa2a159fefcf01e369ca5910b9ecb65db2894e7e5dbc274e",
+  "json_sha256": "c4176928cfb35a4a8ac4036b1d8e0f5ea4002d9c7e56b4d1777a9a0edb7e5827",
+  "exit": {
+    "stock": 5,
+    "proposal": 0
+  },
+  "proposal_report_sha256": "c2763f2ab21e441ee0d3c40f6986e1344458dfc8a011f5d79bd204d3c95fc30b",
+  "unlisted_stock": [
+    "ppolyf_s is a black box in the layout and source",
+    "ppolyf_s contains no devices"
+  ],
+  "faults_sha256": "350f8962efc6ee99fd31d4e7254d31638522677c9412c82a1c18f12648e736ce",
+  "fault_exits": {
+    "length": [
+      6,
+      6
+    ],
+    "width": [
+      6,
+      6
+    ],
+    "bulk": [
+      4,
+      4
+    ],
+    "connection": [
+      4,
+      4
+    ],
+    "missing": [
+      4,
+      4
+    ],
+    "type": [
+      4,
+      4
+    ],
+    "unknown": [
+      4,
+      4
+    ],
+    "program": [
+      4,
+      4
+    ]
+  },
+  "fault_sources": {
+    "length": "7054e2da4e7b5e92e914ec256c76319d396a384553a7d1e2aa25b44f5e7e0113",
+    "width": "cea9c92ece83270d1e0618af37364dbed5748b880822a34086e18f3de8f4c940",
+    "bulk": "998ab7506fc198ce5637d41b25250071e7ccbae6cddf3e8ee0cefe2e60a1ef19",
+    "connection": "4819acad0abaa81f9e041e7f2ea38297d76205620271537eb2a0da6fb9e8a162",
+    "missing": "dba6138863b6de799c1d79fa7edbf07405e631e5bbaec0215e6b69bd2b94aec4",
+    "type": "07b5355c96690ee97eef5b1348d58d44ec92d8c605391aebcf6a5f9dab3e5e09",
+    "unknown": "32ad79e4c09c6dacc85646f3a83882ae2fdae68c6d63a3aa395e43d5c50256d0",
+    "program": "976d2531f3e8a8c74516105ce2469b4ffdb6b95931038ce334261b8a8801d281"
+  }
+}

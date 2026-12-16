@@ -88,6 +88,12 @@ cmp "$out/rebuilt/A44_A_DFT_BUFFER.spice" "$r/A44_A_DFT_BUFFER.spice"
 cmp "$out/rebuilt/lvs_aliases.csv" "$r/lvs_aliases.csv"
 ```
 
+## Investigate wafer status 5
+
+[The paired replay](WAFER_LVS.md) shows why only `ppolyf_s` triggers the
+warning. The stock result above remains the baseline. The supplementary
+test uses a private checker copy and leaves the project configuration intact.
+
 ## Rebuild the hierarchy and check the mask comparison
 
 Use a checkout with the previous commit available and KLayout Python 0.30.6. Run in a new directory under `out`. The builder checks the previous slot and routed macro hashes. It reads the new GDS back before comparing geometry and labels.

@@ -1,0 +1,12 @@
+diff --git a/tech/gf180mcuD/known_abstract_filter.awk b/tech/gf180mcuD/known_abstract_filter.awk
+--- a/tech/gf180mcuD/known_abstract_filter.awk
++++ b/tech/gf180mcuD/known_abstract_filter.awk
+@@ -15,5 +15,8 @@
+ /cap_nmos_03v3/ {next} # ignore primitive devices
+ /cap_nmos_03v3_b/ {next} # ignore primitive devices
+ /ppolyf_u/ {next} # ignore primitive devices
++# The GF180D setup compares the three-terminal ppolyf_s resistor by geometry.
++/^Matching pins of ppolyf_s in circuits 1 and 2$/ {next}
++/^Circuit ppolyf_s contains no devices[.]$/ {next}
+ /cap_mim/ {next} # ignore primitive devices
+ { print }

@@ -9,6 +9,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from verify_hierarchy import verify_saved
+from verify_wafer import check_saved as check_wafer_filter
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -153,6 +154,7 @@ def verify():
           and negative["outcome"] == "REJECT_PROPERTY_MISMATCH", "XC8 negative control")
     profiles = [verify_saved(name) for name in ("ciel", "wafer")]
     check(profiles[0]["summary"] == profiles[1]["summary"], "hierarchical summaries")
+    check_wafer_filter()
     check(controls["checker_commit"] == profiles[1]["checker_commit"] and
           controls["source_sha256"] == slot["source_sha256"] and
           after["extracted_sha256"] == profiles[1]["raw_sha256"] and
@@ -209,7 +211,8 @@ def verify():
         check(drc["runs"][name]["sha256"] == target, name)
     print(f"Verified {len(files)} files and saved reports. Slot DRC 0, flat LVS 124 pins, "
           "hierarchical Netgen PROGRAM 9, WEST 58 and top 124 pins, runner exits 0 (Ciel) and 5 "
-          "(wafer warning), 209 context nets, flat CUP.3 delta 0. No tools rerun.")
+          "(stock wafer warning), isolated filter proposal 0, 209 context nets, "
+          "flat CUP.3 delta 0. No tools rerun.")
 
 
 if __name__ == "__main__":
