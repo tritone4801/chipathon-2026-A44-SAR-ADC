@@ -1,0 +1,164 @@
+{
+  "checks": {
+    "drc": {
+      "top": "A44_A",
+      "exit": 0,
+      "categories": 722,
+      "items": 0,
+      "markers": {},
+      "sha256": "c14c5dc3724d0ffd3dcf54e45afee47d2bbcbf330ce128dc0ddce8cbfa598ae6"
+    },
+    "full": {
+      "top": "A44_A",
+      "exit": 0,
+      "categories": 763,
+      "items": 0,
+      "markers": {},
+      "sha256": "1f164ef1662a16b179f3fb11ac65a7fdd02c839fa0ad2b7cabc24a4266da81bc"
+    },
+    "flatdrc": {
+      "top": "A44_A",
+      "exit": 0,
+      "categories": 763,
+      "items": 0,
+      "markers": {},
+      "sha256": "1f164ef1662a16b179f3fb11ac65a7fdd02c839fa0ad2b7cabc24a4266da81bc"
+    },
+    "density": {
+      "top": "A44_A",
+      "exit": 0,
+      "categories": 7,
+      "items": 56,
+      "markers": {
+        "DCF.1a": 50,
+        "DCF.1b": 1,
+        "PL.8": 1,
+        "M1.4": 1,
+        "M2.4": 1,
+        "M3.4": 1,
+        "M4.4": 1
+      },
+      "sha256": "50439368da82840d1a7bb470fc6adde5c6f790c6563caf3f4bd44fa6f48ac8c3"
+    },
+    "source_density": {
+      "top": "A44_A",
+      "exit": 0,
+      "categories": 7,
+      "items": 56,
+      "markers": {
+        "DCF.1a": 50,
+        "DCF.1b": 1,
+        "PL.8": 1,
+        "M1.4": 1,
+        "M2.4": 1,
+        "M3.4": 1,
+        "M4.4": 1
+      },
+      "sha256": "50439368da82840d1a7bb470fc6adde5c6f790c6563caf3f4bd44fa6f48ac8c3"
+    },
+    "ringcup": {
+      "top": "A44_A_IN_PADRING",
+      "exit": 0,
+      "categories": 2,
+      "items": 7656,
+      "markers": {
+        "CUP.3": 7656
+      },
+      "sha256": "d260f2c67ee5546dd48d8879ccdefaa336da5e6e9d01f3458332a8d75358dfa4"
+    },
+    "emptycup": {
+      "top": "A44_A_IN_PADRING",
+      "exit": 0,
+      "categories": 2,
+      "items": 7656,
+      "markers": {
+        "CUP.3": 7656
+      },
+      "sha256": "d260f2c67ee5546dd48d8879ccdefaa336da5e6e9d01f3458332a8d75358dfa4"
+    },
+    "ringfull": {
+      "top": "A44_A_IN_PADRING",
+      "exit": 0,
+      "categories": 763,
+      "items": 928,
+      "markers": {
+        "CUP.3": 928
+      },
+      "sha256": "bae42fe48cb7eb1dece1904e2699f8f49ec1c648483a4be8dc8ff0413c6a1832"
+    },
+    "emptyfull": {
+      "top": "A44_A_IN_PADRING",
+      "exit": 0,
+      "categories": 763,
+      "items": 522,
+      "markers": {
+        "CUP.3": 522
+      },
+      "sha256": "64cd93563b6519c5b3ea8677725604383979886265ec64f3677bc0e72dd4b622"
+    }
+  },
+  "pdk_commit": "2fdf40d5736413bb321c31418462aefc17b919b8",
+  "gds_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "klayout": "0.30.8",
+  "selected_rules": {
+    "connectivity.rb": "26d72515c85eac67e158d169b839e7f22c9f672ea38089e3499d067e8c55d045",
+    "generic_layers.rb": "f479825c3b9593c3018e4760d1bcfc690ba47ccbb7b4f8cb6dbdba8f2d6f2ad1",
+    "gf180mcu.drc": "e7c7d2597890cfcb4cf0e5312f5652051a119fb3e1cc1772a6e5c04594bc65d8",
+    "helper.rb": "3e8dc681ec13ea95b09b47e9579e70f3a666be5bbcdc6b17cff5b93cbb6522dd",
+    "options.rb": "4f18b50fda76df03f7aef2fa121ce33dd16d654cf1e37e0c2ef2ae58ec99c24f",
+    "rule_decks/antenna.rb": "4e00f6f3c3db25bc844a98fb6b7e37bea3dfd141a2836fbec317a3abceb45bfa",
+    "rule_decks/comp.rb": "2f0235387e796a96158b681201d852c1c2bd093cec2f14fd15ef803cda4bd061",
+    "rule_decks/contact.rb": "8b464c190da3ebeddbf1ac78b240fe22251918d88e4084a31b0976cd01f4fe8d",
+    "rule_decks/cup.rb": "6dba4c9ee5555424e04b25b0125ea2ee769ac52afbf4e23eb090d741e0800273",
+    "rule_decks/density.rb": "5c15fd9dce0070d41d6f12e84e63502728a117a64b5307a86a9703f48eefe5ac",
+    "rule_decks/dnwell.rb": "6fd0cbc16f96eaab5c71ae75e92f94a32f2b9ae0967c99891a8375d80c66809c",
+    "rule_decks/drc_bjt.rb": "9f1b5ca6e8123b04c353b52f3ac25b8a8f3e6782a22ea5bab7996976ce61711a",
+    "rule_decks/dualgate.rb": "6b316840af37314ab4a04b5a09bb8fec8ccf7ac09f17dd38fecee9a2e9ac17b0",
+    "rule_decks/dummy_comp.rb": "63f8f3ea05676683a19b4fde02a1f76200b70bbeb49b9f3a7d857eb43e6df769",
+    "rule_decks/dummy_exclude.rb": "5d28ca707b6f6a652632b4fd3a097d1b2c2eb95c423c2836d21a3fa7f7720d8e",
+    "rule_decks/dummy_metal.rb": "6239ec9ddb96a6c5f6a5238b3b0b75bda2e7ca7596a93c258561ff0f17fc9ea3",
+    "rule_decks/dummy_poly2.rb": "63ab114f3be999f76a6f2f20d3d4cfc25fe9353c4726a9c860e2e70bbbd6d244",
+    "rule_decks/efuse.rb": "8688f3952f9b3cb3dfd5a32f61c517af9e87391a75acd320d42b199eed8d52b2",
+    "rule_decks/esd.rb": "ed986bc7bf91c90b17a4b969b3861c9cb84100314392fbea4e0147a7c37fa0e8",
+    "rule_decks/geom.rb": "f8652745b9b78c137f63daab7c8e19c0e349c7093787c8b7ce883d8de0305f96",
+    "rule_decks/guard_ring.rb": "20c8ec2b1d843c299e78a98111dfa46556fbe7e016023a6d2a0cf44bd99ce001",
+    "rule_decks/hres.rb": "eaed4ddef8806d65425512a409a2f7dcdcbe2325a10e797a3cadcecdf9fedd4e",
+    "rule_decks/ldnmos.rb": "f026a12c91807f846a0ad0da2966c2f7a4da8c1188fd58f5136aaf884ad19ca4",
+    "rule_decks/ldpmos.rb": "fb7da8183d20f72969e514ab8108d2f319bd3d57d1557bcda78ea38c863b3edb",
+    "rule_decks/lres.rb": "53dd5a9f68a45e0ea7f90862da7fb43c4f37fae9dd6e72d87b9c99bb7c8337ac",
+    "rule_decks/lvpwell.rb": "4251253299cdc1aa472ff683325e5b1f8eca2afdc05805dabfab31bd07667877",
+    "rule_decks/lvs_bjt.rb": "58bec979196b5b47e391550d1a10b5d54806d261fad0da1edea387b61c2c0688",
+    "rule_decks/mcell.rb": "9ae547d7ab9390e72bcd2db73e74a3a3415ae0b24d995311213e1900bb1716c9",
+    "rule_decks/metal.rb": "d8ba81b38adc8258c867c87a11a653640ad62b78ea61e7de3729b57bea2aee1e",
+    "rule_decks/metaltop.rb": "03cf4113d294a9e8d445cee4a01ce60db055dd93a1cb41b1ac704675f26c7da3",
+    "rule_decks/metaltop_30k.rb": "87d519bea0754a5436398af87650eec7e080cf900e4f89c54fbbe1ff220fbbfb",
+    "rule_decks/mim_a.rb": "e712155c89e0e55f1441e4588b9ff61d15d467a0136fa9b9f13e67c83ddbb40a",
+    "rule_decks/mim_b.rb": "79ac589f69f3a983e253e6c6e15df52180b2b9bf1d760aeb033312c45f1b1dc4",
+    "rule_decks/mslot.rb": "e13b27c8dbff98162a96a0f2483ab25f41666d8757ccfbb2ca72d9d85766bbce",
+    "rule_decks/nat.rb": "1af61b1c2ec2f91470001ab9fdb0dd6ff86cc513d06008cfd897e4124170440c",
+    "rule_decks/nplus.rb": "e848b12c408a32acb5aafbcd605f4d6a13f3efc496a18f2045f17bbd5aa91514",
+    "rule_decks/nwell.rb": "fe65056bf6179fe43f6f4f2923f3966d03a1231ab310ff6c175c07080d9290ae",
+    "rule_decks/otp_mk.rb": "41e33d7ce9796602c154edc903db259f46a11c61df16039a8fe713751a87b9c7",
+    "rule_decks/poly2.rb": "e1ecf7aef5a3376a8371a8b9578c3479ba925ed7c2cc4f1a8688f1e96ba8ec08",
+    "rule_decks/pplus.rb": "0cb0ea019125c68bf514c1c3a2c79ff87c87e8d740b695066bad6955e4444f7c",
+    "rule_decks/pres.rb": "4a2d2806dad4e876f3629283caba67be8c3f00af10b2db36c6329dfb9bf37ff8",
+    "rule_decks/sab.rb": "b2bb0b46c9188fae59a44c7cda468db8f16b16b1b77cad309d429241ea5c2d36",
+    "rule_decks/sram_3p3.rb": "cf4535d0577df23780c487715fb2779f518d0fb93535c0ce95b898d6fadadde1",
+    "rule_decks/sram_5p0.rb": "c6a8f80947b071fc15e3ed98261d37c5debc73ac9d2d65012b31da9d3d731e7c",
+    "rule_decks/via.rb": "b7e1ac7fa937de309ddf804d28d75a2e5c8baca21775a91b29babb822883870f",
+    "rule_decks/ymtp_mk.rb": "ca5956582c8639bcf0c4a1f76d7bfd4eaaa91c5c221592051f3a83ad3b264836",
+    "rule_framework.rb": "2a6c37c4151adfd3288fec0e7ff4d17feb79ac653e586b152f0bb7d6ddceb31b"
+  },
+  "coverage_percent": {
+    "COMP": 4.178123551253956,
+    "Poly2": 2.4581180951221486,
+    "Metal1": 21.735974024024024,
+    "Metal2": 21.24466132822011,
+    "Metal3": 22.09591747423099,
+    "Metal4": 28.94707981900819,
+    "Metal5": 30.058320185049915,
+    "MetalTop": 30.058320185049915
+  },
+  "density": "Open before fill. The native Ciel deck also runs DCF.1a. Repeating it on the measured input gives an identical marker report.",
+  "ring": "CUP.3 markers in both contexts. The absolute-coordinate CUP reports match byte for byte. No waiver assumed."
+}

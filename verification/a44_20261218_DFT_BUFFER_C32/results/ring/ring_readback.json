@@ -1,0 +1,27 @@
+{
+  "context": "A44_A_IN_PADRING",
+  "context_sha256": "63534fe8f5738292b2215085cc5ae41148dc9c26adcd038b2b31aa17a922d53d",
+  "user_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "padring_def_sha256": "735d3137be21d5942d1babe0faf9878c77cbcba30eac2d6da65c8d8143072a1a",
+  "pdk_io_sha256": "5cd8253ed1d973244acfd9379c6b5236e0e8dacb15b0eb542574f78004a5c75f",
+  "organizer_matched_lefs": {
+    "gf180mcu_fd_io__cor": "45140a991b24ba314e3fa8aab72f565ed03b611c9826c394a09eac8958775454",
+    "gf180mcu_fd_io__fill5": "3efa87eea1fcd70c00c97261eac4786b59d4e943829cb4dc5464ed967b3a6e8e",
+    "gf180mcu_fd_io__asig_5p0": "0998cfbad593f408c18205d7b9171a66ca4881be5cc9bb70f58e228953276e55",
+    "gf180mcu_fd_io__in_c": "e50726d8251065a7773ce7101174fda6aec48a93530ff81423c62bc161b48bcc",
+    "gf180mcu_fd_io__bi_t": "0a52385257148a7c436fcb439903012f3ae1e18d7f48680ad8df1dfbc3a84d38",
+    "gf180mcu_fd_io__brk5": "e5e429500c8e77ed29e9724d1497c9b36af91d27c74108b46704ada9e9c8bd7a",
+    "gf180mcu_fd_io__dvss": "486941ae2ee2dfb1a503b37559d84f95829ba8e4e86cb198ad86356f7b65edbf",
+    "gf180mcu_fd_io__dvdd": "7d90be50114d3fe6f80a45c7e2fd8888ca49887764d67f2c0e9fe0755a7d0e19"
+  },
+  "ring_instances": 552,
+  "slot_origin_um": [
+    350.0,
+    1475.0
+  ],
+  "slot_ports": 124,
+  "physically_distinct_nets": 124,
+  "joined_fingers": 162,
+  "full_width_metal2_seams": true,
+  "external_analog_and_supply_metal5_centres": 6
+}

@@ -26,3 +26,12 @@ gds/components/*.gds binary
 layout/images/*.png binary
 layout/images/a44_20261213_DFT_BUFFER/*.png binary
 layout/images/a44_20261213_DFT_BUFFER/*.json text eol=lf
+
+# C32 archive, PDK bindings and readbacks
+verification/a44_20261218_DFT_BUFFER_C32/** -text whitespace=-blank-at-eol,-blank-at-eof
+layout/a44_20261218_DFT_BUFFER_C32/** -text whitespace=-blank-at-eol,-blank-at-eof
+layout/images/a44_20261218_DFT_BUFFER_C32/*.png binary
+layout/images/a44_20261218_DFT_BUFFER_C32/*.json text eol=lf
+README.md text eol=lf
+layout/README.md text eol=lf
+layout/CHANGELOG.md text eol=lf

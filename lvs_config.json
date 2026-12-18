@@ -6,20 +6,31 @@
   "TOP_SOURCE": "A44_A",
   "TOP_LAYOUT": "$TOP_SOURCE",
   "EXTRACT_FLATGLOB": [
-    ""
+    "A44_INPUT_TERMINATOR_90X2",
+    "A44_PROG_CDMN",
+    "A44_PROG_CDMP",
+    "A44_VREF_SERIES_POLY",
+    "EQT__EQ_C_n4",
+    "EQT__EQ_C_p4",
+    "R3P_A44_R3_RX_LIMIT",
+    "R82D*",
+    "R8E__A44_G6_NFET_M3_GUARD0_R0",
+    "R8E__A44_G6_PFET_M3_GUARD0_R0",
+    "R8E__SYS_MIM1_regular",
+    "R8W__A44_G6_NFET_M3_GUARD0_R0",
+    "R8W__A44_G6_PFET_M3_GUARD0_R0",
+    "R8W__SYS_MIM1_regular",
+    "*G6_NFET_M9_*",
+    "*G6_PFET_M9_*",
+    "*MIM_6P855*",
+    "*TGDRV_NCLK_ROW*",
+    "*TGDRV_PCLK_ROW*"
   ],
   "EXTRACT_ABSTRACT": [
     ""
   ],
   "LVS_FLATTEN": [
-    "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR",
-    "R3P_A44_R3_RX_LIMIT",
-    "R3E_endcap",
-    "R3E_filltie",
-    "R3P_endcap",
-    "R3P_fill_1",
-    "R3P_fill_2",
-    "R3P_filltie*"
+    "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR"
   ],
   "LVS_NOFLATTEN": [
     ""
@@ -28,7 +39,7 @@
     ""
   ],
   "LVS_SPICE_FILES": [
-    "$UPRJ_ROOT/verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice"
+    "$UPRJ_ROOT/verification/a44_20261218_DFT_BUFFER_C32/A44_A_DFT_BUFFER_C32.spice"
   ],
   "LVS_VERILOG_FILES": [],
   "LAYOUT_FILE": "$UPRJ_ROOT/gds/A44_A.gds"

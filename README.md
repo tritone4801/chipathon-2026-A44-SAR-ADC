@@ -1,15 +1,14 @@
 # Chipathon 2026 Team A44 8-bit SAR ADC
 
-A44 is a fully differential, 3.3 V GF180MCU-D SAR ADC targeting 2 MS/s.
-The current release is **A44_A_DFT_BUFFER**. It integrates the DFT R3
-logic, input buffer and A6/W9 sampling and reference changes into the
-1110 × 1110 µm Block A user slot.
+**A44_A_DFT_BUFFER_C32** integrates the I24 input buffer with VDD resistor wells,
+the K10 comparator and C32 CDAC routing. This fully differential 3.3 V GF180MCU-D
+design targets 2 MS/s. The DFT R3 logic and the 1110 × 1110 µm Block A interface are unchanged.
 
-## December 2026 submission · DFT_BUFFER
+## December 18, 2026 submission files
 
-[Versioned GDS](gds/A44_A_DFT_BUFFER.gds) · [Layout catalog](layout/README.md) · [Verification](verification/a44_20261213_DFT_BUFFER/README.md) · [Change log](layout/CHANGELOG.md)
+[Versioned GDS](gds/A44_A_DFT_BUFFER_C32.gds) · [Layout catalog](layout/README.md) · [Verification](verification/a44_20261218_DFT_BUFFER_C32/README.md) · [Change log](layout/CHANGELOG.md)
 
-[![A44_A_DFT_BUFFER metal and MIM layout](layout/images/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.png)](layout/README.md)
+[![A44_A_DFT_BUFFER_C32 metal and MIM layout](layout/images/a44_20261218_DFT_BUFFER_C32/A44_A_DFT_BUFFER_C32.png)](layout/README.md)
 
 The organizer's design name remains `A44_A`. The submission path
 `gds/A44_A.gds` and the versioned download contain identical bytes.
@@ -18,37 +17,39 @@ The organizer's design name remains `A44_A`. The submission path
 | --- | --- |
 | [A44_A.gds](gds/A44_A.gds) | Hierarchical slot stream without the organizer I/O ring |
 | [info.yaml](info.yaml) and [lvs_config.json](lvs_config.json) | Team declaration and layout/source selection |
-| [A44_A_DFT_BUFFER.spice](verification/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.spice) | Project circuit for LVS with the GF180 7t5v0 library |
-| [Integrated DEF](layout/def/A44_A_DFT_BUFFER.def), [LEF](layout/lef/A44_A_DFT_BUFFER.lef) and [OpenDB](layout/a44_20261213_DFT_BUFFER/A44_A_DFT_BUFFER.odb) | Physical exchange views |
-| [Organizer DEF](verification/a44_20261213_DFT_BUFFER/organizer/A44_A.def) | Original Block A pin contract |
-| [Verification and replay](verification/a44_20261213_DFT_BUFFER/README.md) | DRC, LVS, database reconstruction and I/O connectivity |
+| [A44_A_DFT_BUFFER_C32.spice](verification/a44_20261218_DFT_BUFFER_C32/A44_A_DFT_BUFFER_C32.spice) | Project circuit for LVS with the GF180 7t5v0 library |
+| [Integrated DEF](layout/def/A44_A_DFT_BUFFER_C32.def), [LEF](layout/lef/A44_A_DFT_BUFFER_C32.lef) and [OpenDB](layout/a44_20261218_DFT_BUFFER_C32/A44_A_DFT_BUFFER_C32.odb) | Physical exchange views |
+| [Organizer DEF](verification/a44_20261218_DFT_BUFFER_C32/organizer/A44_A.def) | Original Block A pin contract |
+| [Verification and replay](verification/a44_20261218_DFT_BUFFER_C32/README.md) | DRC, LVS, database reconstruction and I/O connectivity |
 | [Layout inventory](layout/README.md) | Source bindings, cell names and history |
 
-The [organizer update](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7633916900)
-assigns 22 team pads, 124 block ports and 162 Metal2 landings. The two
-reported NW.2b_LV spacings and two short MIM plate edges are repaired.
-KLayout and Magic found zero slot violations in the documented checks.
-The flat Netgen check matched all 124 ports and 11,043 nets with no property differences.
+## Integration results
 
-**December 15 LVS update.** Fetch the slot GDS and [LVS configuration](lvs_config.json)
-together. The [PROGRAM macro](gds/components/A44_SAR_ADC_PROGRAM_57P12X47P04_DFT_BUFFER.gds)
-now contains the routed standard-cell instances. Its nine port labels remain
-at the macro boundary. The [rebuild](verification/a44_20261213_DFT_BUFFER/program/rebuild.json)
-shows zero mask difference on all 35 layers relative to `32d31de`.
-The circuit and the prior `R3P_` mapping are unchanged.
+The [Block A assignment](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7633916900)
+covers 22 team pads, 124 slot ports and 162 Metal2 landings.
+Following the [standard-cell guidance](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7776766165),
+the slot and circuit both use native 7t5v0 cell names. The checker loads the library once.
+Use the slot, project circuit and configuration from the same revision.
 
-Both [hierarchical replays](verification/a44_20261213_DFT_BUFFER/HIERARCHY.md)
-match PROGRAM, WEST and all 124 slot ports. The Ciel-paired checker exits 0.
-The stock wafer checker returns warning 5 for the GF180D `ppolyf_s` resistor.
-[An isolated filter test](verification/a44_20261213_DFT_BUFFER/WAFER_LVS.md)
-returns 0 with identical Netgen records. Both runners reject all eight
-injected faults. Organizer confirmation is pending.
+| Local check | Result |
+| --- | --- |
+| [Hierarchical LVS](verification/a44_20261218_DFT_BUFFER_C32/HIERARCHY.md) | Stock wafer checker and Ciel-paired replay both exit 0. PROGRAM compares independently with 9 ports and 18 nets. |
+| [Flat LVS](verification/a44_20261218_DFT_BUFFER_C32/results/lvs/result.json) | Unique match on 124 pins, 11,041 nets and 18,331 devices after reduction. No property differences. |
+| [Physical checks](verification/a44_20261218_DFT_BUFFER_C32/results/drc/summary.json) | Zero slot markers in the 722 and 763 category selections excluding density. Density reports 56 markers in seven categories. |
+| [Pad-ring connectivity](verification/a44_20261218_DFT_BUFFER_C32/results/ring/ring_network.json) | All 209 nets connected as expected. The assembled and empty rings have identical flat CUP.3 reports. |
+| [OpenDB reconstruction](verification/a44_20261218_DFT_BUFFER_C32/results/exchange_readback.json) | Zero polygon difference on 34 layer/datatype pairs using the registered GDS masters and fixed planes. |
 
-The assembled ring has the same flat CUP.3 markers as the empty ring.
-The comparison does not grant a waiver. Full-chip sign-off, density,
-post-fill extraction and electrical performance after the plate edits remain open.
+The [archived electrical screen](verification/a44_20261218_DFT_BUFFER_C32/ELECTRICAL.md)
+found 14/77 TT and 19/79 SS target errors, all one code from ideal.
+A separate high-R/high-C SS test missed the 500 ns deadline. These measurements
+precede the name restoration. Density fill, ring marker disposition, post-fill
+verification, electrical qualification and organizer acceptance remain open.
 
 ## Earlier releases
+
+The [December 15 DFT_BUFFER release](https://github.com/tritone4801/chipathon-2026-A44-SAR-ADC/tree/169436559fe7e755a64b5d5c14a7b16f364ad6fe)
+contains the previous A6/W9 slot and matching checker settings. Use that revision
+to replay its historical reports. The fixed submission paths in this checkout select C32.
 
 [September DRIVER_R2](verification/a44_current_driven_pg_20260908/README.md)
 records the preceding power-grid repair. Its 240 × 240 µm SAR logic view

@@ -1,0 +1,29 @@
+{
+  "before_reduction": {
+    "nfet_05v0": 9818,
+    "pfet_05v0": 9904,
+    "nfet_03v3": 2024,
+    "pfet_03v3": 2072,
+    "cap_mim_2f0_m4m5_noshield": 268,
+    "diode_nd2ps_06v0": 23,
+    "diode_pd2nw_06v0": 23,
+    "ppolyf_u": 15
+  },
+  "after_reduction": {
+    "nfet_05v0": 8652,
+    "pfet_05v0": 8614,
+    "nfet_03v3": 389,
+    "pfet_03v3": 385,
+    "cap_mim_2f0_m4m5_noshield": 262,
+    "diode_nd2ps_06v0": 7,
+    "diode_pd2nw_06v0": 7,
+    "ppolyf_u": 15
+  },
+  "resistor_wells": {
+    "VDD": 15
+  },
+  "ppolyf_s": 0,
+  "nfet_06v0_nvt": 0,
+  "extracted_sha256": "12586d353a508d842ab20613cda7ea2c561c5435bc54c8e2e6484b10a88415a2",
+  "scope": "Models in the Magic flat slot extraction. I/O ring excluded. This inventory does not establish organizer acceptance."
+}

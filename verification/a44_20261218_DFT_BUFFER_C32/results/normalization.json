@@ -1,0 +1,157 @@
+{
+  "measured_gds_sha256": "a59c43131a2f0a22797cba8d6ce22287c98c4fb3b3e5b738e8ba0c6a85680859",
+  "measured_spice_sha256": "13e9a832129c16e158b3c14eeb045c269d340bfbaab1704c99b4ab58611f06bd",
+  "pdk_gds_sha256": "bdc68c1e6c985ff75b57c6748199192f156465ebb1f2fe4e362480478d8abc6a",
+  "pdk_spice_sha256": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+  "gds_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "spice_sha256": "dffbd9f6bda6d727a7e8a7b5fee2b60f9de75529d35816fe45922b9ddd436d1b",
+  "input_cells": 317,
+  "output_cells": 271,
+  "checked_pdk_layouts": 137,
+  "native_masters": 91,
+  "restored_aliases": 94,
+  "redundant_definitions_merged": 46,
+  "removed_pdk_subcircuits": 94,
+  "remapped_spice_references": 2057,
+  "hierarchy_instance_records": 16379,
+  "project_subcircuits": 27,
+  "text_records": 40981,
+  "layers": {
+    "22/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "33/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "34/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "30/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "21/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "31/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "204/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "32/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "46/0": {
+      "xor_dbu2": 0,
+      "texts": 26
+    },
+    "81/0": {
+      "xor_dbu2": 0,
+      "texts": 8
+    },
+    "41/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "117/5": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "117/10": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "75/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "0/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "36/0": {
+      "xor_dbu2": 0,
+      "texts": 34
+    },
+    "35/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "42/0": {
+      "xor_dbu2": 0,
+      "texts": 106
+    },
+    "38/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "36/10": {
+      "xor_dbu2": 0,
+      "texts": 756
+    },
+    "42/10": {
+      "xor_dbu2": 0,
+      "texts": 1870
+    },
+    "46/10": {
+      "xor_dbu2": 0,
+      "texts": 406
+    },
+    "81/10": {
+      "xor_dbu2": 0,
+      "texts": 276
+    },
+    "40/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "112/1": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "55/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "34/10": {
+      "xor_dbu2": 0,
+      "texts": 12965
+    },
+    "63/63": {
+      "xor_dbu2": 0,
+      "texts": 17412
+    },
+    "21/10": {
+      "xor_dbu2": 0,
+      "texts": 3561
+    },
+    "204/10": {
+      "xor_dbu2": 0,
+      "texts": 3561
+    },
+    "49/0": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "110/5": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "115/5": {
+      "xor_dbu2": 0,
+      "texts": 0
+    },
+    "152/5": {
+      "xor_dbu2": 0,
+      "texts": 0
+    }
+  }
+}

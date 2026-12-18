@@ -1,0 +1,68 @@
+{
+  "active_layouts": 82,
+  "compared_calls": {
+    "A44_A": {
+      "circuit": "A44_Q2_BASE_REF",
+      "layout": 117,
+      "omitted_physical_only": {},
+      "source": 117
+    },
+    "A44_PROGRAM": {
+      "circuit": "A44_PROGRAM",
+      "layout": 665,
+      "omitted_physical_only": {
+        "gf180mcu_fd_sc_mcu7t5v0__endcap": 20,
+        "gf180mcu_fd_sc_mcu7t5v0__fill_1": 615,
+        "gf180mcu_fd_sc_mcu7t5v0__filltie": 18
+      },
+      "source": 12
+    },
+    "A44_R3_DFT_EAST": {
+      "circuit": "A44_R3_DFT_EAST",
+      "layout": 1756,
+      "omitted_physical_only": {},
+      "source": 1756
+    },
+    "A44_R3_DFT_PAD_CONTROLS": {
+      "circuit": "A44_A",
+      "layout": 53,
+      "omitted_physical_only": {
+        "gf180mcu_fd_sc_mcu7t5v0__endcap": 18,
+        "gf180mcu_fd_sc_mcu7t5v0__filltie": 9
+      },
+      "source": 26
+    },
+    "A44_R3_SAR_WEST": {
+      "circuit": "A44_R3_SAR_WEST",
+      "layout": 1731,
+      "omitted_physical_only": {},
+      "source": 1731
+    },
+    "EQT__EQ_CLOCK_DRIVER": {
+      "circuit": "EQT__EQ_CLOCK_DRIVER",
+      "layout": 19,
+      "omitted_physical_only": {},
+      "source": 19
+    },
+    "R3P_A44_R3_RAIL_RX": {
+      "circuit": "R3P_A44_R3_RAIL_RX",
+      "layout": 6,
+      "omitted_physical_only": {},
+      "source": 6
+    }
+  },
+  "gds_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "native_layouts": 91,
+  "physical_only": [
+    "gf180mcu_fd_sc_mcu7t5v0__endcap",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_1",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_16",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_2",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_32",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_4",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_64",
+    "gf180mcu_fd_sc_mcu7t5v0__fill_8",
+    "gf180mcu_fd_sc_mcu7t5v0__filltie"
+  ],
+  "spice_sha256": "dffbd9f6bda6d727a7e8a7b5fee2b60f9de75529d35816fe45922b9ddd436d1b"
+}

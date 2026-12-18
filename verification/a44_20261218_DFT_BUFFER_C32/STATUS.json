@@ -1,0 +1,132 @@
+{
+  "version": "A44_A_DFT_BUFFER_C32",
+  "status": "LOCAL_SLOT_INTEGRATION_VERIFIED_WITH_OPEN_DENSITY_RING_AND_ELECTRICAL_LIMITS",
+  "base_commit": "169436559fe7e755a64b5d5c14a7b16f364ad6fe",
+  "layout_file": "gds/A44_A.gds",
+  "versioned_gds": "gds/A44_A_DFT_BUFFER_C32.gds",
+  "source": "verification/a44_20261218_DFT_BUFFER_C32/A44_A_DFT_BUFFER_C32.spice",
+  "slot_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "config_sha256": "71281bef0ccddfa9e50307d59743259aa199f12d358d95342aa98481c3d8bd7b",
+  "source_sha256": "dffbd9f6bda6d727a7e8a7b5fee2b60f9de75529d35816fe45922b9ddd436d1b",
+  "release_files": "verification/a44_20261218_DFT_BUFFER_C32/SHA256SUMS",
+  "public_views": 14,
+  "unique_lvs": true,
+  "slot_drc_excluding_density": 0,
+  "density_findings": {
+    "DCF.1a": 50,
+    "DCF.1b": 1,
+    "PL.8": 1,
+    "M1.4": 1,
+    "M2.4": 1,
+    "M3.4": 1,
+    "M4.4": 1
+  },
+  "ring_flat_cup3_each": 7656,
+  "ring_flat_cup3_delta": 0,
+  "electrical": {
+    "source": "verification/a44_20261218_DFT_BUFFER_C32/results/electrical/source.json",
+    "on_time_nominal": 236,
+    "total_frames": 236,
+    "target_errors": {
+      "TT": [
+        14,
+        77
+      ],
+      "SS": [
+        19,
+        79
+      ]
+    },
+    "max_abs_code_delta": 1,
+    "hold_pass": [
+      325,
+      336
+    ],
+    "hrhc_ss_control": "W2_SS_T128 missed the deadline in 3/3 C32H frames. Separate 309-network experiment."
+  },
+  "simulation_after_rename": false,
+  "signoff": false,
+  "organizer_acceptance": "PENDING",
+  "hierarchy": {
+    "date": "2026-12-18",
+    "native_names": "verification/a44_20261218_DFT_BUFFER_C32/native_names.csv",
+    "native_standard_cell_types": 91,
+    "electrically_compared_standard_cell_types": 82,
+    "redundant_masters_merged": 46,
+    "summary_by_profile": {
+      "wafer": {
+        "A44_R3_SAR_WEST": {
+          "pins": 58,
+          "nets": 871,
+          "devices": 858
+        },
+        "A44_R3_DFT_EAST": {
+          "pins": 33,
+          "nets": 459,
+          "devices": 450
+        },
+        "A44_PROGRAM": {
+          "pins": 9,
+          "nets": 18,
+          "devices": 12
+        },
+        "A44_INPUT_BUFFER": {
+          "pins": 6,
+          "nets": 30,
+          "devices": 51
+        },
+        "A44_A": {
+          "pins": 124,
+          "nets": 532,
+          "devices": 1099
+        }
+      },
+      "ciel": {
+        "A44_R3_SAR_WEST": {
+          "pins": 58,
+          "nets": 871,
+          "devices": 855
+        },
+        "A44_R3_DFT_EAST": {
+          "pins": 33,
+          "nets": 459,
+          "devices": 442
+        },
+        "A44_PROGRAM": {
+          "pins": 9,
+          "nets": 18,
+          "devices": 12
+        },
+        "A44_INPUT_BUFFER": {
+          "pins": 6,
+          "nets": 30,
+          "devices": 51
+        },
+        "A44_A": {
+          "pins": 124,
+          "nets": 532,
+          "devices": 1099
+        }
+      }
+    },
+    "netgen": "UNIQUE_MATCH_BOTH_PROFILES",
+    "runner_exit": {
+      "wafer": 0,
+      "ciel": 0
+    },
+    "organizer_acceptance": "PENDING",
+    "program_retained": true,
+    "stock_checker_commit": "22e8ccf9368b89c30d5f017784e3ce9b478bf884"
+  },
+  "tools": {
+    "image": "hpretl/iic-osic-tools:chipathon26",
+    "image_id": "sha256:b3a754709b6d71bf11ce9357c07d2d63b6a4562c2a36b20c1dde33dd0079a9b4",
+    "klayout": "0.30.8",
+    "python_klayout": "0.30.6",
+    "magic": "8.3.693",
+    "netgen": "1.5.318",
+    "openroad": "26Q2-254-g61932e897",
+    "ciel_gf180mcu": "2fdf40d5736413bb321c31418462aefc17b919b8",
+    "base_config_sha256": "06662488beea37d42c1e0dbeef31aeaa04ef61f14c4e48362d1f3e8130f115c0"
+  }
+}

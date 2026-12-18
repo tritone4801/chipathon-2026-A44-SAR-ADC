@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "top": "A44_A",
+  "magic_drc": 0,
+  "unique": true,
+  "top_pins": 124,
+  "nets": [
+    11041,
+    11041
+  ],
+  "devices": [
+    [
+      "nfet_05v0",
+      8652
+    ],
+    [
+      "pfet_05v0",
+      8614
+    ],
+    [
+      "nfet_03v3",
+      389
+    ],
+    [
+      "pfet_03v3",
+      385
+    ],
+    [
+      "cap_mim_2f0_m4m5_noshield",
+      262
+    ],
+    [
+      "diode_nd2ps_06v0",
+      7
+    ],
+    [
+      "diode_pd2nw_06v0",
+      7
+    ],
+    [
+      "ppolyf_u",
+      15
+    ]
+  ],
+  "badnets": 0,
+  "badelements": 0,
+  "properties": 0,
+  "comparison_sections": 7,
+  "extracted_netlist_changes": 0,
+  "layout_flat_name": "SLOT_FLAT",
+  "gds_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "source_sha256": "dffbd9f6bda6d727a7e8a7b5fee2b60f9de75529d35816fe45922b9ddd436d1b",
+  "config_sha256": "71281bef0ccddfa9e50307d59743259aa199f12d358d95342aa98481c3d8bd7b",
+  "info_sha256": "fff672faa674875da5fc19023497925696119fc448c056851f2b1404b50a16c5",
+  "ports_sha256": "dc45fcf1e2a3ea3b1ddd0b8f11f6fea302eddbe1a5f891b9fca3be51ac614788",
+  "sc_sha256": "0e126c5e10e45e705a83acfa47f6fd2c4ef0357e99c339dec43cdc16bfb13664",
+  "setup_sha256": "8c0df22079416256cf780321b13fc2ec1c35136e3fe77d9f3df33ef7cfbf60be",
+  "raw_sha256": "12586d353a508d842ab20613cda7ea2c561c5435bc54c8e2e6484b10a88415a2",
+  "comparison_sha256": "741469555361537fdfee704aa492c3102e134c579c550fd549ba19d143273891",
+  "magic_banner": "Magic 8.3 revision 693"
+}

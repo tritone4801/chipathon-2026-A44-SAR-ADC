@@ -1,0 +1,34 @@
+{
+  "image": "sha256:b3a754709b6d71bf11ce9357c07d2d63b6a4562c2a36b20c1dde33dd0079a9b4",
+  "extract": "ngspice()",
+  "full": true,
+  "rc": true,
+  "rail": true,
+  "min_cc_fF": 1,
+  "networks": 305,
+  "sample": "088",
+  "root": 1088,
+  "same_A6_regeneration": true,
+  "same_simulation_decks": true,
+  "draw": "A44-A6-W9-v1|1088|lowercase instance|type. Chip mapped per current instance. Pad wrappers unchanged. Cross-version physical matching not implied.",
+  "input_gds_sha256": "a59c43131a2f0a22797cba8d6ce22287c98c4fb3b3e5b738e8ba0c6a85680859",
+  "settings_sha256": "92d6da59c0dcf0c48cd74710f151b5c6a5ec1b1a00e9bbf861ec9711bce48f8d",
+  "device_sha256": "414a494bb17da32ae23b98272960cb2407b5ee8320dcda5d767107f42af94b7d",
+  "mapped_sha256": "d970e8af65dfd787b5b4d83e3449cfffa0b099f18d61b838eb76d8d519795df1",
+  "campaign": "A44_C32_W9_MATCH_20261217_R1",
+  "baseline": "A6/W9",
+  "candidate": "I24 VDD + K10 + C32",
+  "scope": "Archived nominal interconnect samples before native master normalization. No simulation rerun on the renamed hierarchy.",
+  "retry": "W2_SS_T128 uses collinear power-rail breakpoints at unchanged voltage and solver settings.",
+  "timing_control": {
+    "source": "A44_C32_A6_CONTROL_20261217_R1",
+    "table_sha256": "ad5d2ba5f04bd9e85968e879e81aae192c16deb40b9f9d9d049a51109066322c",
+    "views": [
+      "C32R",
+      "C32H"
+    ],
+    "networks": 309,
+    "case": "W2_SS_T128",
+    "description": "Separate regular and high-R/high-C interconnect timing control. Only C32R and C32H rows retained."
+  }
+}

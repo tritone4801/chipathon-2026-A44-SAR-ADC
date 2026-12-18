@@ -1,24 +1,26 @@
 {
-  "schema": "a44-public-module-naming-v2",
+  "schema": "a44-public-module-naming-v3",
   "authority": {
-    "def": "verification/a44_20261213_DFT_BUFFER/organizer/A44_A.def",
+    "def": "verification/a44_20261218_DFT_BUFFER_C32/organizer/A44_A.def",
     "design": "A44_A",
     "official_pin_count": 124
   },
   "top": "Preserve the organizer design name and case.",
-  "embedded": "Preserve master names in the slot GDS hierarchy.",
-  "inventory": "layout/a44_20261213_DFT_BUFFER/CELL_INVENTORY.csv",
+  "embedded": "Keep the A44_A slot and project macro identifiers. Use native GF180MCU 7t5v0 master names for every standard cell in both GDS and SPICE.",
+  "inventory": "layout/a44_20261218_DFT_BUFFER_C32/CELL_INVENTORY.csv",
   "slot_gds": "gds/A44_A.gds",
   "archived": "The former 240 x 240 SAR logic belongs to the previous design.",
-  "version_suffix": "DFT_BUFFER",
-  "selected_case": "A44_A_DFT_BUFFER",
-  "public_name_rule": "A44_SAR_ADC_<FUNCTION>_<WIDTH>X<HEIGHT>_DFT_BUFFER",
+  "version_suffix": "DFT_BUFFER_C32",
+  "selected_case": "A44_A_DFT_BUFFER_C32",
+  "public_name_rule": "A44_SAR_ADC_<FUNCTION>_<WIDTH>X<HEIGHT>_DFT_BUFFER_C32",
   "decimal_encoding": "Use P for the decimal point in micrometre dimensions.",
   "exceptions": {
-    "project_top": "A44_A_DFT_BUFFER",
-    "core": "A44_SAR_ADC_CORE_1000_DFT_BUFFER",
-    "secondary_esd": "A44_SECONDARY_ESD_M2_DFT_BUFFER"
+    "project_top": "A44_A_DFT_BUFFER_C32",
+    "core": "A44_SAR_ADC_CORE_1000_DFT_BUFFER_C32",
+    "secondary_esd": "A44_SECONDARY_ESD_M2_DFT_BUFFER_C32"
   },
   "submission": "A44_A remains the DEF design, GDS top and source subcircuit. The submission tool reads gds/A44_A.gds.",
-  "module_map": "layout/MODULE_NAMING_MAP.csv"
+  "module_map": "layout/MODULE_NAMING_MAP.csv",
+  "standard_cell_map": "verification/a44_20261218_DFT_BUFFER_C32/native_names.csv",
+  "previous": "The DFT_BUFFER views in 1694365 are historical. Use the DFT_BUFFER_C32 views and fixed aliases for this revision."
 }

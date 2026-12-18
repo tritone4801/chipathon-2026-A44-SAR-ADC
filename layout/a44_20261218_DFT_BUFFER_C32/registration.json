@@ -1,0 +1,846 @@
+{
+  "source_gds_sha256": "1051adb7a197fd90ef643d7a04fd53361bf1b68ab5d9d07ebc11018f85bab06c",
+  "top": "A44_A",
+  "core": "A44_SAR_ADC_CORE_1000_R3_DUMMY_FILL_REPAIR",
+  "chip_bbox_um": [
+    0.0,
+    0.0,
+    1110.0,
+    1110.0
+  ],
+  "core_bbox_um": [
+    55.0,
+    55.0,
+    1055.0,
+    1055.0
+  ],
+  "master_local_bbox_nm": {
+    "R3_FIXED_CHIP_SHAPES": [
+      0,
+      0,
+      1110000,
+      1110000
+    ],
+    "A44_PG_DRIVER_R2_00": [
+      0,
+      6360,
+      1054600,
+      1090000
+    ],
+    "A44_R3_REF_METAL": [
+      60200,
+      502400,
+      1049800,
+      1071000
+    ],
+    "A44_INPUT_TERMINATOR_90X2": [
+      -2120,
+      -46630,
+      2120,
+      46630
+    ],
+    "A44_INPUT_TERMINATION_ROUTE": [
+      462525,
+      996350,
+      554385,
+      1020795
+    ],
+    "A44_PROTECTED_VIN_M3_FEEDS": [
+      458000,
+      413175,
+      653950,
+      1022195
+    ],
+    "A44_L74_REFERENCE_PARALLEL": [
+      50000,
+      503750,
+      1068000,
+      1051050
+    ],
+    "A44_PROGRAM_REF_CLAMPS": [
+      526500,
+      783160,
+      553000,
+      810680
+    ],
+    "A44_SCREEN_AND_DUMMIES": [
+      60000,
+      66500,
+      1044400,
+      1033340
+    ],
+    "A44_REF_BBM_GN_E1": [
+      110650,
+      494450,
+      254505,
+      722350
+    ],
+    "A44_REF_BBM_GN_E2": [
+      150650,
+      494450,
+      315350,
+      722350
+    ],
+    "A44_REF_BBM_GN_E3": [
+      96650,
+      494450,
+      423695,
+      752350
+    ],
+    "A44_REF_BBM_GN_E4": [
+      107650,
+      494450,
+      411610,
+      750350
+    ],
+    "A44_REF_BBM_GN_E5": [
+      72530,
+      494450,
+      451350,
+      751350
+    ],
+    "A44_REF_BBM_GN_E6": [
+      66750,
+      494450,
+      448350,
+      751350
+    ],
+    "A44_REF_BBM_GN_E7": [
+      72530,
+      494450,
+      448350,
+      748350
+    ],
+    "A44_REF_BBM_GN_W1": [
+      840525,
+      494450,
+      1043280,
+      722350
+    ],
+    "A44_REF_BBM_GN_W2": [
+      792185,
+      494450,
+      988350,
+      727350
+    ],
+    "A44_REF_BBM_GN_W3": [
+      683420,
+      494450,
+      1046250,
+      752350
+    ],
+    "A44_REF_BBM_GN_W4": [
+      695505,
+      494450,
+      1037350,
+      750350
+    ],
+    "A44_REF_BBM_GN_W5": [
+      659250,
+      494450,
+      1037350,
+      751350
+    ],
+    "A44_REF_BBM_GN_W6": [
+      653750,
+      494450,
+      1034585,
+      751350
+    ],
+    "A44_REF_BBM_GN_W7": [
+      659250,
+      494450,
+      1034585,
+      748350
+    ],
+    "A44_REF_SOURCE_UPPER_WIDE": [
+      47700,
+      713900,
+      1070400,
+      1077600
+    ],
+    "A44_PROGRAM": [
+      0,
+      0,
+      57120,
+      47040
+    ],
+    "A44_PROGRAM_WIRES": [
+      480070,
+      394940,
+      648725,
+      1044225
+    ],
+    "A44_R3_DFT_PAD_CONTROLS": [
+      490410,
+      1079500,
+      1107015,
+      1110000
+    ],
+    "io_secondary_5p0": [
+      -41685,
+      0,
+      37810,
+      75650
+    ],
+    "A44_VREF_CDM_SINGLE": [
+      -41685,
+      0,
+      37810,
+      75650
+    ],
+    "gf180mcu_fd_sc_mcu7t5v0__endcap": [
+      -430,
+      -430,
+      1550,
+      4350
+    ],
+    "gf180mcu_fd_sc_mcu7t5v0__filltie": [
+      -430,
+      -430,
+      1550,
+      4350
+    ],
+    "gf180mcu_fd_sc_mcu7t5v0__tiel": [
+      -430,
+      -430,
+      2670,
+      4350
+    ],
+    "gf180mcu_fd_sc_mcu7t5v0__tieh": [
+      -430,
+      -430,
+      2670,
+      4350
+    ],
+    "R3_FIXED_CORE_SHAPES": [
+      0,
+      0,
+      1000000,
+      1000000
+    ],
+    "A44_PG_DRIVER_R2_01": [
+      13800,
+      0,
+      999600,
+      977000
+    ],
+    "EQ_TRACK_TG16": [
+      0,
+      0,
+      130480,
+      62030
+    ],
+    "A44_INPUT_BUFFER": [
+      -13200,
+      450,
+      185200,
+      249690
+    ],
+    "A44_R3_DFT_EAST": [
+      0,
+      0,
+      230160,
+      220000
+    ],
+    "A44_R3_SAR_WEST": [
+      0,
+      0,
+      260160,
+      220000
+    ],
+    "A44_COMP_PEX_ECO1_SD_REQUIRED_G6_FULL_R9": [
+      0,
+      0,
+      168000,
+      100000
+    ],
+    "A44_CLKS_BUFFER_R1": [
+      0,
+      0,
+      120000,
+      60000
+    ],
+    "A44_CDAC_UNIT_W_R7": [
+      0,
+      0,
+      390000,
+      609850
+    ],
+    "A44_CDAC_UNIT_E_R7": [
+      0,
+      0,
+      390000,
+      609850
+    ]
+  },
+  "instance_count": 158,
+  "routed_overlays": {
+    "A44_R3_INPUT_PAIR_INTERCONNECT": 100,
+    "A44_R3_LOCAL_SUPPLY_STRAPS": 38,
+    "A44_R3_WEST_SUPPLY_STRAPS": 15,
+    "A44_R3_NATIVE_SIGNAL_01": 515,
+    "A44_R3_NATIVE_SIGNAL_02": 635,
+    "A44_R3_NATIVE_SIGNAL_03": 304,
+    "A44_R3_NATIVE_SIGNAL_04": 136,
+    "A44_R3_BRIDGE_SPLIT_01": 1585,
+    "A44_R3_INTERFACE_SIGNALS_02": 450
+  },
+  "top_port_count": 124,
+  "real_metal_probes": 338,
+  "port_labels": {
+    "DOUT_OUT[7]": [
+      "DOUT[7]",
+      "DOUT_OUT[7]"
+    ],
+    "DOUT_OUT[6]": [
+      "DOUT[6]",
+      "DOUT_OUT[6]"
+    ],
+    "DOUT_OUT[5]": [
+      "DOUT[5]",
+      "DOUT_OUT[5]"
+    ],
+    "DOUT_OUT[4]": [
+      "DOUT[4]",
+      "DOUT_OUT[4]"
+    ],
+    "DOUT_OUT[3]": [
+      "DOUT[3]",
+      "DOUT_OUT[3]"
+    ],
+    "DOUT_OUT[2]": [
+      "DOUT[2]",
+      "DOUT_OUT[2]"
+    ],
+    "DOUT_OUT[1]": [
+      "DOUT[1]",
+      "DOUT_OUT[1]"
+    ],
+    "DOUT_OUT[0]": [
+      "DOUT[0]",
+      "DOUT_OUT[0]"
+    ],
+    "CLKS": [
+      "CLKS"
+    ],
+    "GND": [
+      "GND"
+    ],
+    "CLKS_CORE": [
+      "CLKS_CORE"
+    ],
+    "snapshot[8]": [
+      "snapshot[8]"
+    ],
+    "snapshot[7]": [
+      "snapshot[7]"
+    ],
+    "snapshot[6]": [
+      "snapshot[6]"
+    ],
+    "payload[6]": [
+      "payload[6]"
+    ],
+    "snapshot_ack": [
+      "snapshot_ack"
+    ],
+    "request": [
+      "request"
+    ],
+    "snapshot[3]": [
+      "snapshot[3]"
+    ],
+    "snapshot[1]": [
+      "snapshot[1]"
+    ],
+    "snapshot[0]": [
+      "snapshot[0]"
+    ],
+    "payload[5]": [
+      "payload[5]"
+    ],
+    "payload[1]": [
+      "payload[1]"
+    ],
+    "payload[0]": [
+      "payload[0]"
+    ],
+    "payload[2]": [
+      "payload[2]"
+    ],
+    "payload[4]": [
+      "payload[4]"
+    ],
+    "payload[7]": [
+      "payload[7]"
+    ],
+    "payload[8]": [
+      "payload[8]"
+    ],
+    "payload[9]": [
+      "payload[9]"
+    ],
+    "payload[10]": [
+      "payload[10]"
+    ],
+    "por_n": [
+      "por_n"
+    ],
+    "abort_ack": [
+      "abort_ack"
+    ],
+    "payload[3]": [
+      "payload[3]"
+    ],
+    "snapshot_req": [
+      "snapshot_req"
+    ],
+    "snapshot[4]": [
+      "snapshot[4]"
+    ],
+    "DFT_STEP": [
+      "DFT_STEP"
+    ],
+    "DFT_EN": [
+      "DFT_EN"
+    ],
+    "DFT_MON_OUT": [
+      "DFT_MON",
+      "DFT_MON_OUT"
+    ],
+    "abort_request": [
+      "abort_request"
+    ],
+    "VDD": [
+      "VDD"
+    ],
+    "DCTRLP[1]": [
+      "DCTRLP[1]"
+    ],
+    "T20_VINN": [
+      "T20_VINN"
+    ],
+    "T20_VINP": [
+      "T20_VINP"
+    ],
+    "snapshot[5]": [
+      "snapshot[5]"
+    ],
+    "DCTRLN[2]": [
+      "DCTRLN[2]"
+    ],
+    "DCTRLP[2]": [
+      "DCTRLP[2]"
+    ],
+    "DCTRLN[1]": [
+      "DCTRLN[1]"
+    ],
+    "snapshot[2]": [
+      "snapshot[2]"
+    ],
+    "DCTRLN[3]": [
+      "DCTRLN[3]"
+    ],
+    "DCTRLP[3]": [
+      "DCTRLP[3]"
+    ],
+    "T20_BON": [
+      "T20_BON"
+    ],
+    "T20_BOP": [
+      "T20_BOP"
+    ],
+    "DCTRLN[4]": [
+      "DCTRLN[4]"
+    ],
+    "DCTRLP[4]": [
+      "DCTRLP[4]"
+    ],
+    "CLKS_PU": [
+      "CLKS_PU"
+    ],
+    "CLKS_PD": [
+      "CLKS_PD"
+    ],
+    "DFT_SDI": [
+      "DFT_SDI"
+    ],
+    "DFT_CS_N": [
+      "DFT_CS_N"
+    ],
+    "DCTRLN[5]": [
+      "DCTRLN[5]"
+    ],
+    "DCTRLP[5]": [
+      "DCTRLP[5]"
+    ],
+    "DFT_SCLK": [
+      "DFT_SCLK"
+    ],
+    "DFT_SDO_OUT": [
+      "DFT_SDO",
+      "DFT_SDO_OUT"
+    ],
+    "DCMPP": [
+      "DCMPP"
+    ],
+    "DOUT_SL[7]": [
+      "DOUT_SL[7]"
+    ],
+    "DOUT_OE[7]": [
+      "DOUT_OE[7]"
+    ],
+    "DCMPN": [
+      "DCMPN"
+    ],
+    "CMPCK": [
+      "CMPCK"
+    ],
+    "DOUT_IN[7]": [
+      "DOUT_IN[7]"
+    ],
+    "DCTRLP[6]": [
+      "DCTRLP[6]"
+    ],
+    "DCTRLN[6]": [
+      "DCTRLN[6]"
+    ],
+    "DOUT_CS[7]": [
+      "DOUT_CS[7]"
+    ],
+    "DOUT_IE[7]": [
+      "DOUT_IE[7]"
+    ],
+    "DOUT_PU[7]": [
+      "DOUT_PU[7]"
+    ],
+    "DOUT_PD[7]": [
+      "DOUT_PD[7]"
+    ],
+    "DOUT_PDRV0[7]": [
+      "DOUT_PDRV0[7]"
+    ],
+    "DOUT_PDRV1[7]": [
+      "DOUT_PDRV1[7]"
+    ],
+    "DCTRLP[7]": [
+      "DCTRLP[7]"
+    ],
+    "DCTRLN[7]": [
+      "DCTRLN[7]"
+    ],
+    "DOUT_SL[6]": [
+      "DOUT_SL[6]"
+    ],
+    "DOUT_OE[6]": [
+      "DOUT_OE[6]"
+    ],
+    "DOUT_IN[6]": [
+      "DOUT_IN[6]"
+    ],
+    "DOUT_CS[6]": [
+      "DOUT_CS[6]"
+    ],
+    "DOUT_IE[6]": [
+      "DOUT_IE[6]"
+    ],
+    "DOUT_PU[6]": [
+      "DOUT_PU[6]"
+    ],
+    "DOUT_PD[6]": [
+      "DOUT_PD[6]"
+    ],
+    "DOUT_PDRV0[6]": [
+      "DOUT_PDRV0[6]"
+    ],
+    "DOUT_PDRV1[6]": [
+      "DOUT_PDRV1[6]"
+    ],
+    "PHYS_7164": [],
+    "DOUT_SL[5]": [
+      "DOUT_SL[5]"
+    ],
+    "DOUT_OE[5]": [
+      "DOUT_OE[5]"
+    ],
+    "DOUT_IN[5]": [
+      "DOUT_IN[5]"
+    ],
+    "DOUT_CS[5]": [
+      "DOUT_CS[5]"
+    ],
+    "DOUT_IE[5]": [
+      "DOUT_IE[5]"
+    ],
+    "DOUT_PU[5]": [
+      "DOUT_PU[5]"
+    ],
+    "DOUT_PD[5]": [
+      "DOUT_PD[5]"
+    ],
+    "DOUT_PDRV0[5]": [
+      "DOUT_PDRV0[5]"
+    ],
+    "DOUT_PDRV1[5]": [
+      "DOUT_PDRV1[5]"
+    ],
+    "DOUT_SL[4]": [
+      "DOUT_SL[4]"
+    ],
+    "DOUT_OE[4]": [
+      "DOUT_OE[4]"
+    ],
+    "DOUT_IN[4]": [
+      "DOUT_IN[4]"
+    ],
+    "DOUT_CS[4]": [
+      "DOUT_CS[4]"
+    ],
+    "DOUT_IE[4]": [
+      "DOUT_IE[4]"
+    ],
+    "DOUT_PU[4]": [
+      "DOUT_PU[4]"
+    ],
+    "DOUT_PD[4]": [
+      "DOUT_PD[4]"
+    ],
+    "DOUT_PDRV0[4]": [
+      "DOUT_PDRV0[4]"
+    ],
+    "DOUT_PDRV1[4]": [
+      "DOUT_PDRV1[4]"
+    ],
+    "PHYS_7428": [],
+    "PHYS_7446": [],
+    "PHYS_7449": [],
+    "DOUT_SL[3]": [
+      "DOUT_SL[3]"
+    ],
+    "DOUT_OE[3]": [
+      "DOUT_OE[3]"
+    ],
+    "DOUT_IN[3]": [
+      "DOUT_IN[3]"
+    ],
+    "DOUT_CS[3]": [
+      "DOUT_CS[3]"
+    ],
+    "DOUT_IE[3]": [
+      "DOUT_IE[3]"
+    ],
+    "DOUT_PU[3]": [
+      "DOUT_PU[3]"
+    ],
+    "DOUT_PD[3]": [
+      "DOUT_PD[3]"
+    ],
+    "DOUT_PDRV0[3]": [
+      "DOUT_PDRV0[3]"
+    ],
+    "DOUT_PDRV1[3]": [
+      "DOUT_PDRV1[3]"
+    ],
+    "DOUT_SL[2]": [
+      "DOUT_SL[2]"
+    ],
+    "DOUT_OE[2]": [
+      "DOUT_OE[2]"
+    ],
+    "DOUT_IN[2]": [
+      "DOUT_IN[2]"
+    ],
+    "PROGRAM_POR_RAW": [
+      "PROGRAM_POR_RAW"
+    ],
+    "DOUT_CS[2]": [
+      "DOUT_CS[2]"
+    ],
+    "DOUT_IE[2]": [
+      "DOUT_IE[2]"
+    ],
+    "DOUT_PU[2]": [
+      "DOUT_PU[2]"
+    ],
+    "DOUT_PD[2]": [
+      "DOUT_PD[2]"
+    ],
+    "DOUT_PDRV0[2]": [
+      "DOUT_PDRV0[2]"
+    ],
+    "DOUT_PDRV1[2]": [
+      "DOUT_PDRV1[2]"
+    ],
+    "DOUT_SL[1]": [
+      "DOUT_SL[1]"
+    ],
+    "DOUT_OE[1]": [
+      "DOUT_OE[1]"
+    ],
+    "DOUT_IN[1]": [
+      "DOUT_IN[1]"
+    ],
+    "DOUT_CS[1]": [
+      "DOUT_CS[1]"
+    ],
+    "DOUT_IE[1]": [
+      "DOUT_IE[1]"
+    ],
+    "DOUT_PU[1]": [
+      "DOUT_PU[1]"
+    ],
+    "DOUT_PD[1]": [
+      "DOUT_PD[1]"
+    ],
+    "DOUT_PDRV0[1]": [
+      "DOUT_PDRV0[1]"
+    ],
+    "DOUT_PDRV1[1]": [
+      "DOUT_PDRV1[1]"
+    ],
+    "DOUT_SL[0]": [
+      "DOUT_SL[0]"
+    ],
+    "DOUT_OE[0]": [
+      "DOUT_OE[0]"
+    ],
+    "DOUT_IN[0]": [
+      "DOUT_IN[0]"
+    ],
+    "DOUT_CS[0]": [
+      "DOUT_CS[0]"
+    ],
+    "DOUT_IE[0]": [
+      "DOUT_IE[0]"
+    ],
+    "DOUT_PU[0]": [
+      "DOUT_PU[0]"
+    ],
+    "DOUT_PD[0]": [
+      "DOUT_PD[0]"
+    ],
+    "DOUT_PDRV0[0]": [
+      "DOUT_PDRV0[0]"
+    ],
+    "DOUT_PDRV1[0]": [
+      "DOUT_PDRV1[0]"
+    ],
+    "VREFN": [
+      "VREFN"
+    ],
+    "VINN": [
+      "VINN"
+    ],
+    "VINP": [
+      "VINP"
+    ],
+    "VREFP": [
+      "VREFP"
+    ],
+    "DFT_EN_PU": [
+      "DFT_EN_PU"
+    ],
+    "DFT_CS_N_PD": [
+      "DFT_CS_N_PD"
+    ],
+    "DFT_SCLK_PU": [
+      "DFT_SCLK_PU"
+    ],
+    "DFT_SDI_PU": [
+      "DFT_SDI_PU"
+    ],
+    "DFT_SDO_SL": [
+      "DFT_SDO_SL"
+    ],
+    "DFT_SDO_IE": [
+      "DFT_SDO_IE"
+    ],
+    "DFT_SDO_PD": [
+      "DFT_SDO_PD"
+    ],
+    "DFT_SDO_PDRV0": [
+      "DFT_SDO_PDRV0"
+    ],
+    "DFT_SDO_PU": [
+      "DFT_SDO_PU"
+    ],
+    "DFT_SDO_CS": [
+      "DFT_SDO_CS"
+    ],
+    "DFT_STEP_PU": [
+      "DFT_STEP_PU"
+    ],
+    "DFT_MON_SL": [
+      "DFT_MON_SL"
+    ],
+    "DFT_MON_IE": [
+      "DFT_MON_IE"
+    ],
+    "DFT_MON_PD": [
+      "DFT_MON_PD"
+    ],
+    "DFT_MON_PDRV0": [
+      "DFT_MON_PDRV0"
+    ],
+    "DFT_MON_PU": [
+      "DFT_MON_PU"
+    ],
+    "DFT_MON_CS": [
+      "DFT_MON_CS"
+    ],
+    "DFT_EN_PD": [
+      "DFT_EN_PD"
+    ],
+    "DFT_CS_N_PU": [
+      "DFT_CS_N_PU"
+    ],
+    "DFT_SCLK_PD": [
+      "DFT_SCLK_PD"
+    ],
+    "DFT_SDI_PD": [
+      "DFT_SDI_PD"
+    ],
+    "DFT_SDO_OE": [
+      "DFT_SDO_OE"
+    ],
+    "DFT_SDO_PDRV1": [
+      "DFT_SDO_PDRV1"
+    ],
+    "DFT_STEP_PD": [
+      "DFT_STEP_PD"
+    ],
+    "DFT_MON_OE": [
+      "DFT_MON_OE"
+    ],
+    "DFT_MON_PDRV1": [
+      "DFT_MON_PDRV1"
+    ],
+    "DFT_SDO_IN": [
+      "DFT_SDO_IN"
+    ],
+    "DFT_MON_IN": [
+      "DFT_MON_IN"
+    ]
+  },
+  "physical_nets": 177,
+  "metal_and_via_counts": {
+    "Metal4": 577,
+    "Metal5": 524,
+    "Via4": 214,
+    "Metal3": 777,
+    "Via3": 212,
+    "Metal1": 489,
+    "Metal2": 589,
+    "Via1": 200,
+    "Via2": 196
+  },
+  "fixed_geometry": "Use original stream hard masters and fixed_parent_planes.gds with registered_macros.lef; original A44_A hierarchy retained in source GDS. DEF flattens the CORE by one level and exposes the nine top-level ECO wire groups.",
+  "compiler": "Registered master rectangles use the GDS local bounding-box lower-left. Fixed geometry is taken from the selected input stream.",
+  "source_file_sha256": {
+    "A44_A.def": "dbbcbbdc8bb3092e3842f1d13b2031ecb5f6fc150e32d0663315f5a0427d70f8",
+    "A44_A.lef": "5aa6782d0641025fb0e9802ff089d3c32fcd3cbab9e9c1ce25b095b97c23f2e7",
+    "registered_macros.lef": "17660498d964656fe9b92a365cb67a4b7c20e56f02000f5d56c810ea6ac801a7",
+    "fixed_parent_planes.gds": "0c5901bb07364b63942c1cbf3187a8191ed72c9ae12c4626eda7b4595e244985"
+  }
+}

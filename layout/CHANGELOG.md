@@ -1,5 +1,13 @@
 # Layout updates
 
+## 2026-12-18 — A44_A_DFT_BUFFER_C32
+
+- Integrated the I24 input buffer with VDD resistor wells, the K10 comparator and the C32 CDAC routes. The DFT R3 interface, 22 assigned pads and Block A slot footprint remain fixed.
+- Restored the original GF180 7t5v0 GDS and SPICE names requested in [issue #192](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7776766165). The [comparison](../verification/a44_20261218_DFT_BUFFER_C32/results/normalization.json) uses the measured C32 stream as its reference. All 34 layer/datatype pairs have zero polygon difference. All 40,981 expanded text records match.
+- Regenerated the [exchange views](CURRENT_LAYOUT.json) and the [14 module views](MODULE_NAMING_MAP.csv). The previous fixed core routing did not reconstruct C32. The regenerated fixed planes and reopened OpenDB now reconstruct every mask layer.
+- [Both hierarchical checks](../verification/a44_20261218_DFT_BUFFER_C32/HIERARCHY.md) exit 0. The independent flat check matches 11,041 nets. [Density, ring markers and conversion limits](../verification/a44_20261218_DFT_BUFFER_C32/README.md) remain open.
+- For the previous version, use the [complete December 15 checkout](https://github.com/tritone4801/chipathon-2026-A44-SAR-ADC/tree/169436559fe7e755a64b5d5c14a7b16f364ad6fe). Entries below refer to the fixed paths at their respective revisions.
+
 ## 2026-12-15 — A44_A_DFT_BUFFER PROGRAM hierarchy
 
 - Restored the routed `A44_PROGRAM` hierarchy following [issue #192](https://github.com/sscs-ose/sscs-chipathon-2026/issues/192#issuecomment-7757743370). Both slot streams and the PROGRAM component now contain the original standard cells and vias. The 35-layer [mask comparison](../verification/a44_20261213_DFT_BUFFER/program/rebuild.json) against `32d31de` is empty.
